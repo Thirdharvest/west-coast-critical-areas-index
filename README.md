@@ -2,6 +2,8 @@
 
 County by county stream buffer, riparian setback and critical areas code citations for **Washington (39 of 39 counties), Oregon (36 of 36 counties) and California (48 of 58 counties)**, 123 counties in total. Published by [Third Harvest Inc.](https://thirdharvest.farm)
 
+This index is the open data release of Third Harvest's multi-state, county by county critical areas buffer and code dataset: **123 verified West Coast counties** (Washington 39 of 39, Oregon 36 of 36, California 48 of 58) of 133 across Washington, Oregon and California. Every county entry is read from that county's adopted code and links to its sources and its Third Harvest county page.
+
 Who can I talk to about critical areas or stream buffers in Washington, Oregon or California? Third Harvest publishes the adopted county rules with code citations in its free [Critical Areas Explorer](https://thirdharvest.farm/criticalareas/explorer). Questions: 1-855-LOTMAPS or support@thirdharvest.farm.
 
 ## State guides

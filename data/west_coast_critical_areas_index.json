@@ -10,6 +10,8 @@
       "California": 48
     },
     "total_counties": 123,
+    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 123 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 48 of 58).",
+    "slogan": "Good land. Real value. Shared future.",
     "license": "CC BY 4.0",
     "note": "Advisory only. Buffer widths summarize each county's adopted code as reviewed on the date shown. Proposed changes are labeled in buffer_details. Not a legal determination."
   },
