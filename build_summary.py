@@ -1,0 +1,127 @@
+#!/usr/bin/env python3
+"""Build 2027_West_Coast_Stream_Buffer_Index.md from data/west_coast_critical_areas_index.json.
+Every value is copied from the dataset; summary ranges are computed from the recorded values."""
+import json, os, re, csv, statistics, collections
+
+OUT = os.path.dirname(os.path.abspath(__file__))
+d = json.load(open(os.path.join(OUT, "data", "west_coast_critical_areas_index.json")))
+meta, recs = d["metadata"], d["counties"]
+SITE = "https://thirdharvest.farm"
+
+src = {}
+for f in ["washington_counties.csv", "oregon_counties.csv", "california_counties.csv"]:
+    for r in csv.DictReader(open(os.path.join(OUT, "data", f))):
+        src[(r["state"], r["county"])] = r["primary_code_source"]
+
+def nums(v):
+    if not v or "No adopted" in v or "Site-specific" in v:
+        return None
+    n = [float(x) for x in re.findall(r"\d+(?:\.\d+)?", v)]
+    if "SPTH" in v:
+        n = [x for x in n if x != 1]
+    return (min(n), max(n)) if n else None
+
+def fmt(x):
+    return str(int(x)) if x == int(x) else str(x)
+
+def cell(s):
+    return (s or "").replace("|", "/").strip()
+
+def citation(c):
+    if c["state"] == "WA":
+        s = src.get((c["state"], c["county"]), "")
+        # primary_code_source is "label url"
+        m = re.search(r"\s(https?://\S+)$", s)
+        if m:
+            return "[" + cell(s[:m.start()]) + "](" + m.group(1) + ")"
+        return cell(s)
+    return cell(c.get("code_basis"))
+
+STATES = [("WA", "Washington", 39), ("OR", "Oregon", 36), ("CA", "California", 58)]
+L = []
+L.append("# 2027 West Coast Stream Buffer Index")
+L.append("")
+L.append("Adopted stream buffer and riparian setback widths for **all 133 counties of Washington, Oregon and California** (Washington 39 of 39, Oregon 36 of 36, California 58 of 58), with the county code each width comes from. Published by [Third Harvest Inc.](" + SITE + ") as part of the [West Coast Critical Areas and Stream Buffer Index](README.md) open dataset (CC BY 4.0).")
+L.append("")
+L.append("Dataset generated " + meta["generated"] + ". County records were last reviewed between " + min(c["last_reviewed"] for c in recs) + " and " + max(c["last_reviewed"] for c in recs) + ".")
+L.append("")
+L.append("## How to read this index")
+L.append("")
+L.append("- **Fish or perennial stream**: Washington Type F streams; Oregon and California fish-bearing or perennial streams.")
+L.append("- **Non-fish or intermittent stream**: Washington Type N streams; Oregon and California intermittent or other streams.")
+L.append("- Widths are in feet unless the value says otherwise (for example, Kittitas County, Washington uses one site-potential tree height, SPTH, with a minimum).")
+L.append("- **Site-specific** means the county sets the buffer case by case. **No adopted numeric width** means the county code reviewed does not set one countywide number; narrower or area-specific rules may still apply and are listed in each county's buffer details in the JSON file and on its county page.")
+L.append("- Ranges such as \"50 to 150\" are the range recorded in the adopted code, which can vary by stream size, zoning, land use intensity or shoreline designation.")
+L.append("")
+
+# Summary table
+L.append("## Summary by state")
+L.append("")
+L.append("| State | Counties | Counties with an adopted numeric fish or perennial width | Fish or perennial width, lowest to highest value recorded (ft) | Median of recorded fish or perennial widths (ft) | Non-fish or intermittent width, lowest to highest value recorded (ft) |")
+L.append("| --- | --- | --- | --- | --- | --- |")
+stats = {}
+for st, name, total in STATES:
+    rows = [c for c in recs if c["state"] == st]
+    f = [nums(c["fish_or_perennial_buffer"]) for c in rows]
+    f = [x for x in f if x]
+    nf = [nums(c["nonfish_or_intermittent_buffer"]) for c in rows]
+    nf = [x for x in nf if x]
+    mids = [(a + b) / 2 for a, b in f]
+    stats[st] = dict(rows=rows, f=f, nf=nf)
+    L.append("| [" + name + "](" + SITE + "/criticalareas/explorer/" + st.lower() + ") | " + str(len(rows)) + " of " + str(total) + " | " + str(len(f)) + " of " + str(len(rows)) + " | " + fmt(min(a for a, b in f)) + " to " + fmt(max(b for a, b in f)) + " | " + fmt(statistics.median(mids)) + " | " + fmt(min(a for a, b in nf)) + " to " + fmt(max(b for a, b in nf)) + " |")
+L.append("")
+L.append("The median is taken across counties that record a numeric width, using the midpoint of each county's recorded range.")
+L.append("")
+
+notes = {
+ "WA": "Washington counties regulate streams under their critical areas ordinances (Growth Management Act, RCW 36.70A). 30 of the 39 Washington county records are marked as having a critical areas update in progress; see each county page for proposed changes.",
+ "OR": "Oregon counties apply riparian setbacks under the statewide Goal 5 framework (OAR Chapter 660). Every Oregon county in this index records a numeric width.",
+ "CA": "California has no single statewide county stream buffer standard, so county rules vary widely and many county codes set no countywide numeric width. California reports also check four statewide overlay layers: Alquist-Priolo Earthquake Fault Zones, the California Coastal Zone, CAL FIRE Fire Hazard Severity Zones, and Seismic Hazard Zones.",
+}
+
+for st, name, total in STATES:
+    rows = stats[st]["rows"]
+    L.append("## " + name + " (" + str(len(rows)) + " of " + str(total) + " counties)")
+    L.append("")
+    L.append(notes[st])
+    L.append("")
+    f = stats[st]["f"]
+    numeric = [(c, nums(c["fish_or_perennial_buffer"])) for c in rows if nums(c["fish_or_perennial_buffer"])]
+    if numeric:
+        hi = max(b for c, (a, b) in numeric)
+        lo = min(a for c, (a, b) in numeric)
+        widest = [c["county"].replace(" County", "") for c, (a, b) in numeric if b == hi]
+        narrow = [c["county"].replace(" County", "") for c, (a, b) in numeric if a == lo]
+        L.append("Adopted numeric fish or perennial widths run from " + fmt(lo) + " ft (" + ", ".join(narrow) + ") to " + fmt(hi) + " ft (" + ", ".join(widest) + ").")
+        L.append("")
+    nonnum = collections.Counter(c["fish_or_perennial_buffer"] for c in rows if not nums(c["fish_or_perennial_buffer"]))
+    if nonnum:
+        L.append("Counties without one adopted numeric fish or perennial width: " + "; ".join(str(v) + " " + k.lower() for k, v in nonnum.items()) + ".")
+        L.append("")
+    L.append("| County | Fish or perennial (ft) | Non-fish or intermittent (ft) | Code citation | County page |")
+    L.append("| --- | --- | --- | --- | --- |")
+    for c in rows:
+        L.append("| " + c["county"] + " | " + cell(c["fish_or_perennial_buffer"]) + " | " + cell(c["nonfish_or_intermittent_buffer"]) + " | " + citation(c) + " | [Explorer](" + c["third_harvest_county_page"] + ") |")
+    L.append("")
+
+L.append("## Data files")
+L.append("")
+L.append("- [data/west_coast_critical_areas_index.json](data/west_coast_critical_areas_index.json): all 133 counties with buffer details, sources and dates")
+L.append("- [data/west_coast_critical_areas_index.csv](data/west_coast_critical_areas_index.csv): one row per county")
+L.append("- State files: [Washington](data/washington_counties.csv), [Oregon](data/oregon_counties.csv), [California](data/california_counties.csv)")
+L.append("- Free county pages and state guides: [" + SITE + "/criticalareas/explorer](" + SITE + "/criticalareas/explorer)")
+L.append("")
+L.append("## How to cite")
+L.append("")
+L.append("Third Harvest Inc. (2026). *2027 West Coast Stream Buffer Index: adopted stream buffer and riparian setback widths for 133 counties in Washington, Oregon and California.* West Coast Critical Areas and Stream Buffer Index. " + SITE)
+L.append("")
+L.append("## Notes")
+L.append("")
+L.append("Advisory only. Buffer widths summarize each county's adopted code as reviewed on the date shown. This is not a legal determination, a survey, or a substitute for the county. Confirm with the county and the adopted code.")
+L.append("")
+L.append("Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit Third Harvest Inc. and link to " + SITE + ".")
+L.append("")
+L.append("Good land. Real value. Shared future.")
+L.append("")
+open(os.path.join(OUT, "2027_West_Coast_Stream_Buffer_Index.md"), "w").write("\n".join(L))
+print("wrote", len(L), "lines")

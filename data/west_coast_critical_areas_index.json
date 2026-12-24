@@ -7,10 +7,10 @@
     "county_counts": {
       "Washington": 39,
       "Oregon": 36,
-      "California": 48
+      "California": 58
     },
-    "total_counties": 123,
-    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 123 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 48 of 58).",
+    "total_counties": 133,
+    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 133 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58).",
     "slogan": "Good land. Real value. Shared future.",
     "license": "CC BY 4.0",
     "note": "Advisory only. Buffer widths summarize each county's adopted code as reviewed on the date shown. Proposed changes are labeled in buffer_details. Not a legal determination."
@@ -778,6 +778,217 @@
     {
       "state": "CA",
       "state_name": "California",
+      "county": "Imperial County",
+      "fips": "06025",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Imperial County Land Use Ordinance (Title 9) and General Plan Conservation and Open Space Element (Imperial County Land Use Ordinance Title 9 (no countywide numeric stream setback found))",
+      "buffer_details": [
+        {
+          "category": "Major rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Imperial County Land Use Ordinance (Title 9) and General Plan. Rule: No countywide numeric stream setback found"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Imperial County Land Use Ordinance (Title 9) and General Plan. Rule: No countywide numeric stream setback found"
+        },
+        {
+          "category": "Intermittent streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Imperial County Land Use Ordinance (Title 9) and General Plan. Rule: No countywide numeric stream setback found"
+        },
+        {
+          "category": "Other / untyped water lines (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Imperial County Land Use Ordinance (Title 9) and General Plan. Rule: No countywide numeric stream setback found"
+        },
+        {
+          "category": "Streams (Title 9)",
+          "distanceFt": "No countywide numeric width found (drawn 0 ft)",
+          "notes": "Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (Imperial County Land Use Ordinance (Title 9) and General Plan)"
+        },
+        {
+          "category": "General Plan riparian policy",
+          "distanceFt": "Adequate buffer zones, no numeric width",
+          "notes": "Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (Imperial County Land Use Ordinance (Title 9) and General Plan)"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric width found (not drawn)",
+          "notes": "Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (Imperial County Land Use Ordinance (Title 9) and General Plan)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Imperial County, California: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Imperial County Land Use Ordinance Title 9 (no countywide numeric stream setback found).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Imperial County Land Use Ordinance Title 9",
+          "url": "https://www.icpds.com/planning/land-use-documents/ordinances",
+          "kind": "code"
+        },
+        {
+          "label": "Imperial County General Plan Conservation and Open Space Element",
+          "url": "https://www.icpds.com/assets/planning/conservation-open-space-element-2016.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ca/imperial",
+      "statewide_overlays_checked": [
+        "CGS Alquist-Priolo Earthquake Fault Zones",
+        "California Coastal Commission Coastal Zone boundary",
+        "CAL FIRE Fire Hazard Severity Zones",
+        "CGS Seismic Hazard Zones (liquefaction and earthquake-induced landslides)"
+      ]
+    },
+    {
+      "state": "CA",
+      "state_name": "California",
+      "county": "Inyo County",
+      "fips": "06027",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Inyo County Code Title 18 (Zoning) and Inyo County General Plan Goals and Policies Report (Inyo County Code Title 18 (no countywide numeric stream setback found))",
+      "buffer_details": [
+        {
+          "category": "Major rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inyo County Code Title 18 and General Plan. Rule: No countywide numeric stream setback found in Title 18 or the General Plan"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inyo County Code Title 18 and General Plan. Rule: No countywide numeric stream setback found in Title 18 or the General Plan"
+        },
+        {
+          "category": "Intermittent streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inyo County Code Title 18 and General Plan. Rule: No countywide numeric stream setback found in Title 18 or the General Plan"
+        },
+        {
+          "category": "Other / untyped water lines (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inyo County Code Title 18 and General Plan. Rule: No countywide numeric stream setback found in Title 18 or the General Plan"
+        },
+        {
+          "category": "Streams (Title 18)",
+          "distanceFt": "No countywide numeric width found (drawn 0 ft)",
+          "notes": "Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (Inyo County Code Title 18 and General Plan)"
+        },
+        {
+          "category": "General Plan Policy BIO-1.2",
+          "distanceFt": "Riparian areas preserved and protected, no numeric width",
+          "notes": "Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (Inyo County Code Title 18 and General Plan)"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric width found (not drawn)",
+          "notes": "Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (Inyo County Code Title 18 and General Plan)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Inyo County, California: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Inyo County Code Title 18 (no countywide numeric stream setback found).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Inyo County Code Title 18 (Zoning)",
+          "url": "https://www.zoneomics.com/code/inyo-county-unincorporated-CA",
+          "kind": "code"
+        },
+        {
+          "label": "Inyo County General Plan Goals and Policies Report",
+          "url": "https://www.inyocounty.us/sites/default/files/2020-02/GP%20Goals%20and%20Policy%20Report%2012.2001.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ca/inyo",
+      "statewide_overlays_checked": [
+        "CGS Alquist-Priolo Earthquake Fault Zones",
+        "California Coastal Commission Coastal Zone boundary",
+        "CAL FIRE Fire Hazard Severity Zones",
+        "CGS Seismic Hazard Zones (liquefaction and earthquake-induced landslides)"
+      ]
+    },
+    {
+      "state": "CA",
+      "state_name": "California",
+      "county": "Kern County",
+      "fips": "06029",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Kern County Zoning Ordinance (February 2026), Chapters 19.70 and 19.72 (Kern County Zoning Ordinance 19.70.070 (FP combining district only))",
+      "buffer_details": [
+        {
+          "category": "Major rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Kern County Zoning Ordinance (February 2026). Rule: No countywide numeric stream setback found; FP combining district 10 ft from banks"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Kern County Zoning Ordinance (February 2026). Rule: No countywide numeric stream setback found; FP combining district 10 ft from banks"
+        },
+        {
+          "category": "Intermittent streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Kern County Zoning Ordinance (February 2026). Rule: No countywide numeric stream setback found; FP combining district 10 ft from banks"
+        },
+        {
+          "category": "Other / untyped water lines (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Kern County Zoning Ordinance (February 2026). Rule: No countywide numeric stream setback found; FP combining district 10 ft from banks"
+        },
+        {
+          "category": "Streams (Zoning Ordinance)",
+          "distanceFt": "No countywide numeric width found (drawn 0 ft)",
+          "notes": "Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (Kern County Zoning Ordinance (February 2026))"
+        },
+        {
+          "category": "FP and FPS combining districts",
+          "distanceFt": "10",
+          "notes": "From banks of any watercourse (combining districts only. Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (Kern County Zoning Ordinance (February 2026))"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric width found (not drawn)",
+          "notes": "Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (Kern County Zoning Ordinance (February 2026))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Kern County, California: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Kern County Zoning Ordinance 19.70.070 (FP combining district only).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Kern County Zoning Ordinance (February 2026)",
+          "url": "https://psbweb.co.kern.ca.us/planning/pdfs/KCZOFeb2026.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ca/kern",
+      "statewide_overlays_checked": [
+        "CGS Alquist-Priolo Earthquake Fault Zones",
+        "California Coastal Commission Coastal Zone boundary",
+        "CAL FIRE Fire Hazard Severity Zones",
+        "CGS Seismic Hazard Zones (liquefaction and earthquake-induced landslides)"
+      ]
+    },
+    {
+      "state": "CA",
+      "state_name": "California",
       "county": "Kings County",
       "fips": "06031",
       "fish_or_perennial_buffer": "No adopted numeric width",
@@ -964,6 +1175,78 @@
         }
       ],
       "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ca/lassen",
+      "statewide_overlays_checked": [
+        "CGS Alquist-Priolo Earthquake Fault Zones",
+        "California Coastal Commission Coastal Zone boundary",
+        "CAL FIRE Fire Hazard Severity Zones",
+        "CGS Seismic Hazard Zones (liquefaction and earthquake-induced landslides)"
+      ]
+    },
+    {
+      "state": "CA",
+      "state_name": "California",
+      "county": "Los Angeles County",
+      "fips": "06037",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Los Angeles County Code Title 22, Chapter 22.102 (Significant Ecological Areas), Table 22.102.090-A (Los Angeles County Code 22.102.090 (SEA water resource setbacks apply only inside mapped SEAs))",
+      "buffer_details": [
+        {
+          "category": "Major rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Los Angeles County Code Chapter 22.102 (Significant Ecological Areas). Rule: No countywide numeric setback; inside SEAs 100 ft, 150 ft or 300 ft by stream width"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Los Angeles County Code Chapter 22.102 (Significant Ecological Areas). Rule: No countywide numeric setback; inside SEAs 100 ft, 150 ft or 300 ft by stream width"
+        },
+        {
+          "category": "Intermittent streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Los Angeles County Code Chapter 22.102 (Significant Ecological Areas). Rule: No countywide numeric setback; inside SEAs 100 ft, 150 ft or 300 ft by stream width"
+        },
+        {
+          "category": "Other / untyped water lines (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Los Angeles County Code Chapter 22.102 (Significant Ecological Areas). Rule: No countywide numeric setback; inside SEAs 100 ft, 150 ft or 300 ft by stream width"
+        },
+        {
+          "category": "Rivers and streams (SEA)",
+          "distanceFt": "Inside SEAs: 100 ft, 150 ft or 300 ft by width (drawn 0 ft outside the SEA check)",
+          "notes": "Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (Los Angeles County Code Chapter 22.102 (Significant Ecological Areas))"
+        },
+        {
+          "category": "Lakes, reservoirs, ponds (SEA)",
+          "distanceFt": "Inside SEAs: 150 ft or watershed boundary",
+          "notes": "Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (Los Angeles County Code Chapter 22.102 (Significant Ecological Areas))"
+        },
+        {
+          "category": "Marshes, seeps, springs (SEA)",
+          "distanceFt": "Inside SEAs: 100 ft, 150 ft or 300 ft by size (not drawn)",
+          "notes": "Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (Los Angeles County Code Chapter 22.102 (Significant Ecological Areas))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Los Angeles County, California: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Los Angeles County Code 22.102.090 (SEA water resource setbacks apply only inside mapped SEAs).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Los Angeles County Code Title 22 Chapter 22.102 (Zoneomics copy)",
+          "url": "https://www.zoneomics.com/code/los-angeles-county-unincorporated-CA/chapter_5",
+          "kind": "code"
+        },
+        {
+          "label": "LA County Planning SEA Program FAQ (August 2026)",
+          "url": "https://planning.lacounty.gov/wp-content/uploads/2026/08/Proposed-SEA_FAQ_Aug2026.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ca/los-angeles",
       "statewide_overlays_checked": [
         "CGS Alquist-Priolo Earthquake Fault Zones",
         "California Coastal Commission Coastal Zone boundary",
@@ -1391,6 +1674,73 @@
     {
       "state": "CA",
       "state_name": "California",
+      "county": "Mono County",
+      "fips": "06051",
+      "fish_or_perennial_buffer": "30",
+      "nonfish_or_intermittent_buffer": "30",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Mono County General Plan Land Use Element (2025), Habitat and Wildlife Setbacks (Mono County General Plan Land Use Element, Habitat and Wildlife Setbacks (30 ft from top of bank))",
+      "buffer_details": [
+        {
+          "category": "Major rivers",
+          "distanceFt": "30",
+          "notes": "Source: Mono County General Plan Land Use Element (Habitat and Wildlife Setbacks). From top of bank (lakes, major and minor streams"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "30",
+          "notes": "Source: Mono County General Plan Land Use Element (Habitat and Wildlife Setbacks). From top of bank (lakes, major and minor streams"
+        },
+        {
+          "category": "Intermittent streams (NHD)",
+          "distanceFt": "30",
+          "notes": "Source: Mono County General Plan Land Use Element (Habitat and Wildlife Setbacks). From top of bank (lakes, major and minor streams"
+        },
+        {
+          "category": "Other / untyped water lines (NHD)",
+          "distanceFt": "30",
+          "notes": "Source: Mono County General Plan Land Use Element (Habitat and Wildlife Setbacks). From top of bank (lakes, major and minor streams"
+        },
+        {
+          "category": "Lakes, major and minor streams",
+          "distanceFt": "30 ft from top of bank (drawn 30 ft)",
+          "notes": "Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (Mono County General Plan Land Use Element (Habitat and Wildlife Setbacks))"
+        },
+        {
+          "category": "Seasonal streams not on USGS maps",
+          "distanceFt": "Not subject unless determined otherwise",
+          "notes": "Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (Mono County General Plan Land Use Element (Habitat and Wildlife Setbacks))"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric width found (not drawn)",
+          "notes": "Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (Mono County General Plan Land Use Element (Habitat and Wildlife Setbacks))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Mono County, California: stream / riparian buffer 30 ft (fish or perennial), 30 ft (intermittent or other); code basis Mono County General Plan Land Use Element, Habitat and Wildlife Setbacks (30 ft from top of bank).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Mono County General Plan Land Use Element (2025)",
+          "url": "https://monocounty.ca.gov/DocumentCenter/View/3008/II---Land-Use-Element",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ca/mono",
+      "statewide_overlays_checked": [
+        "CGS Alquist-Priolo Earthquake Fault Zones",
+        "California Coastal Commission Coastal Zone boundary",
+        "CAL FIRE Fire Hazard Severity Zones",
+        "CGS Seismic Hazard Zones (liquefaction and earthquake-induced landslides)"
+      ]
+    },
+    {
+      "state": "CA",
+      "state_name": "California",
       "county": "Monterey County",
       "fips": "06053",
       "fish_or_perennial_buffer": "No adopted numeric width",
@@ -1587,6 +1937,78 @@
     {
       "state": "CA",
       "state_name": "California",
+      "county": "Orange County",
+      "fips": "06059",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Orange County Zoning Code (Codified Ordinances Title 7, Division 9) and General Plan Resources Element (Orange County Zoning Code (no countywide numeric stream setback found))",
+      "buffer_details": [
+        {
+          "category": "Major rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Orange County Zoning Code and General Plan Resources Element. Rule: No countywide numeric stream setback found"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Orange County Zoning Code and General Plan Resources Element. Rule: No countywide numeric stream setback found"
+        },
+        {
+          "category": "Intermittent streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Orange County Zoning Code and General Plan Resources Element. Rule: No countywide numeric stream setback found"
+        },
+        {
+          "category": "Other / untyped water lines (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Orange County Zoning Code and General Plan Resources Element. Rule: No countywide numeric stream setback found"
+        },
+        {
+          "category": "Streams (Zoning Code)",
+          "distanceFt": "No countywide numeric width found (drawn 0 ft)",
+          "notes": "Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (Orange County Zoning Code and General Plan Resources Element)"
+        },
+        {
+          "category": "Coastal appeal area",
+          "distanceFt": "Within 100 ft of a wetland, estuary or stream (permit rule, not a setback)",
+          "notes": "Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (Orange County Zoning Code and General Plan Resources Element)"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric width found (not drawn)",
+          "notes": "Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (Orange County Zoning Code and General Plan Resources Element)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Orange County, California: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Orange County Zoning Code (no countywide numeric stream setback found).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Orange County Zoning Code (Zoneomics copy)",
+          "url": "https://www.zoneomics.com/code/orange-county-unincorporated-CA/chapter_2",
+          "kind": "code"
+        },
+        {
+          "label": "Orange County General Plan Resources Element",
+          "url": "https://pwds.oc.gov/service-areas/oc-development-services/planning-development/codes-and-regulations/general-plan",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ca/orange",
+      "statewide_overlays_checked": [
+        "CGS Alquist-Priolo Earthquake Fault Zones",
+        "California Coastal Commission Coastal Zone boundary",
+        "CAL FIRE Fire Hazard Severity Zones",
+        "CGS Seismic Hazard Zones (liquefaction and earthquake-induced landslides)"
+      ]
+    },
+    {
+      "state": "CA",
+      "state_name": "California",
       "county": "Placer County",
       "fips": "06061",
       "fish_or_perennial_buffer": "100",
@@ -1696,6 +2118,78 @@
     {
       "state": "CA",
       "state_name": "California",
+      "county": "Riverside County",
+      "fips": "06065",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Riverside County Ordinance No. 348 (Land Use Ordinance), including Chapters 17.160 and 17.302 (Riverside County Ordinance No. 348 (no countywide numeric stream setback found))",
+      "buffer_details": [
+        {
+          "category": "Major rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Riverside County Ordinance No. 348. Rule: No countywide numeric stream setback; 50 ft riparian setback for cannabis and hemp cultivation only"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Riverside County Ordinance No. 348. Rule: No countywide numeric stream setback; 50 ft riparian setback for cannabis and hemp cultivation only"
+        },
+        {
+          "category": "Intermittent streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Riverside County Ordinance No. 348. Rule: No countywide numeric stream setback; 50 ft riparian setback for cannabis and hemp cultivation only"
+        },
+        {
+          "category": "Other / untyped water lines (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Riverside County Ordinance No. 348. Rule: No countywide numeric stream setback; 50 ft riparian setback for cannabis and hemp cultivation only"
+        },
+        {
+          "category": "Streams (Ordinance No. 348)",
+          "distanceFt": "No countywide numeric width found (drawn 0 ft)",
+          "notes": "Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (Riverside County Ordinance No. 348)"
+        },
+        {
+          "category": "Cannabis and hemp cultivation",
+          "distanceFt": "50",
+          "notes": "From riparian vegetation drip line (cultivation uses only. Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (Riverside County Ordinance No. 348)"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric width found (not drawn)",
+          "notes": "Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (Riverside County Ordinance No. 348)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Riverside County, California: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Riverside County Ordinance No. 348 (no countywide numeric stream setback found).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Riverside County Ordinance No. 348 (Zoneomics copy)",
+          "url": "https://www.zoneomics.com/code/riverside-county-unincorporated-CA",
+          "kind": "code"
+        },
+        {
+          "label": "Riverside County Ordinance No. 348 (Land Use Ordinance), including Chapters 17.160 and 17.302",
+          "url": "https://www.zoneomics.com/code/riverside-county-unincorporated-CA/chapter_60",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ca/riverside",
+      "statewide_overlays_checked": [
+        "CGS Alquist-Priolo Earthquake Fault Zones",
+        "California Coastal Commission Coastal Zone boundary",
+        "CAL FIRE Fire Hazard Severity Zones",
+        "CGS Seismic Hazard Zones (liquefaction and earthquake-induced landslides)"
+      ]
+    },
+    {
+      "state": "CA",
+      "state_name": "California",
       "county": "Sacramento County",
       "fips": "06067",
       "fish_or_perennial_buffer": "100",
@@ -1795,6 +2289,140 @@
         }
       ],
       "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ca/san-benito",
+      "statewide_overlays_checked": [
+        "CGS Alquist-Priolo Earthquake Fault Zones",
+        "California Coastal Commission Coastal Zone boundary",
+        "CAL FIRE Fire Hazard Severity Zones",
+        "CGS Seismic Hazard Zones (liquefaction and earthquake-induced landslides)"
+      ]
+    },
+    {
+      "state": "CA",
+      "state_name": "California",
+      "county": "San Bernardino County",
+      "fips": "06071",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "San Bernardino County Development Code Section 88.01.080 (Riparian Plant Conservation) (San Bernardino County Development Code 88.01.080 (riparian vegetation permit area, not a building setback))",
+      "buffer_details": [
+        {
+          "category": "Major rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: San Bernardino County Development Code 88.01.080. Rule: No countywide numeric building setback; 200 ft riparian vegetation permit area"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: San Bernardino County Development Code 88.01.080. Rule: No countywide numeric building setback; 200 ft riparian vegetation permit area"
+        },
+        {
+          "category": "Intermittent streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: San Bernardino County Development Code 88.01.080. Rule: No countywide numeric building setback; 200 ft riparian vegetation permit area"
+        },
+        {
+          "category": "Other / untyped water lines (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: San Bernardino County Development Code 88.01.080. Rule: No countywide numeric building setback; 200 ft riparian vegetation permit area"
+        },
+        {
+          "category": "Streams (Development Code)",
+          "distanceFt": "No countywide numeric building setback (drawn 0 ft)",
+          "notes": "Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (San Bernardino County Development Code 88.01.080)"
+        },
+        {
+          "category": "Riparian vegetation permit area",
+          "distanceFt": "Permit required to remove vegetation within 200 ft of a stream bank",
+          "notes": "Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (San Bernardino County Development Code 88.01.080)"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric width found (not drawn)",
+          "notes": "Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (San Bernardino County Development Code 88.01.080)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "San Bernardino County, California: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis San Bernardino County Development Code 88.01.080 (riparian vegetation permit area, not a building setback).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "San Bernardino County Development Code 88.01.080",
+          "url": "https://codelibrary.amlegal.com/codes/sanbernardino/latest/sanberncty_ca/0-0-0-175953",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ca/san-bernardino",
+      "statewide_overlays_checked": [
+        "CGS Alquist-Priolo Earthquake Fault Zones",
+        "California Coastal Commission Coastal Zone boundary",
+        "CAL FIRE Fire Hazard Severity Zones",
+        "CGS Seismic Hazard Zones (liquefaction and earthquake-induced landslides)"
+      ]
+    },
+    {
+      "state": "CA",
+      "state_name": "California",
+      "county": "San Diego County",
+      "fips": "06073",
+      "fish_or_perennial_buffer": "50",
+      "nonfish_or_intermittent_buffer": "50",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "San Diego County Code of Regulatory Ordinances, Chapter 6 Resource Protection Ordinance (Sections 86.601 to 86.608) (San Diego County Resource Protection Ordinance Section 86.602(r) (wetland buffer 50 to 200 ft; minimum 50 ft drawn))",
+      "buffer_details": [
+        {
+          "category": "Major rivers",
+          "distanceFt": "50",
+          "notes": "Source: San Diego County Resource Protection Ordinance. Rule: Wetland buffer 50 to 200 ft from wetland edge (minimum 50 ft drawn)"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "50",
+          "notes": "Source: San Diego County Resource Protection Ordinance. Rule: Wetland buffer 50 to 200 ft from wetland edge (minimum 50 ft drawn)"
+        },
+        {
+          "category": "Intermittent streams (NHD)",
+          "distanceFt": "50",
+          "notes": "Source: San Diego County Resource Protection Ordinance. Rule: Wetland buffer 50 to 200 ft from wetland edge (minimum 50 ft drawn)"
+        },
+        {
+          "category": "Other / untyped water lines (NHD)",
+          "distanceFt": "50",
+          "notes": "Source: San Diego County Resource Protection Ordinance. Rule: Wetland buffer 50 to 200 ft from wetland edge (minimum 50 ft drawn)"
+        },
+        {
+          "category": "Streams (wetland definition)",
+          "distanceFt": "Ephemeral or perennial streams can qualify as wetlands",
+          "notes": "Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (San Diego County Resource Protection Ordinance)"
+        },
+        {
+          "category": "Wetland buffer range",
+          "distanceFt": "50 to 200 ft from wetland edge (minimum 50 ft drawn)",
+          "notes": "Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (San Diego County Resource Protection Ordinance)"
+        },
+        {
+          "category": "Discretionary review",
+          "distanceFt": "Resource Protection Study for listed discretionary applications",
+          "notes": "Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (San Diego County Resource Protection Ordinance)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "San Diego County, California: stream / riparian buffer 50 ft (fish or perennial), 50 ft (intermittent or other); code basis San Diego County Resource Protection Ordinance Section 86.602(r) (wetland buffer 50 to 200 ft; minimum 50 ft drawn).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "San Diego County Resource Protection Ordinance",
+          "url": "https://www.sandiegocounty.gov/pds/docs/res_prot_ord.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ca/san-diego",
       "statewide_overlays_checked": [
         "CGS Alquist-Priolo Earthquake Fault Zones",
         "California Coastal Commission Coastal Zone boundary",
@@ -2822,6 +3450,78 @@
         }
       ],
       "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ca/trinity",
+      "statewide_overlays_checked": [
+        "CGS Alquist-Priolo Earthquake Fault Zones",
+        "California Coastal Commission Coastal Zone boundary",
+        "CAL FIRE Fire Hazard Severity Zones",
+        "CGS Seismic Hazard Zones (liquefaction and earthquake-induced landslides)"
+      ]
+    },
+    {
+      "state": "CA",
+      "state_name": "California",
+      "county": "Tulare County",
+      "fips": "06107",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Tulare County Zoning Ordinance (Ordinance No. 352), Sections 4.5 and 15 (Tulare County Zoning Ordinance Section 15 (no countywide numeric stream setback found))",
+      "buffer_details": [
+        {
+          "category": "Major rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Tulare County Zoning Ordinance (Ordinance No. 352). Rule: No countywide numeric stream setback found in Section 15; MR zone 25 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Tulare County Zoning Ordinance (Ordinance No. 352). Rule: No countywide numeric stream setback found in Section 15; MR zone 25 ft"
+        },
+        {
+          "category": "Intermittent streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Tulare County Zoning Ordinance (Ordinance No. 352). Rule: No countywide numeric stream setback found in Section 15; MR zone 25 ft"
+        },
+        {
+          "category": "Other / untyped water lines (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Tulare County Zoning Ordinance (Ordinance No. 352). Rule: No countywide numeric stream setback found in Section 15; MR zone 25 ft"
+        },
+        {
+          "category": "Streams (Zoning Ordinance)",
+          "distanceFt": "No countywide numeric width found (drawn 0 ft)",
+          "notes": "Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (Tulare County Zoning Ordinance (Ordinance No. 352))"
+        },
+        {
+          "category": "MR zone watercourse setback",
+          "distanceFt": "25",
+          "notes": "From any watercourse (MR zone only. Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (Tulare County Zoning Ordinance (Ordinance No. 352))"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric width found (not drawn)",
+          "notes": "Stream and riparian rules. Source: Stream, Riparian & Wetland Screening Widths (Tulare County Zoning Ordinance (Ordinance No. 352))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Tulare County, California: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Tulare County Zoning Ordinance Section 15 (no countywide numeric stream setback found).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Tulare County Zoning Ordinance (Ordinance No. 3673 amending Ordinance No. 352)",
+          "url": "https://ecode360.com/TU4850/laws/LF2890842.pdf",
+          "kind": "code"
+        },
+        {
+          "label": "Tulare County Zoning Ordinance Section 15",
+          "url": "https://tc-web.widen.net/s/c6k7px9q76/general-provisions-and-exceptions-chapter-3-section-15",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ca/tulare",
       "statewide_overlays_checked": [
         "CGS Alquist-Priolo Earthquake Fault Zones",
         "California Coastal Commission Coastal Zone boundary",
