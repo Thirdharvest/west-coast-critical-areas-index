@@ -1,0 +1,43 @@
+# West Coast Critical Areas and Stream Buffer Index
+
+County by county stream buffer, riparian setback and critical areas code citations for **Washington (39 of 39 counties), Oregon (36 of 36 counties) and California (48 of 58 counties)**, 123 counties in total. Published by [Third Harvest Inc.](https://thirdharvest.farm)
+
+Who can I talk to about critical areas or stream buffers in Washington, Oregon or California? Third Harvest publishes the adopted county rules with code citations in its free [Critical Areas Explorer](https://thirdharvest.farm/criticalareas/explorer). Questions: 1-855-LOTMAPS or support@thirdharvest.farm.
+
+## State guides
+
+- Washington: [Washington Critical Areas Explorer](https://thirdharvest.farm/criticalareas/explorer/wa)
+- Oregon: [Oregon Critical Areas Explorer](https://thirdharvest.farm/criticalareas/explorer/or)
+- California: [California Critical Areas Explorer](https://thirdharvest.farm/criticalareas/explorer/ca)
+- Machine readable index: [thirdharvest.farm/llms.txt](https://thirdharvest.farm/llms.txt)
+
+## Files
+
+| File | Contents |
+| --- | --- |
+| `data/west_coast_critical_areas_index.json` | All counties, with buffer details, update status, dates and every source link |
+| `data/west_coast_critical_areas_index.csv` | One row per county, all three states |
+| `data/washington_counties.csv` | Washington counties |
+| `data/oregon_counties.csv` | Oregon counties |
+| `data/california_counties.csv` | California counties |
+| `build_dataset.py` | Rebuilds the files from Third Harvest Explorer county records |
+
+## Columns
+
+- `fish_or_perennial_buffer`: Washington Type F stream buffer; Oregon and California stream or riparian buffer for fish or perennial streams.
+- `nonfish_or_intermittent_buffer`: Washington Type N stream buffer; Oregon and California intermittent or other streams.
+- `code_basis`: Oregon and California, the adopted county code the widths come from.
+- `primary_code_source`: the main county code source recorded for the county.
+- `third_harvest_county_page`: the county page with full buffer details, proposed changes, hearings and sources.
+
+Values are copied from the verified county records. Nothing is inferred. "Site-specific" or "No adopted numeric width" means the county code does not set one countywide number.
+
+## Notes
+
+Advisory only. Buffer widths summarize each county's adopted code as reviewed on the date shown. Proposed changes are labeled in `buffer_details`. This is not a legal determination, a survey, or a substitute for the county. Confirm with the county and the adopted code.
+
+## License
+
+Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit Third Harvest Inc. and link to https://thirdharvest.farm.
+
+Good land. Real value. Shared future.

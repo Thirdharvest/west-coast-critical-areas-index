@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: West Coast Critical Areas and Stream Buffer Index
+message: Please cite this dataset as below and link to https://thirdharvest.farm.
+type: dataset
+authors:
+  - name: Third Harvest Inc.
+url: https://thirdharvest.farm/criticalareas/explorer
+license: CC-BY-4.0
+date-released: 2026-12-24
