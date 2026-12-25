@@ -7,10 +7,11 @@
     "county_counts": {
       "Washington": 39,
       "Oregon": 36,
-      "California": 58
+      "California": 58,
+      "Idaho": 44
     },
-    "total_counties": 133,
-    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 133 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58).",
+    "total_counties": 177,
+    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 177 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44).",
     "slogan": "Good land. Real value. Shared future.",
     "license": "CC BY 4.0",
     "note": "Advisory only. Buffer widths summarize each county's adopted code as reviewed on the date shown. Proposed changes are labeled in buffer_details. Not a legal determination."
@@ -3791,6 +3792,1960 @@
         "CAL FIRE Fire Hazard Severity Zones",
         "CGS Seismic Hazard Zones (liquefaction and earthquake-induced landslides)"
       ]
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Ada County",
+      "fips": "16001",
+      "fish_or_perennial_buffer": "30",
+      "nonfish_or_intermittent_buffer": "30",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Ada County Code Title 8 (Zoning), Sections 8-5-9 and 8-2-29 (Ada County Code Section 8-5-9 (subdivision watercourse structural setback))",
+      "buffer_details": [
+        {
+          "category": "Major rivers and the Boise River",
+          "distanceFt": "30 ft structural setback (8-5-9); 100 ft from the floodway boundary inside the Boise River Greenway Overlay (8-2-29)",
+          "notes": "Source: Ada County Code Title 8 (Sections 8-5-9 and 8-2-29). Drawn on report maps: 30 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "30 ft structural setback from the normal high-water line (8-5-9)",
+          "notes": "Source: Ada County Code Title 8 (Sections 8-5-9 and 8-2-29). Drawn on report maps: 30 ft"
+        },
+        {
+          "category": "Intermittent streams (NHD)",
+          "distanceFt": "30 ft structural setback from the normal high-water line (8-5-9)",
+          "notes": "Source: Ada County Code Title 8 (Sections 8-5-9 and 8-2-29). Drawn on report maps: 30 ft"
+        },
+        {
+          "category": "Other / untyped water lines (NHD), including covered watercourses",
+          "distanceFt": "30 ft structural setback (8-5-9, covered or uncovered)",
+          "notes": "Source: Ada County Code Title 8 (Sections 8-5-9 and 8-2-29). Drawn on report maps: 30 ft"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Ada County, Idaho: stream / riparian buffer 30 ft (fish or perennial), 30 ft (intermittent or other); code basis Ada County Code Section 8-5-9 (subdivision watercourse structural setback).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Ada County Code Section 8-5-9 Watercourses",
+          "url": "https://codelibrary.amlegal.com/codes/adacountyid/latest/adacounty_id/0-0-0-29801",
+          "kind": "code"
+        },
+        {
+          "label": "Ada County Code Section 8-2-29 Boise River Greenway Overlay District",
+          "url": "https://codelibrary.amlegal.com/codes/adacountyid/latest/adacounty_id",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/ada"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Adams County",
+      "fips": "16003",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Adams County Zoning Ordinance 2006-3, Planning and Zoning Ordinance 2026-03, and Flood Damage Prevention Ordinance 2021-01 (Adams County Zoning Ordinance 2006-3 and Flood Damage Prevention Ordinance 2021-01 (no countywide numeric stream or riparian setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Adams County Zoning Ordinance 2006-3 and Flood Damage Prevention Ordinance 2021-01. Rule: No countywide numeric stream or riparian setback verified"
+        },
+        {
+          "category": "Perennial and intermittent streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Adams County Zoning Ordinance 2006-3 and Flood Damage Prevention Ordinance 2021-01. Rule: No countywide numeric width verified"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Adams County, Idaho: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Adams County Zoning Ordinance 2006-3 and Flood Damage Prevention Ordinance 2021-01 (no countywide numeric stream or riparian setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Adams County Zoning Ordinance 2006-3 and Flood Damage Prevention Ordinance 2021-01",
+          "url": "https://www.co.adams.id.us/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/adams"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Bannock County",
+      "fips": "16005",
+      "fish_or_perennial_buffer": "100",
+      "nonfish_or_intermittent_buffer": "100",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Bannock County Land Use and Development Ordinance (effective December 14, 2026), Section 3.4 (Setbacks from Waterways) (Bannock County Land Use and Development Ordinance Section 3.4 (rivers, lakes and streams: 100 ft from high water mark))",
+      "buffer_details": [
+        {
+          "category": "Rivers, lakes and streams",
+          "distanceFt": "100 ft from high water mark (3.4)",
+          "notes": "Source: Bannock County Land Use and Development Ordinance, Section 3.4. Drawn on report maps: 100 ft"
+        },
+        {
+          "category": "Canals",
+          "distanceFt": "20 ft from easement / ROW (3.4)",
+          "notes": "Source: Bannock County Land Use and Development Ordinance, Section 3.4. Drawn on report maps: Not drawn separately"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "100 ft from high water mark (3.4)",
+          "notes": "Source: Bannock County Land Use and Development Ordinance, Section 3.4. Drawn on report maps: 100 ft"
+        },
+        {
+          "category": "Intermittent streams (NHD)",
+          "distanceFt": "100 ft from high water mark (3.4)",
+          "notes": "Source: Bannock County Land Use and Development Ordinance, Section 3.4. Drawn on report maps: 100 ft"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Bannock County, Idaho: stream / riparian buffer 100 ft (fish or perennial), 100 ft (intermittent or other); code basis Bannock County Land Use and Development Ordinance Section 3.4 (rivers, lakes and streams: 100 ft from high water mark).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Bannock County Land Use and Development Ordinance (December 2026)",
+          "url": "https://www.bannockcounty.gov/wp-content/uploads/2026/12/2026-05-Land-Use-and-Development-Ordinance-December-10-2026.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/bannock"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Bear Lake County",
+      "fips": "16007",
+      "fish_or_perennial_buffer": "25",
+      "nonfish_or_intermittent_buffer": "25",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Bear Lake County Land Use Ordinances (2024), Table 2 (Bear Lake County Land Use Ordinances (2024), Table 2 (all other tributaries 25 ft; Bear River 75 ft from the ordinary high water mark))",
+      "buffer_details": [
+        {
+          "category": "All other tributaries",
+          "distanceFt": "25 ft (Table 2)",
+          "notes": "Source: Bear Lake County Land Use Ordinances (2024), Table 2. Drawn on report maps: 25 ft"
+        },
+        {
+          "category": "Bear River (ordinary high water)",
+          "distanceFt": "75 ft in most districts; Industrial 100 ft (Table 2)",
+          "notes": "Source: Bear Lake County Land Use Ordinances (2024), Table 2. Drawn on report maps: Not drawn separately"
+        },
+        {
+          "category": "Lake setback",
+          "distanceFt": "25 ft in the LS district (Table 2)",
+          "notes": "Source: Bear Lake County Land Use Ordinances (2024), Table 2. Drawn on report maps: Not drawn separately"
+        },
+        {
+          "category": "Irrigation ditch or canal",
+          "distanceFt": "15 ft (Table 2)",
+          "notes": "Source: Bear Lake County Land Use Ordinances (2024), Table 2. Drawn on report maps: Not drawn"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Bear Lake County, Idaho: stream / riparian buffer 25 ft (fish or perennial), 25 ft (intermittent or other); code basis Bear Lake County Land Use Ordinances (2024), Table 2 (all other tributaries 25 ft; Bear River 75 ft from the ordinary high water mark).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Bear Lake County Land Use Ordinances 2024",
+          "url": "https://www.bearlakecounty.info/uploads/2/8/6/7/28674675/bl_county_land_use_ordinance_2024.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/bear-lake"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Benewah County",
+      "fips": "16009",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Benewah County Code Title 9 (Subdivision Regulations) and Title 10 (Flood Control) (Benewah County Code Title 9 and Title 10 (no countywide numeric stream or riparian setback found))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Benewah County Code Title 10 (Flood Control). Rule: No countywide numeric stream or riparian setback found in Title 10"
+        },
+        {
+          "category": "Watercourse alteration in a flood hazard area",
+          "distanceFt": "Idaho stream channel alteration permit approval required (Title 10)",
+          "notes": "Source: Benewah County Code Title 10 (Flood Control). Drawn on report maps: Not a setback"
+        },
+        {
+          "category": "Perennial and intermittent streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Benewah County Code Title 10 (Flood Control). Rule: No countywide numeric width found"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No numeric countywide wetland setback found",
+          "notes": "Source: Benewah County Code Title 10 (Flood Control). Drawn on report maps: Not drawn"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Benewah County, Idaho: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Benewah County Code Title 9 and Title 10 (no countywide numeric stream or riparian setback found).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Benewah County Code Title 10 Flood Control",
+          "url": "https://codelibrary.amlegal.com/codes/benewahco_id/latest/overview",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/benewah"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Bingham County",
+      "fips": "16011",
+      "fish_or_perennial_buffer": "100",
+      "nonfish_or_intermittent_buffer": "100",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Bingham County Code Title 10 (Zoning Regulations), Section 10-6-5 (Setback From Waterways) (Bingham County Code Section 10-6-5 (rivers, lakes and flowing streams: 100 ft from the high water mark))",
+      "buffer_details": [
+        {
+          "category": "Rivers, lakes and flowing streams",
+          "distanceFt": "100 ft from the high water mark (10-6-5)",
+          "notes": "Source: Bingham County Code Title 10, Section 10-6-5 (Setback From Waterways). Drawn on report maps: 100 ft"
+        },
+        {
+          "category": "American Falls Reservoir",
+          "distanceFt": "300 ft from the high water mark (10-6-5)",
+          "notes": "Source: Bingham County Code Title 10, Section 10-6-5 (Setback From Waterways). Drawn on report maps: Not drawn separately"
+        },
+        {
+          "category": "Canals",
+          "distanceFt": "50 ft unless the Canal Board approves less in writing (10-6-5)",
+          "notes": "Source: Bingham County Code Title 10, Section 10-6-5 (Setback From Waterways). Drawn on report maps: Not drawn separately"
+        },
+        {
+          "category": "Perennial and intermittent streams (NHD)",
+          "distanceFt": "100 ft from the high water mark (10-6-5)",
+          "notes": "Source: Bingham County Code Title 10, Section 10-6-5 (Setback From Waterways). Drawn on report maps: 100 ft"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Bingham County, Idaho: stream / riparian buffer 100 ft (fish or perennial), 100 ft (intermittent or other); code basis Bingham County Code Section 10-6-5 (rivers, lakes and flowing streams: 100 ft from the high water mark).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Bingham County Code Title 10",
+          "url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/BinghamCountyCodeTitle10.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/bingham"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Blaine County",
+      "fips": "16013",
+      "fish_or_perennial_buffer": "50 to 75",
+      "nonfish_or_intermittent_buffer": "25",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Blaine County Code Title 9, Chapter 17 (Floodplain Overlay District and Riparian Setback District), Section 9-17-7 (Blaine County Code Section 9-17-7(D))",
+      "buffer_details": [
+        {
+          "category": "Class 1 stream: Big Wood River",
+          "distanceFt": "75 ft riparian setback (9-17-7.D.1)",
+          "notes": "Source: Blaine County Code Title 9, Chapter 17, Section 9-17-7. Drawn on report maps: 75 ft"
+        },
+        {
+          "category": "Class 2 streams: East Fork Big Wood River, Little Wood River, Salmon River (Upper), Smiley Creek, Trail Creek, Warm Springs Creek",
+          "distanceFt": "50 ft riparian setback (9-17-7.D.2)",
+          "notes": "Source: Blaine County Code Title 9, Chapter 17, Section 9-17-7. Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Class 3 and Class 4 streams, and other perennial or intermittent NHD streams",
+          "distanceFt": "25 ft riparian setback (9-17-7.D.3 and D.4)",
+          "notes": "Source: Blaine County Code Title 9, Chapter 17, Section 9-17-7. Drawn on report maps: 25 ft"
+        },
+        {
+          "category": "Critical habitat streams, including the Salmon River and all its tributaries",
+          "distanceFt": "100 ft perennial, 50 ft intermittent (9-17-7.D.5)",
+          "notes": "Source: Blaine County Code Title 9, Chapter 17, Section 9-17-7. Drawn on report maps: Not drawn separately"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Blaine County, Idaho: stream / riparian buffer 50 to 75 ft (fish or perennial), 25 ft (intermittent or other); code basis Blaine County Code Section 9-17-7(D).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Blaine County Code Chapter 17 Floodplain Overlay and Riparian Setback District",
+          "url": "https://codelibrary.amlegal.com/codes/blainecountyid/latest/blaineco_id/0-0-0-10925",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/blaine"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Boise County",
+      "fips": "16015",
+      "fish_or_perennial_buffer": "25",
+      "nonfish_or_intermittent_buffer": "25",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Boise County Unified Land Use Ordinance, Sections 3.1.D.2 and 5.5.A.6.c (Boise County Unified Land Use Ordinance Sections 3.1.D.2 and 5.5.A.6.c (width of the stream or 25 ft, whichever is greater, from the top of the stream bank))",
+      "buffer_details": [
+        {
+          "category": "Streams",
+          "distanceFt": "25",
+          "notes": "Source: Boise County Unified Land Use Ordinance, Sections 3.1.D.2 and 5.5.A.6.c. Rule: Width of the stream or 25 ft, whichever is greater, from the top of the stream bank (3.1.D.2 and 5.5.A.6.c). Minimum"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "25",
+          "notes": "Source: Boise County Unified Land Use Ordinance, Sections 3.1.D.2 and 5.5.A.6.c. Minimum"
+        },
+        {
+          "category": "Intermittent streams (NHD)",
+          "distanceFt": "25",
+          "notes": "Source: Boise County Unified Land Use Ordinance, Sections 3.1.D.2 and 5.5.A.6.c. Minimum"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Boise County, Idaho: stream / riparian buffer 25 ft (fish or perennial), 25 ft (intermittent or other); code basis Boise County Unified Land Use Ordinance Sections 3.1.D.2 and 5.5.A.6.c (width of the stream or 25 ft, whichever is greater, from the top of the stream bank).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Boise County Unified Land Use Ordinance",
+          "url": "https://www.boisecounty.us/wp-content/uploads/2024/03/Signed-ULO-2024-002-Website.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/boise"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Bonner County",
+      "fips": "16017",
+      "fish_or_perennial_buffer": "40 to 75",
+      "nonfish_or_intermittent_buffer": "40 to 75",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Bonner County Revised Code Title 12, Chapter 7 (Environmental Standards), Sections 12-711 and 12-733 (Bonner County Revised Code Section 12-711)",
+      "buffer_details": [
+        {
+          "category": "Rivers, streams and creeks shown on the NHD (perennial)",
+          "distanceFt": "75 ft shoreline setback (12-711.A.2)",
+          "notes": "Source: Bonner County Revised Code Title 12, Sections 12-711 and 12-733. Drawn on report maps: 75 ft"
+        },
+        {
+          "category": "Intermittent streams shown on the NHD",
+          "distanceFt": "40 ft shoreline setback (12-711.A.1)",
+          "notes": "Source: Bonner County Revised Code Title 12, Sections 12-711 and 12-733. Drawn on report maps: 40 ft"
+        },
+        {
+          "category": "Lakes, sloughs, ponds, Clark Fork and Pend Oreille rivers",
+          "distanceFt": "40 ft shoreline setback (12-711.A.1)",
+          "notes": "Source: Bonner County Revised Code Title 12, Sections 12-711 and 12-733. Drawn on report maps: 40 ft where mapped as streams"
+        },
+        {
+          "category": "Other / untyped water lines (NHD)",
+          "distanceFt": "75 ft shoreline setback for flowing bodies of water (12-711.A.2)",
+          "notes": "Source: Bonner County Revised Code Title 12, Sections 12-711 and 12-733. Drawn on report maps: 75 ft"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Bonner County, Idaho: stream / riparian buffer 40 to 75 ft (fish or perennial), 40 to 75 ft (intermittent or other); code basis Bonner County Revised Code Section 12-711.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Bonner County Revised Code Section 12-711 Shoreline Setbacks",
+          "url": "https://codelibrary.amlegal.com/codes/bonnercountyid/latest/bonnercounty_id/0-0-0-3854",
+          "kind": "code"
+        },
+        {
+          "label": "Bonner County Revised Code Section 12-733 Wetland Buffers And Setbacks",
+          "url": "https://codelibrary.amlegal.com/codes/bonnercountyid/latest/bonnercounty_id/0-0-0-4080",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/bonner"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Bonneville County",
+      "fips": "16019",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Bonneville County Code Chapter 156 (Zoning), Section 156.034 (Flood Channels and Water Courses), and Chapter 154 (Flood Damage Prevention) (Bonneville County Code Chapter 154 (Flood Damage Prevention) and Chapter 156 (Zoning); no numeric countywide stream setback verified)",
+      "buffer_details": [
+        {
+          "category": "Rivers, streams and watercourses",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Bonneville County Code Chapter 154 (Flood Damage Prevention) and Chapter 156 (Zoning). Rule: No numeric countywide stream setback verified; Chapter 154 refers to a stream setback without a width"
+        },
+        {
+          "category": "Flood channels and water courses (Zoning 156.034)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Bonneville County Code Chapter 154 (Flood Damage Prevention) and Chapter 156 (Zoning). Rule: Zoning section listed; no numeric width verified"
+        },
+        {
+          "category": "Floodplain and floodway",
+          "distanceFt": "FEMA special flood hazard area and floodway rules (Chapter 154)",
+          "notes": "Source: Bonneville County Code Chapter 154 (Flood Damage Prevention) and Chapter 156 (Zoning). Drawn on report maps: Not drawn as a stream band"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Bonneville County, Idaho: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Bonneville County Code Chapter 154 (Flood Damage Prevention) and Chapter 156 (Zoning); no numeric countywide stream setback verified.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Bonneville County Flood Damage Prevention Ordinance (Chapter 154)",
+          "url": "https://www.bonnevillecountyidaho.gov/planning-and-zoning",
+          "kind": "code"
+        },
+        {
+          "label": "Bonneville County Code Chapter 156 Zoning",
+          "url": "https://codelibrary.amlegal.com/codes/bonnevillecoid/latest/bonnevilleco_id/0-0-0-3772",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/bonneville"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Boundary County",
+      "fips": "16021",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Boundary County Zoning and Subdivision Ordinance 9B18LOV2 (Ordinance 2019-1, as amended) (Boundary County Zoning and Subdivision Ordinance 9B18LOV2 (no countywide numeric stream or riparian setback found))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Boundary County Zoning and Subdivision Ordinance 9B18LOV2. Rule: No countywide numeric stream or riparian setback found"
+        },
+        {
+          "category": "Junkyards",
+          "distanceFt": "300 ft from an identified wetland or the normal high-water mark (10.5.3.2)",
+          "notes": "Source: Boundary County Zoning and Subdivision Ordinance 9B18LOV2. Drawn on report maps: Not drawn"
+        },
+        {
+          "category": "Wetlands/Riparian Area Overlay",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Boundary County Zoning and Subdivision Ordinance 9B18LOV2. Rule: Notice and mapping; no numeric setback (16.3)"
+        },
+        {
+          "category": "Perennial and intermittent streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Boundary County Zoning and Subdivision Ordinance 9B18LOV2. Rule: No countywide numeric width found"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Boundary County, Idaho: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Boundary County Zoning and Subdivision Ordinance 9B18LOV2 (no countywide numeric stream or riparian setback found).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Boundary County Zoning and Subdivision Ordinance",
+          "url": "http://www2.boundarycountyid.org/planning/9B18LO/v2",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/boundary"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Butte County",
+      "fips": "16023",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Butte County, Idaho Zoning Ordinance, Chapter 13 Floodplain Overlay Zone, and Chapter 19 Performance Standards (Butte County, Idaho Zoning Ordinance (no countywide numeric stream or riparian setback verified; yard setbacks are measured from property lines))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Butte County, Idaho Zoning Ordinance, Chapter 13 Floodplain Overlay Zone, and Chapter 19 Performance Standards. Rule: No countywide numeric stream or riparian setback verified"
+        },
+        {
+          "category": "Perennial and intermittent streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Butte County, Idaho Zoning Ordinance, Chapter 13 Floodplain Overlay Zone, and Chapter 19 Performance Standards. Rule: No countywide numeric width verified"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Butte County, Idaho: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Butte County, Idaho Zoning Ordinance (no countywide numeric stream or riparian setback verified; yard setbacks are measured from property lines).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Butte County, Idaho Zoning Ordinance, Chapter 13 Floodplain Overlay Zone, and Chapter 19 Performance Standards",
+          "url": "https://buttecountyid.us/planning-zoning-ordinances/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/butte"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Camas County",
+      "fips": "16025",
+      "fish_or_perennial_buffer": "50",
+      "nonfish_or_intermittent_buffer": "50",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Camas County Zoning Ordinance, Section 17 (Streamside and Lakeshore Corridors) (Camas County Zoning Ordinance Section 17 (minimum 50 ft from rivers, streams, lakes, reservoirs, ponds and other water bodies, from the mean high water mark))",
+      "buffer_details": [
+        {
+          "category": "Rivers, streams, lakes, reservoirs, ponds and other water bodies",
+          "distanceFt": "50",
+          "notes": "Source: Camas County Zoning Ordinance, Section 17 (Streamside and Lakeshore Corridors). Rule: Minimum 50 ft from the mean high water mark (Section 17)"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "50 ft (Section 17)",
+          "notes": "Source: Camas County Zoning Ordinance, Section 17 (Streamside and Lakeshore Corridors). Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Intermittent streams (NHD)",
+          "distanceFt": "50 ft (Section 17)",
+          "notes": "Source: Camas County Zoning Ordinance, Section 17 (Streamside and Lakeshore Corridors). Drawn on report maps: 50 ft"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Camas County, Idaho: stream / riparian buffer 50 ft (fish or perennial), 50 ft (intermittent or other); code basis Camas County Zoning Ordinance Section 17 (minimum 50 ft from rivers, streams, lakes, reservoirs, ponds and other water bodies, from the mean high water mark).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Camas County Zoning Ordinance",
+          "url": "https://camascounty.id.gov/wp-content/uploads/2024/06/ADOPTED-ZONING-ORDINANCE-Revised-2023-1.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/camas"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Canyon County",
+      "fips": "16027",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Canyon County Code Chapter 7 (Zoning Regulations) (Canyon County Code Chapter 7 (no countywide numeric stream or riparian setback found))",
+      "buffer_details": [
+        {
+          "category": "Major rivers (Boise, Snake)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Canyon County Code Chapter 7 (Zoning Regulations). Rule: No countywide numeric stream or riparian setback found"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Canyon County Code Chapter 7 (Zoning Regulations). Rule: No countywide numeric stream or riparian setback found"
+        },
+        {
+          "category": "Intermittent streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Canyon County Code Chapter 7 (Zoning Regulations). Rule: No countywide numeric stream or riparian setback found"
+        },
+        {
+          "category": "Other / untyped water lines (NHD), canals and drains",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Canyon County Code Chapter 7 (Zoning Regulations). Rule: No countywide numeric setback found"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Canyon County, Idaho: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Canyon County Code Chapter 7 (no countywide numeric stream or riparian setback found).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Canyon County Code",
+          "url": "https://codelibrary.amlegal.com/codes/canyoncountyid/latest/canyoncounty_id/0-0-0-1",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/canyon"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Caribou County",
+      "fips": "16029",
+      "fish_or_perennial_buffer": "100",
+      "nonfish_or_intermittent_buffer": "100",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Caribou County Zoning Ordinance (2020), Riparian Setbacks (for example Section 3.07.03) (Caribou County Zoning Ordinance (2020) Riparian Setbacks (all structures 100 ft from any stream or riparian area))",
+      "buffer_details": [
+        {
+          "category": "Any stream or riparian area",
+          "distanceFt": "100",
+          "notes": "Source: Caribou County Zoning Ordinance (2020), Riparian Setbacks. For all structures (Riparian Setbacks"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "100",
+          "notes": "Source: Caribou County Zoning Ordinance (2020), Riparian Setbacks"
+        },
+        {
+          "category": "Intermittent streams (NHD)",
+          "distanceFt": "100",
+          "notes": "Source: Caribou County Zoning Ordinance (2020), Riparian Setbacks"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Caribou County, Idaho: stream / riparian buffer 100 ft (fish or perennial), 100 ft (intermittent or other); code basis Caribou County Zoning Ordinance (2020) Riparian Setbacks (all structures 100 ft from any stream or riparian area).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Caribou County Zoning Ordinance 2020",
+          "url": "https://cms7files.revize.com/cariboucounty/P&Z/Ordinances/2020%20Zoning%20Ordinance.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/caribou"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Cassia County",
+      "fips": "16031",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Cassia County Code Title 9 (Zoning Regulations), Chapter 9 (Performance Standards), and Title 12 (Flood Damage Prevention) (Cassia County Code Title 9, Chapter 9 (no countywide numeric stream or riparian setback for general development found; Snake River conditional use rule only))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Cassia County Code Title 9, Chapter 9 (Performance Standards). Rule: No countywide numeric stream or riparian setback found in Title 9"
+        },
+        {
+          "category": "Snake River",
+          "distanceFt": "Conditional use permit if closer than 100 ft from a line 5 ft above the high water mark (Title 9, Chapter 9.R)",
+          "notes": "Source: Cassia County Code Title 9, Chapter 9 (Performance Standards). Drawn on report maps: Not drawn countywide"
+        },
+        {
+          "category": "Perennial and intermittent streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Cassia County Code Title 9, Chapter 9 (Performance Standards). Rule: No countywide numeric width found"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No numeric countywide wetland setback found",
+          "notes": "Source: Cassia County Code Title 9, Chapter 9 (Performance Standards). Drawn on report maps: Not drawn"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Cassia County, Idaho: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Cassia County Code Title 9, Chapter 9 (no countywide numeric stream or riparian setback for general development found; Snake River conditional use rule only).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Cassia County Code",
+          "url": "https://www.cassia.gov/county-code",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/cassia"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Clark County",
+      "fips": "16033",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Clark County Development Code (subdivision open space standards and stream or riparian corridor setback definition) (Clark County Development Code (no countywide numeric stream building setback verified; subdivision open space list mentions buffer zones of at least 75 ft))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Clark County Development Code. Rule: No countywide numeric stream or riparian setback verified"
+        },
+        {
+          "category": "Subdivision open space list",
+          "distanceFt": "Buffer zones of at least 75 ft width along perennial and intermittent streams",
+          "notes": "Source: Clark County Development Code. Drawn on report maps: Not drawn as a building setback"
+        },
+        {
+          "category": "Perennial and intermittent streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Clark County Development Code. Rule: No countywide numeric width verified"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Clark County, Idaho: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Clark County Development Code (no countywide numeric stream building setback verified; subdivision open space list mentions buffer zones of at least 75 ft).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Clark County Development Code",
+          "url": "https://www.clark-co.id.gov/DocumentCenter/View/242/Development-Code",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/clark"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Clearwater County",
+      "fips": "16035",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Clearwater County Land Use Ordinance 51 (amended March 31, 2025) (Clearwater County Land Use Ordinance 51 amended March 31, 2025 (no countywide numeric stream or riparian setback found))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Clearwater County Land Use Ordinance 51 (amended March 31, 2025). Rule: No countywide numeric stream or riparian setback verified"
+        },
+        {
+          "category": "Perennial and intermittent streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Clearwater County Land Use Ordinance 51 (amended March 31, 2025). Rule: No countywide numeric width verified"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Clearwater County, Idaho: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Clearwater County Land Use Ordinance 51 amended March 31, 2025 (no countywide numeric stream or riparian setback found).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Clearwater County Land Use Ordinance 51 (amended March 31, 2025)",
+          "url": "https://cms3.revize.com/revize/clearwaternew/Clearwater%20County%20Land%20Use%20Ordinance%2051%20Amended%203-31-25.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/clearwater"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Custer County",
+      "fips": "16037",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Custer County Ordinance No. 2007-09 (zoning), Custer County Know Before You Build setback table, and Custer County Flood Damage Prevention Ordinance (Custer County Ordinance No. 2007-09 and Know Before You Build setback table (property line and road setbacks only; no countywide numeric stream setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Custer County Ordinance No. 2007-09, Know Before You Build setback table, and Flood Damage Prevention Ordinance. Rule: No countywide numeric stream or riparian setback verified"
+        },
+        {
+          "category": "Special flood hazard A zones without base flood elevations",
+          "distanceFt": "No encroachment within the width of the stream or fifty feet, whichever is greater, unless an engineer certifies no flood increase",
+          "notes": "Source: Custer County Ordinance No. 2007-09, Know Before You Build setback table, and Flood Damage Prevention Ordinance. Drawn on report maps: Not drawn countywide"
+        },
+        {
+          "category": "Perennial and intermittent streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Custer County Ordinance No. 2007-09, Know Before You Build setback table, and Flood Damage Prevention Ordinance. Rule: No countywide numeric width verified"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Custer County, Idaho: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Custer County Ordinance No. 2007-09 and Know Before You Build setback table (property line and road setbacks only; no countywide numeric stream setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Custer County Ordinance No. 2007-09, Know Before You Build setback table, and Flood Damage Prevention Ordinance",
+          "url": "https://custercountyidaho.org/wp-content/uploads/KNOW-BEFORE-YOU-BUILD.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/custer"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Elmore County",
+      "fips": "16039",
+      "fish_or_perennial_buffer": "30",
+      "nonfish_or_intermittent_buffer": "30",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Elmore County Zoning and Development Ordinance Title 10, Chapter 1, Section 10-1-13 (Watercourses) and Title 7, Chapter 2 (Area of Critical Concern Overlay) (Elmore County Zoning and Development Ordinance Section 10-1-13.A (subdivision watercourse structural setback))",
+      "buffer_details": [
+        {
+          "category": "All watercourses (subdivisions)",
+          "distanceFt": "30 ft minimum structural setback from the normal high-water line (10-1-13.A)",
+          "notes": "Source: Elmore County Zoning and Development Ordinance, Section 10-1-13. Drawn on report maps: 30 ft"
+        },
+        {
+          "category": "Boise River floodway, Area of Critical Concern Overlay",
+          "distanceFt": "100 ft for structures and fences other than agricultural (Title 7, Chapter 2)",
+          "notes": "Source: Elmore County Zoning and Development Ordinance, Section 10-1-13. Drawn on report maps: Not drawn separately"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "30 ft minimum structural setback (10-1-13.A)",
+          "notes": "Source: Elmore County Zoning and Development Ordinance, Section 10-1-13. Drawn on report maps: 30 ft"
+        },
+        {
+          "category": "Intermittent streams (NHD)",
+          "distanceFt": "30 ft minimum structural setback (10-1-13.A)",
+          "notes": "Source: Elmore County Zoning and Development Ordinance, Section 10-1-13. Drawn on report maps: 30 ft"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Elmore County, Idaho: stream / riparian buffer 30 ft (fish or perennial), 30 ft (intermittent or other); code basis Elmore County Zoning and Development Ordinance Section 10-1-13.A (subdivision watercourse structural setback).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Elmore County Title 10 Chapter 1 Subdivision Requirements",
+          "url": "https://elmorecounty.org/wp-content/uploads/Title-10-Ch.-1-SUBDIVISION-REQUIREMENTS-AND-REGULATIONS.pdf",
+          "kind": "code"
+        },
+        {
+          "label": "Elmore County Title 7 Chapter 2 Land Use Tables and Zoning Districts",
+          "url": "https://elmorecounty.org/wp-content/uploads/Adopted-Title-7-Chapter-2.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/elmore"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Franklin County",
+      "fips": "16041",
+      "fish_or_perennial_buffer": "50",
+      "nonfish_or_intermittent_buffer": "50",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Franklin County Development Code (Ordinance 2025-09-08, effective September 17, 2025, amended April 27, 2026), Minimum stream setbacks (Franklin County Development Code, Minimum stream setbacks (50 ft from ordinary high-water mark or top of bank plus 35 ft, whichever is greater))",
+      "buffer_details": [
+        {
+          "category": "Surface waters, excluding irrigation canals and ditches",
+          "distanceFt": "50 ft from the ordinary high-water mark or top of bank plus 35 ft, whichever is greater",
+          "notes": "Source: Franklin County Development Code, Minimum stream setbacks. Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Irrigation canals and ditches",
+          "distanceFt": "Excluded from the minimum stream setback",
+          "notes": "Source: Franklin County Development Code, Minimum stream setbacks. Drawn on report maps: Not drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "50 ft minimum; top of bank plus 35 ft if greater",
+          "notes": "Source: Franklin County Development Code, Minimum stream setbacks. Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Intermittent streams (NHD)",
+          "distanceFt": "50 ft minimum; top of bank plus 35 ft if greater",
+          "notes": "Source: Franklin County Development Code, Minimum stream setbacks. Drawn on report maps: 50 ft"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Franklin County, Idaho: stream / riparian buffer 50 ft (fish or perennial), 50 ft (intermittent or other); code basis Franklin County Development Code, Minimum stream setbacks (50 ft from ordinary high-water mark or top of bank plus 35 ft, whichever is greater).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Franklin County Development Code",
+          "url": "https://www.franklincountyidaho.org/County%20Ordinances/Development%20Code.Clean%20Copy.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/franklin"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Fremont County",
+      "fips": "16043",
+      "fish_or_perennial_buffer": "75",
+      "nonfish_or_intermittent_buffer": "75",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Fremont County Development Code (2011 Edition, with revisions as of March 2025), Section 5.11 and Table 5.2 (Fremont County Development Code Section 5.11.010 and Table 5.2 (required building setback 75 ft from the average annual high water mark))",
+      "buffer_details": [
+        {
+          "category": "Major rivers and streams, perennial and intermittent streams, and other streams",
+          "distanceFt": "75 ft required building setback (Table 5.2)",
+          "notes": "Source: Fremont County Development Code, Section 5.11 and Table 5.2. Drawn on report maps: 75 ft"
+        },
+        {
+          "category": "Riparian buffer",
+          "distanceFt": "30 ft from the outside edge of areas where riparian vegetation is dominant (Table 5.2)",
+          "notes": "Source: Fremont County Development Code, Section 5.11 and Table 5.2. Drawn on report maps: Not drawn separately"
+        },
+        {
+          "category": "Lakes and wetlands",
+          "distanceFt": "75 ft building setback (Table 5.2)",
+          "notes": "Source: Fremont County Development Code, Section 5.11 and Table 5.2. Drawn on report maps: 75 ft wetland band"
+        },
+        {
+          "category": "Irrigation canals",
+          "distanceFt": "No building setback; riparian buffer 30 ft",
+          "notes": "Source: Fremont County Development Code, Section 5.11 and Table 5.2. Drawn on report maps: Not drawn"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Fremont County, Idaho: stream / riparian buffer 75 ft (fish or perennial), 75 ft (intermittent or other); code basis Fremont County Development Code Section 5.11.010 and Table 5.2 (required building setback 75 ft from the average annual high water mark).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Fremont County Development Code",
+          "url": "https://www.fremontcountyid.gov/DocumentCenter/View/2075/2011-FC-Dev-Code---with-revisions-MAR-2025",
+          "kind": "code"
+        },
+        {
+          "label": "Fremont County Development Code (2011 Edition, with revisions as of March 2025), Section 5.11 and Table 5.2",
+          "url": "https://www.fremontcountyid.gov/DocumentCenter/View/2496/2011-FC-Dev-Code---with-revisions-as-of-FEB-2026",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/fremont"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Gem County",
+      "fips": "16045",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Gem County Code Title 11 (Zoning), Title 13 (Floodplain) and Title 14 (Subdivision) (Gem County Code Title 11 (no countywide numeric stream or riparian setback for general development found))",
+      "buffer_details": [
+        {
+          "category": "Rivers, streams and creeks (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Gem County Code Title 11 (Zoning). Rule: No countywide numeric stream or riparian setback found in Title 11"
+        },
+        {
+          "category": "Buildings adjacent to the Payette River in a flood hazard area",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Gem County Code Title 11 (Zoning). Rule: Follow Title 13 floodplain rules"
+        },
+        {
+          "category": "New CAFOs",
+          "distanceFt": "1,320 ft from the ordinary high water mark of perennial Payette River tributaries (use-specific)",
+          "notes": "Source: Gem County Code Title 11 (Zoning). Drawn on report maps: Not drawn"
+        },
+        {
+          "category": "Boathouses on shore lots",
+          "distanceFt": "Use-specific high water setback",
+          "notes": "Source: Gem County Code Title 11 (Zoning). Drawn on report maps: Not drawn"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Gem County, Idaho: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Gem County Code Title 11 (no countywide numeric stream or riparian setback for general development found).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Gem County Code",
+          "url": "https://codelibrary.amlegal.com/codes/gemcountyid/latest/overview",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/gem"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Gooding County",
+      "fips": "16047",
+      "fish_or_perennial_buffer": "35",
+      "nonfish_or_intermittent_buffer": "35",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Gooding County Zoning Ordinance No. 104 (2013), Chapter 5, Section 7 (Official Height and Area Regulations) (Gooding County Zoning Ordinance No. 104, Chapter 5, Section 7 (setback from natural waterway: 35 ft from the high water mark in every zoning district))",
+      "buffer_details": [
+        {
+          "category": "Natural waterway (all listed zoning districts)",
+          "distanceFt": "35 ft setback from the high water mark (Chapter 5, Section 7)",
+          "notes": "Source: Gooding County Zoning Ordinance No. 104, Chapter 5, Section 7. Drawn on report maps: 35 ft"
+        },
+        {
+          "category": "Agricultural buffer area",
+          "distanceFt": "5",
+          "notes": "Source: Gooding County Zoning Ordinance No. 104, Chapter 5, Section 7. Wide along natural waterways. Drawn on report maps: Not drawn separately"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "35",
+          "notes": "Source: Gooding County Zoning Ordinance No. 104, Chapter 5, Section 7. From the high water mark"
+        },
+        {
+          "category": "Intermittent streams (NHD)",
+          "distanceFt": "35",
+          "notes": "Source: Gooding County Zoning Ordinance No. 104, Chapter 5, Section 7. From the high water mark"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Gooding County, Idaho: stream / riparian buffer 35 ft (fish or perennial), 35 ft (intermittent or other); code basis Gooding County Zoning Ordinance No. 104, Chapter 5, Section 7 (setback from natural waterway: 35 ft from the high water mark in every zoning district).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Gooding County Zoning Ordinance No. 104",
+          "url": "https://www.goodingcounty.org/DocumentCenter/View/72/Zoning-Ordinance-No-104-Adopted-in-2013",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/gooding"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Idaho County",
+      "fips": "16049",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Idaho County Ordinance No. 59 (Subdivision Regulations) and Ordinance No. 15 (Building in Unincorporated Areas) (Idaho County Ordinance No. 59 and Ordinance No. 15 (no countywide numeric stream or riparian setback found))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Idaho County Ordinance No. 59 and Ordinance No. 15. Rule: No countywide numeric stream or riparian setback found"
+        },
+        {
+          "category": "Flood prone area (building permit review)",
+          "distanceFt": "Within 300 ft of a stream or river, or below 20 ft above the ordinary high water mark (Ordinance No. 15)",
+          "notes": "Source: Idaho County Ordinance No. 59 and Ordinance No. 15. Drawn on report maps: Not a setback"
+        },
+        {
+          "category": "Subdivision lots subject to flooding",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Idaho County Ordinance No. 59 and Ordinance No. 15. Rule: Not platted for residential purposes (Ordinance No. 59)"
+        },
+        {
+          "category": "Perennial and intermittent streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Idaho County Ordinance No. 59 and Ordinance No. 15. Rule: No countywide numeric width found"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Idaho County, Idaho: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Idaho County Ordinance No. 59 and Ordinance No. 15 (no countywide numeric stream or riparian setback found).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Idaho County Ordinance No. 59",
+          "url": "https://idahocounty.org/commissioners/ordinances/59-subdivision-regulations/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/idaho"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Jefferson County",
+      "fips": "16051",
+      "fish_or_perennial_buffer": "60 to 80",
+      "nonfish_or_intermittent_buffer": "60",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Jefferson County Code Chapter 112 (Zoning), Section 112-263 (Density and Dimensional Requirements) (Jefferson County Code Section 112-263 (Waters of the U.S. 80 ft from the high-water mark; all other waterways 60 ft))",
+      "buffer_details": [
+        {
+          "category": "Waters of the U.S. (Snake River, Dry Bed, Great Feeder, Camas Creek, Mud Lake, Market Lake and Ray's Lake)",
+          "distanceFt": "80 ft measured from the high-water mark (112-263)",
+          "notes": "Source: Jefferson County Code Chapter 112, Section 112-263. Drawn on report maps: 80 ft"
+        },
+        {
+          "category": "All other waterways",
+          "distanceFt": "60 ft (112-263)",
+          "notes": "Source: Jefferson County Code Chapter 112, Section 112-263. Drawn on report maps: 60 ft"
+        },
+        {
+          "category": "Canals",
+          "distanceFt": "60 ft; elevated canals 80 ft (112-263)",
+          "notes": "Source: Jefferson County Code Chapter 112, Section 112-263. Drawn on report maps: 60 ft where mapped as a canal"
+        },
+        {
+          "category": "Named Waters of the U.S. matched by GNIS name",
+          "distanceFt": "80 ft (112-263)",
+          "notes": "Source: Jefferson County Code Chapter 112, Section 112-263. Drawn on report maps: 80 ft"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Jefferson County, Idaho: stream / riparian buffer 60 to 80 ft (fish or perennial), 60 ft (intermittent or other); code basis Jefferson County Code Section 112-263 (Waters of the U.S. 80 ft from the high-water mark; all other waterways 60 ft).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Jefferson County Land Development Ordinances",
+          "url": "https://www.jcgov.us/DocumentCenter/View/5983/Part-III-Land-Development-Ordinances",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/jefferson"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Jerome County",
+      "fips": "16053",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Jerome County Zoning Ordinance Chapter 6 (Performance Standards) and Chapter 14 (Land Division) (Jerome County Zoning Ordinance Chapter 6 (no countywide numeric stream or riparian setback for general development found; Snake River rule only))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Jerome County Zoning Ordinance Chapter 6 (Performance Standards). Rule: No countywide numeric stream or riparian setback found in Chapter 6"
+        },
+        {
+          "category": "Snake River",
+          "distanceFt": "100 ft Snake River building rule only (Chapter 6.R)",
+          "notes": "Source: Jerome County Zoning Ordinance Chapter 6 (Performance Standards). Drawn on report maps: Not drawn countywide"
+        },
+        {
+          "category": "Irrigation canals, laterals and ditches",
+          "distanceFt": "Separate building and drainfield setbacks (Chapter 6.S)",
+          "notes": "Source: Jerome County Zoning Ordinance Chapter 6 (Performance Standards). Drawn on report maps: Not drawn"
+        },
+        {
+          "category": "Perennial and intermittent streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Jerome County Zoning Ordinance Chapter 6 (Performance Standards). Rule: No countywide numeric width found"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Jerome County, Idaho: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Jerome County Zoning Ordinance Chapter 6 (no countywide numeric stream or riparian setback for general development found; Snake River rule only).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Jerome County Zoning Ordinance Chapter 6",
+          "url": "https://www.jeromecountyid.us/DocumentCenter/View/5320/Chapter-6---Performance-Standards",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/jerome"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Kootenai County",
+      "fips": "16055",
+      "fish_or_perennial_buffer": "30",
+      "nonfish_or_intermittent_buffer": "30",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Kootenai County Code Title 8 (Land Use and Development Code), Sections 8.7.110 and 8.7.111 (Kootenai County Code Section 8.7.110 (Class 2 stream protection buffer, the minimum stream protection buffer))",
+      "buffer_details": [
+        {
+          "category": "Class 1 stream (domestic water supply or fish spawning, rearing or migration)",
+          "distanceFt": "75 ft stream protection buffer (8.7.110)",
+          "notes": "Source: Kootenai County Code Title 8, Sections 8.7.110 and 8.7.111. Drawn on report maps: 30 ft minimum drawn"
+        },
+        {
+          "category": "Class 2 stream (does not provide fish habitat)",
+          "distanceFt": "30 ft minimum stream protection buffer (8.7.110)",
+          "notes": "Source: Kootenai County Code Title 8, Sections 8.7.110 and 8.7.111. Drawn on report maps: 30 ft"
+        },
+        {
+          "category": "Naturally occurring drainage swale",
+          "distanceFt": "5 ft minimum from the top of the swale (8.7.110)",
+          "notes": "Source: Kootenai County Code Title 8, Sections 8.7.110 and 8.7.111. Drawn on report maps: 30 ft stream band"
+        },
+        {
+          "category": "Recognized lakes, Coeur d'Alene River and Spokane River",
+          "distanceFt": "25 ft shoreline management area (8.7.111)",
+          "notes": "Source: Kootenai County Code Title 8, Sections 8.7.110 and 8.7.111. Drawn on report maps: Not drawn as a stream band"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Kootenai County, Idaho: stream / riparian buffer 30 ft (fish or perennial), 30 ft (intermittent or other); code basis Kootenai County Code Section 8.7.110 (Class 2 stream protection buffer, the minimum stream protection buffer).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Kootenai County Code Section 8.7.110 Stream Protection Buffers",
+          "url": "https://codelibrary.amlegal.com/codes/kootenaicountyid/latest/kootenaicounty_id/0-0-0-6396",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/kootenai"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Latah County",
+      "fips": "16057",
+      "fish_or_perennial_buffer": "100",
+      "nonfish_or_intermittent_buffer": "0 to 100",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Latah County Code Title 9 (Land Use Regulations), Section 9-9-1 (Design Standards) (Latah County Code Section 9-9-1.B (buildings set back at least 100 ft from perennial streams shown on USGS 7.5 minute maps))",
+      "buffer_details": [
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "100 ft building setback from perennial streams shown on USGS 7.5 minute maps (9-9-1.B)",
+          "notes": "Source: Latah County Code Title 9, Section 9-9-1. Drawn on report maps: 100 ft"
+        },
+        {
+          "category": "Intermittent streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Latah County Code Title 9, Section 9-9-1. Rule: Rule names perennial streams only"
+        },
+        {
+          "category": "Animal containment",
+          "distanceFt": "At least 35 ft from any perennial stream shown on a USGS 7.5 minute map",
+          "notes": "Source: Latah County Code Title 9, Section 9-9-1. Drawn on report maps: Not drawn separately"
+        },
+        {
+          "category": "Other / untyped water lines (NHD)",
+          "distanceFt": "100",
+          "notes": "Source: Latah County Code Title 9, Section 9-9-1. Rule: Treated with perennial streams unless mapped intermittent"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Latah County, Idaho: stream / riparian buffer 100 ft (fish or perennial), 0 to 100 ft (intermittent or other); code basis Latah County Code Section 9-9-1.B (buildings set back at least 100 ft from perennial streams shown on USGS 7.5 minute maps).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Latah County Code Title 9 Land Use Regulations",
+          "url": "https://codelibrary.amlegal.com/codes/latahcountyid/latest/latahcounty_id/0-0-0-1569",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/latah"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Lemhi County",
+      "fips": "16059",
+      "fish_or_perennial_buffer": "25",
+      "nonfish_or_intermittent_buffer": "25",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Lemhi County Development Code, Ordinance Number 2023-1, Table 6.7 Minimum Stream Corridor Setbacks (Lemhi County Development Code, Ordinance Number 2023-1, Table 6.7 (25 feet from the average annual high water mark on both sides of the stream; irrigation ditches have no required county setback))",
+      "buffer_details": [
+        {
+          "category": "Salmon, Lemhi, Pahsimeroi and North Fork Rivers",
+          "distanceFt": "25 feet from the average annual high water mark",
+          "notes": "Source: Lemhi County Development Code, Ordinance Number 2023-1, Table 6.7. Drawn on report maps: 25 ft"
+        },
+        {
+          "category": "Other streams, including well-defined, poorly defined or braided channels",
+          "distanceFt": "25 feet from the average annual high water mark",
+          "notes": "Source: Lemhi County Development Code, Ordinance Number 2023-1, Table 6.7. Drawn on report maps: 25 ft"
+        },
+        {
+          "category": "Irrigation ditches",
+          "distanceFt": "No required county setback",
+          "notes": "Source: Lemhi County Development Code, Ordinance Number 2023-1, Table 6.7. Drawn on report maps: Not drawn"
+        },
+        {
+          "category": "Elk Bend and Gilmore existing lots, incised channel or ravine",
+          "distanceFt": "25 feet from the top of the bank (Table 7.3.2)",
+          "notes": "Source: Lemhi County Development Code, Ordinance Number 2023-1, Table 6.7. Drawn on report maps: Not drawn separately"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Lemhi County, Idaho: stream / riparian buffer 25 ft (fish or perennial), 25 ft (intermittent or other); code basis Lemhi County Development Code, Ordinance Number 2023-1, Table 6.7 (25 feet from the average annual high water mark on both sides of the stream; irrigation ditches have no required county setback).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Lemhi County Development Code, Ordinance Number 2023-1",
+          "url": "https://www.lemhicountyidaho.org/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/lemhi"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Lewis County",
+      "fips": "16061",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Lewis County Zoning and Development Ordinance No. 1997-2 and Flood Damage Prevention Ordinance No. 1995-3 (Lewis County Zoning and Development Ordinance No. 1997-2 and Flood Damage Prevention Ordinance No. 1995-3 (no countywide numeric stream or riparian setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Lewis County Zoning and Development Ordinance No. 1997-2 and Flood Damage Prevention Ordinance No. 1995-3. Rule: No countywide numeric stream or riparian setback verified"
+        },
+        {
+          "category": "Perennial and intermittent streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Lewis County Zoning and Development Ordinance No. 1997-2 and Flood Damage Prevention Ordinance No. 1995-3. Rule: No countywide numeric width verified"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Lewis County, Idaho: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Lewis County Zoning and Development Ordinance No. 1997-2 and Flood Damage Prevention Ordinance No. 1995-3 (no countywide numeric stream or riparian setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Lewis County Zoning and Development Ordinance No. 1997-2 and Flood Damage Prevention Ordinance No. 1995-3",
+          "url": "https://www.lewiscountyid.us/Departments/Planning-and-Zoning/Commission",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/lewis"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Lincoln County",
+      "fips": "16063",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Lincoln County, Idaho Zoning Ordinance and Subdivision Ordinance 2020-24-8 (Lincoln County, Idaho Zoning Ordinance and Subdivision Ordinance 2020-24-8 (no countywide numeric stream or riparian setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Lincoln County, Idaho Zoning Ordinance and Subdivision Ordinance 2020-24-8. Rule: No countywide numeric stream or riparian setback verified"
+        },
+        {
+          "category": "Perennial and intermittent streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Lincoln County, Idaho Zoning Ordinance and Subdivision Ordinance 2020-24-8. Rule: No countywide numeric width verified"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Lincoln County, Idaho: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Lincoln County, Idaho Zoning Ordinance and Subdivision Ordinance 2020-24-8 (no countywide numeric stream or riparian setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Lincoln County, Idaho Zoning Ordinance and Subdivision Ordinance 2020-24-8",
+          "url": "https://www.lincolncountyid.gov/planning-and-zoning",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/lincoln"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Madison County",
+      "fips": "16065",
+      "fish_or_perennial_buffer": "200",
+      "nonfish_or_intermittent_buffer": "200",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Madison County Code Chapter 117 (Zoning), Section 117-63 (Floodplain Overlay Zone) and Section 117-61 (Sensitive Lands Overlay Zone) (Madison County Code Section 117-63, Building adjacent rivers (minimum 200 ft setback for buildings adjacent to all natural waterways in the county))",
+      "buffer_details": [
+        {
+          "category": "All natural waterways in the county",
+          "distanceFt": "200",
+          "notes": "Source: Madison County Code Chapter 117, Sections 117-63 and 117-61. Rule: Minimum 200 ft building setback, measured from 5 ft vertically above the high-water mark (117-63)"
+        },
+        {
+          "category": "North and South Forks of the Teton River, North and South Fork of the Snake River, and Moody Creek",
+          "distanceFt": "200 ft stream buffer preserved (Sensitive Lands Overlay, 117-61)",
+          "notes": "Source: Madison County Code Chapter 117, Sections 117-63 and 117-61. Drawn on report maps: 200 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "200 ft (117-63)",
+          "notes": "Source: Madison County Code Chapter 117, Sections 117-63 and 117-61. Drawn on report maps: 200 ft"
+        },
+        {
+          "category": "Intermittent streams (NHD)",
+          "distanceFt": "200 ft (117-63)",
+          "notes": "Source: Madison County Code Chapter 117, Sections 117-63 and 117-61. Drawn on report maps: 200 ft"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Madison County, Idaho: stream / riparian buffer 200 ft (fish or perennial), 200 ft (intermittent or other); code basis Madison County Code Section 117-63, Building adjacent rivers (minimum 200 ft setback for buildings adjacent to all natural waterways in the county).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Madison County Code Chapter 117",
+          "url": "https://madison.municipalcodeonline.com/book/print?type=ordinances",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/madison"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Minidoka County",
+      "fips": "16067",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Minidoka County Code Title 8 (Zoning), Section 8-7-2 (Supplemental Yard and Height Regulations), and Title 9 (Subdivision) (Minidoka County Code Section 8-7-2.H (60 ft from the high water mark of the Snake River in unincorporated areas only))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Minidoka County Code Title 8, Section 8-7-2. Rule: No countywide numeric stream or riparian setback found in Title 8"
+        },
+        {
+          "category": "Snake River",
+          "distanceFt": "60 ft in unincorporated areas; 20 ft in incorporated areas (8-7-2.H)",
+          "notes": "Source: Minidoka County Code Title 8, Section 8-7-2. Drawn on report maps: Not drawn countywide"
+        },
+        {
+          "category": "Perennial and intermittent streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Minidoka County Code Title 8, Section 8-7-2. Rule: No countywide numeric width found"
+        },
+        {
+          "category": "Subdivision drainageways",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Minidoka County Code Title 8, Section 8-7-2. Rule: Easement as required by the commission, no numeric width"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Minidoka County, Idaho: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Minidoka County Code Section 8-7-2.H (60 ft from the high water mark of the Snake River in unincorporated areas only).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Minidoka County Code Section 8-7-2",
+          "url": "https://codelibrary.amlegal.com/codes/minidokaco_id/latest/minidokaco_id/0-0-0-2208",
+          "kind": "code"
+        },
+        {
+          "label": "Minidoka County Code Title 8 (Zoning), Section 8-7-2 (Supplemental Yard and Height Regulations), and Title 9 (Subdivision)",
+          "url": "https://codelibrary.amlegal.com/codes/minidokaco_id/latest/overview",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/minidoka"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Nez Perce County",
+      "fips": "16069",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Nez Perce County Land Development Code, Title 110 (Zoning) (Nez Perce County Land Development Code Title 110 (no countywide numeric stream or riparian setback found))",
+      "buffer_details": [
+        {
+          "category": "Rivers, streams and creeks",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Nez Perce County Land Development Code, Title 110 (Zoning). Rule: No countywide numeric stream or riparian setback found in Title 110"
+        },
+        {
+          "category": "Snake River frontage",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Nez Perce County Land Development Code, Title 110 (Zoning). Rule: Lots abutting the Snake River shall front the river for at least 20 ft (110.16.040), an access rule, not a setback"
+        },
+        {
+          "category": "Perennial and intermittent streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Nez Perce County Land Development Code, Title 110 (Zoning). Rule: No countywide numeric stream setback found"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Nez Perce County, Idaho: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Nez Perce County Land Development Code Title 110 (no countywide numeric stream or riparian setback found).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Nez Perce County Land Development Code Title 110 Zoning",
+          "url": "https://library.municode.com/id/nez_perce_county/codes/code_of_ordinances",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/nez-perce"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Oneida County",
+      "fips": "16071",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Oneida County, Idaho Development Code (amended June 15, 2023) (Oneida County, Idaho Development Code (no countywide numeric stream or riparian setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Oneida County, Idaho Development Code. Rule: No countywide numeric stream or riparian setback verified"
+        },
+        {
+          "category": "Perennial and intermittent streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Oneida County, Idaho Development Code. Rule: No countywide numeric width verified"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Oneida County, Idaho: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Oneida County, Idaho Development Code (no countywide numeric stream or riparian setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Oneida County, Idaho Development Code",
+          "url": "https://www.oneidacountyid.com/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/oneida"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Owyhee County",
+      "fips": "16073",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Owyhee County Code Title 9 (Zoning Ordinance) (Owyhee County Code Title 9 (no countywide numeric stream or riparian setback for general development found))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Owyhee County Code Title 9 (Zoning Ordinance). Rule: No countywide numeric stream or riparian setback found in Title 9"
+        },
+        {
+          "category": "Interment sites",
+          "distanceFt": "At least 200 ft from the high-water mark of surface water (9-16-5)",
+          "notes": "Source: Owyhee County Code Title 9 (Zoning Ordinance). Drawn on report maps: Not drawn"
+        },
+        {
+          "category": "Perennial and intermittent streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Owyhee County Code Title 9 (Zoning Ordinance). Rule: No countywide numeric width found"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No numeric countywide wetland setback found",
+          "notes": "Source: Owyhee County Code Title 9 (Zoning Ordinance). Drawn on report maps: Not drawn"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Owyhee County, Idaho: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Owyhee County Code Title 9 (no countywide numeric stream or riparian setback for general development found).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Owyhee County Code Title 9",
+          "url": "https://owyheecounty.net/wp-content/uploads/2025/08/Title-9-Zoning-Ordinance.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/owyhee"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Payette County",
+      "fips": "16075",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Payette County Code Title 8 (Zoning), Section 8-10-3.H (Payette County Code Section 8-10-3.H (75 ft from the high water mark of the Payette River and Snake River only))",
+      "buffer_details": [
+        {
+          "category": "Payette River and Snake River",
+          "distanceFt": "75 ft from the high water mark (8-10-3.H)",
+          "notes": "Source: Payette County Code Title 8, Section 8-10-3. Drawn on report maps: Not drawn separately (named rivers only)"
+        },
+        {
+          "category": "Other streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Payette County Code Title 8, Section 8-10-3. Rule: No countywide numeric stream setback found"
+        },
+        {
+          "category": "Canals and ditches",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Payette County Code Title 8, Section 8-10-3. Rule: No countywide numeric setback for general development found"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Payette County, Idaho: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Payette County Code Section 8-10-3.H (75 ft from the high water mark of the Payette River and Snake River only).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Payette County Code Title 8 Zoning",
+          "url": "https://codelibrary.amlegal.com/codes/payettecountyid/latest/payettecounty_id/0-0-0-2862",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/payette"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Power County",
+      "fips": "16077",
+      "fish_or_perennial_buffer": "50",
+      "nonfish_or_intermittent_buffer": "50",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Power County Code Section 10-13-6 (Maintaining Natural and Cultural Assets, Stream Corridors) (Power County Code Section 10-13-6 (minimum development setback of 50 ft from the annual average high-water mark along all streams, perennial and intermittent))",
+      "buffer_details": [
+        {
+          "category": "All streams, perennial and intermittent",
+          "distanceFt": "50",
+          "notes": "Source: Power County Code Section 10-13-6 (Stream Corridors). Rule: Minimum 50 ft from the annual average high-water mark (10-13-6)"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "50",
+          "notes": "Source: Power County Code Section 10-13-6 (Stream Corridors)"
+        },
+        {
+          "category": "Intermittent streams (NHD)",
+          "distanceFt": "50",
+          "notes": "Source: Power County Code Section 10-13-6 (Stream Corridors)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Power County, Idaho: stream / riparian buffer 50 ft (fish or perennial), 50 ft (intermittent or other); code basis Power County Code Section 10-13-6 (minimum development setback of 50 ft from the annual average high-water mark along all streams, perennial and intermittent).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Power County Code Section 10-13-6",
+          "url": "https://www.zoneomics.com/code/power-county-unincorporated-ID/chapter_15",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/power"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Shoshone County",
+      "fips": "16079",
+      "fish_or_perennial_buffer": "75",
+      "nonfish_or_intermittent_buffer": "30 to 75",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Shoshone County Site Disturbance Ordinance 129, Section 8 (Disturbance Restrictions), and Title 10 (Subdivision Regulations), Section 10-3-14 (Shoshone County Site Disturbance Ordinance 129, Section 8.A (Class 1 stream protection zone 75 ft; Class 2 stream protection zone minimum 30 ft))",
+      "buffer_details": [
+        {
+          "category": "Class 1 stream",
+          "distanceFt": "75 ft slope distance on each side of the high water marks (Section 8.A)",
+          "notes": "Source: Shoshone County Site Disturbance Ordinance 129, Section 8. Drawn on report maps: 75 ft"
+        },
+        {
+          "category": "Class 2 stream",
+          "distanceFt": "30",
+          "notes": "Source: Shoshone County Site Disturbance Ordinance 129, Section 8. Rule: Minimum 30 ft slope distance on each side of the high water marks (Section 8.A)"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "75",
+          "notes": "Source: Shoshone County Site Disturbance Ordinance 129, Section 8. Rule: Drawn at the Class 1 width of 75 ft"
+        },
+        {
+          "category": "Intermittent streams (NHD)",
+          "distanceFt": "30",
+          "notes": "Source: Shoshone County Site Disturbance Ordinance 129, Section 8. Rule: Drawn at the Class 2 minimum of 30 ft"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Shoshone County, Idaho: stream / riparian buffer 75 ft (fish or perennial), 30 to 75 ft (intermittent or other); code basis Shoshone County Site Disturbance Ordinance 129, Section 8.A (Class 1 stream protection zone 75 ft; Class 2 stream protection zone minimum 30 ft).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Shoshone County Site Disturbance Ordinance 129",
+          "url": "http://shoshonecounty.id.gov/wp-content/uploads/2017/12/ordinance_129_site_disturbance.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/shoshone"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Teton County",
+      "fips": "16081",
+      "fish_or_perennial_buffer": "50 to 100",
+      "nonfish_or_intermittent_buffer": "50",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Teton County Land Development Code (as amended May 27, 2026), Section 5-4-2 (Riparian Buffers) (Teton County Land Development Code Section 5-4-2, Table 7 (Teton River 100 ft; stream or creek 50 ft))",
+      "buffer_details": [
+        {
+          "category": "Teton River",
+          "distanceFt": "100 ft from the ordinary high water mark (Table 7)",
+          "notes": "Source: Teton County Land Development Code, Section 5-4-2 (Riparian Buffers). Drawn on report maps: 100 ft"
+        },
+        {
+          "category": "Stream or creek",
+          "distanceFt": "50 ft from the ordinary high water mark (Table 7)",
+          "notes": "Source: Teton County Land Development Code, Section 5-4-2 (Riparian Buffers). Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Lake or pond",
+          "distanceFt": "50 ft from the ordinary high water mark (Table 7)",
+          "notes": "Source: Teton County Land Development Code, Section 5-4-2 (Riparian Buffers). Drawn on report maps: Not drawn separately"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "100 ft from the NWI boundary (Wetland 1); 50 ft from a Corps-approved delineation (Wetland 2)",
+          "notes": "Source: Teton County Land Development Code, Section 5-4-2 (Riparian Buffers). Drawn on report maps: 100 ft wetland band"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Teton County, Idaho: stream / riparian buffer 50 to 100 ft (fish or perennial), 50 ft (intermittent or other); code basis Teton County Land Development Code Section 5-4-2, Table 7 (Teton River 100 ft; stream or creek 50 ft).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Teton County Land Development Code (as amended May 27, 2026)",
+          "url": "https://cms3.revize.com/revize/tetoncounty/documents/Department/Planning%20Zoning/Land%20Development%20Code_As%20amended%2012424/TETON%20COUNTY%20LAND%20DEVELOPMENT%20CODE%20AS%20AMENDED%20MAY%2027,%202026.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/teton"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Twin Falls County",
+      "fips": "16083",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Twin Falls County Zoning Code (Title 8), including Chapter 17 (Animal Feeding Operations), Chapter 19 (Floodplain Regulations) and the subdivision design standards (Twin Falls County Zoning Code Title 8 (no countywide numeric stream or riparian setback for general development found))",
+      "buffer_details": [
+        {
+          "category": "Rivers, streams and watercourses (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Twin Falls County Zoning Code (Title 8). Rule: No countywide numeric stream or riparian setback found in Title 8"
+        },
+        {
+          "category": "Subdivision watercourses, drainageways, channels and streams",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Twin Falls County Zoning Code (Title 8). Rule: Drainage easement of adequate width, no numeric width (subdivision design standards)"
+        },
+        {
+          "category": "Animal feeding operations",
+          "distanceFt": "Use-specific stream setbacks in Chapters 17 and 18 (not general development)",
+          "notes": "Source: Twin Falls County Zoning Code (Title 8). Drawn on report maps: Not drawn"
+        },
+        {
+          "category": "New towers near a navigable stream",
+          "distanceFt": "75",
+          "notes": "Source: Twin Falls County Zoning Code (Title 8). From the ordinary high water mark (tower standards. Drawn on report maps: Not drawn"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Twin Falls County, Idaho: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Twin Falls County Zoning Code Title 8 (no countywide numeric stream or riparian setback for general development found).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Twin Falls County Zoning Code (Title 8)",
+          "url": "https://twinfallscounty.org/wp-content/uploads/TFCO-ZONE-CODE-2022.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/twin-falls"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Valley County",
+      "fips": "16085",
+      "fish_or_perennial_buffer": "50",
+      "nonfish_or_intermittent_buffer": "0 to 50",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Valley County Code Title 9 (Land Use and Development), Section 9-6-6 (Riparian Area Overlay) (Valley County Code Section 9-6-6.C.1 (Riparian Area Overlay: 50 ft from high water line for residential buildings))",
+      "buffer_details": [
+        {
+          "category": "Lakes, ponds, rivers, and year-round flowing creeks and streams",
+          "distanceFt": "50 ft from high water line for residential buildings; 100 ft for all other buildings (9-6-6.C.1)",
+          "notes": "Source: Valley County Code Title 9, Section 9-6-6 (Riparian Area Overlay). Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "50 ft residential riparian setback (9-6-6.C.1)",
+          "notes": "Source: Valley County Code Title 9, Section 9-6-6 (Riparian Area Overlay). Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Intermittent streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Valley County Code Title 9, Section 9-6-6 (Riparian Area Overlay). Rule: Overlay names year-round flowing creeks and streams"
+        },
+        {
+          "category": "Riparian Area Overlay extent",
+          "distanceFt": "Lands within 150 ft of the water body",
+          "notes": "Source: Valley County Code Title 9, Section 9-6-6 (Riparian Area Overlay). Drawn on report maps: Not drawn"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Valley County, Idaho: stream / riparian buffer 50 ft (fish or perennial), 0 to 50 ft (intermittent or other); code basis Valley County Code Section 9-6-6.C.1 (Riparian Area Overlay: 50 ft from high water line for residential buildings).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Valley County Code Section 9-6-6 Riparian Area Overlay",
+          "url": "https://codelibrary.amlegal.com/codes/valleycountyid/latest/valleycounty_id/0-0-0-19885",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/valley"
+    },
+    {
+      "state": "ID",
+      "state_name": "Idaho",
+      "county": "Washington County",
+      "fips": "16087",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Washington County Code Title 5 (Zoning), Section 5-3-4 (Setback Building Lines), and Title 6 (Subdivision), Section 6-4-4 (Easements) (Washington County Code Title 5 and Title 6 (no countywide numeric stream or riparian setback found))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Washington County Code Title 5, Section 5-3-4, and Title 6. Rule: No countywide numeric stream or riparian setback found"
+        },
+        {
+          "category": "Property line setbacks (A1 and A2)",
+          "distanceFt": "15 ft from property boundary lines (5-3-4)",
+          "notes": "Source: Washington County Code Title 5, Section 5-3-4, and Title 6. Drawn on report maps: Not a stream setback"
+        },
+        {
+          "category": "Subdivision drainageway easements",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Washington County Code Title 5, Section 5-3-4, and Title 6. Rule: As required by the county commissioners, no numeric width"
+        },
+        {
+          "category": "Perennial and intermittent streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Washington County Code Title 5, Section 5-3-4, and Title 6. Rule: No countywide numeric width found"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Washington County, Idaho: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Washington County Code Title 5 and Title 6 (no countywide numeric stream or riparian setback found).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Washington County Code Section 5-3-4",
+          "url": "https://codelibrary.amlegal.com/codes/washingtoncoid/latest/washingtonco_id/0-0-0-780",
+          "kind": "code"
+        },
+        {
+          "label": "Washington County Code Title 5 (Zoning), Section 5-3-4 (Setback Building Lines), and Title 6 (Subdivision), Section 6-4-4 (Easements)",
+          "url": "https://codelibrary.amlegal.com/codes/washingtoncoid/latest/overview",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/id/washington"
     },
     {
       "state": "OR",

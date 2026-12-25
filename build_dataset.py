@@ -7,7 +7,7 @@ import csv, json, sys, glob, os, subprocess, datetime
 SRC = sys.argv[1]
 OUT = os.path.dirname(os.path.abspath(__file__))
 SITE = "https://thirdharvest.farm"
-STATES = {"wa": "Washington", "or": "Oregon", "ca": "California"}
+STATES = {"wa": "Washington", "or": "Oregon", "ca": "California", "id": "Idaho"}
 
 def primary_source(r):
     src = r["sources"]
@@ -60,7 +60,7 @@ meta = {
     "generated": datetime.date.today().isoformat(),
     "county_counts": counts,
     "total_counties": len(records),
-    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for " + str(len(records)) + " verified West Coast counties (" + ", ".join(STATES[s] + " " + str(counts[STATES[s]]) + " of " + str({"wa": 39, "or": 36, "ca": 58}[s]) for s in STATES) + ").",
+    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for " + str(len(records)) + " verified West Coast counties (" + ", ".join(STATES[s] + " " + str(counts[STATES[s]]) + " of " + str({"wa": 39, "or": 36, "ca": 58, "id": 44}[s]) for s in STATES) + ").",
     "slogan": "Good land. Real value. Shared future.",
     "license": "CC BY 4.0",
     "note": "Advisory only. Buffer widths summarize each county's adopted code as reviewed on the date shown. Proposed changes are labeled in buffer_details. Not a legal determination.",

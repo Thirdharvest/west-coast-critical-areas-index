@@ -9,7 +9,7 @@ meta, recs = d["metadata"], d["counties"]
 SITE = "https://thirdharvest.farm"
 
 src = {}
-for f in ["washington_counties.csv", "oregon_counties.csv", "california_counties.csv"]:
+for f in ["washington_counties.csv", "oregon_counties.csv", "california_counties.csv", "idaho_counties.csv"]:
     for r in csv.DictReader(open(os.path.join(OUT, "data", f))):
         src[(r["state"], r["county"])] = r["primary_code_source"]
 
@@ -37,18 +37,18 @@ def citation(c):
         return cell(s)
     return cell(c.get("code_basis"))
 
-STATES = [("WA", "Washington", 39), ("OR", "Oregon", 36), ("CA", "California", 58)]
+STATES = [("WA", "Washington", 39), ("OR", "Oregon", 36), ("CA", "California", 58), ("ID", "Idaho", 44)]
 L = []
 L.append("# 2027 West Coast Stream Buffer Index")
 L.append("")
-L.append("Adopted stream buffer and riparian setback widths for **all 133 counties of Washington, Oregon and California** (Washington 39 of 39, Oregon 36 of 36, California 58 of 58), with the county code each width comes from. Published by [Third Harvest Inc.](" + SITE + ") as part of the [West Coast Critical Areas and Stream Buffer Index](README.md) open dataset (CC BY 4.0).")
+L.append("Adopted stream buffer and riparian setback widths for **all 177 counties of Washington, Oregon, California and Idaho** (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44), with the county code each width comes from. Published by [Third Harvest Inc.](" + SITE + ") as part of the [West Coast Critical Areas and Stream Buffer Index](README.md) open dataset (CC BY 4.0).")
 L.append("")
 L.append("Dataset generated " + meta["generated"] + ". County records were last reviewed between " + min(c["last_reviewed"] for c in recs) + " and " + max(c["last_reviewed"] for c in recs) + ".")
 L.append("")
 L.append("## How to read this index")
 L.append("")
-L.append("- **Fish or perennial stream**: Washington Type F streams; Oregon and California fish-bearing or perennial streams.")
-L.append("- **Non-fish or intermittent stream**: Washington Type N streams; Oregon and California intermittent or other streams.")
+L.append("- **Fish or perennial stream**: Washington Type F streams; Oregon, California and Idaho fish-bearing or perennial streams.")
+L.append("- **Non-fish or intermittent stream**: Washington Type N streams; Oregon, California and Idaho intermittent or other streams.")
 L.append("- Widths are in feet unless the value says otherwise (for example, Kittitas County, Washington uses one site-potential tree height, SPTH, with a minimum).")
 L.append("- **Site-specific** means the county sets the buffer case by case. **No adopted numeric width** means the county code reviewed does not set one countywide number; narrower or area-specific rules may still apply and are listed in each county's buffer details in the JSON file and on its county page.")
 L.append("- Ranges such as \"50 to 150\" are the range recorded in the adopted code, which can vary by stream size, zoning, land use intensity or shoreline designation.")
@@ -77,6 +77,7 @@ notes = {
  "WA": "Washington counties regulate streams under their critical areas ordinances (Growth Management Act, RCW 36.70A). 30 of the 39 Washington county records are marked as having a critical areas update in progress; see each county page for proposed changes.",
  "OR": "Oregon counties apply riparian setbacks under the statewide Goal 5 framework (OAR Chapter 660). Every Oregon county in this index records a numeric width.",
  "CA": "California has no single statewide county stream buffer standard, so county rules vary widely and many county codes set no countywide numeric width. California reports also check four statewide overlay layers: Alquist-Priolo Earthquake Fault Zones, the California Coastal Zone, CAL FIRE Fire Hazard Severity Zones, and Seismic Hazard Zones.",
+ "ID": "Idaho has no single statewide county stream setback. Each Idaho county entry is read from that county's adopted code. Where no countywide numeric stream or riparian setback was verified, the county code band is drawn at 0 ft and the record says so. Idaho Stream Channel Protection Act and Idaho Forest Practices Act stream protection zones may also apply.",
 }
 
 for st, name, total in STATES:
@@ -106,14 +107,14 @@ for st, name, total in STATES:
 
 L.append("## Data files")
 L.append("")
-L.append("- [data/west_coast_critical_areas_index.json](data/west_coast_critical_areas_index.json): all 133 counties with buffer details, sources and dates")
+L.append("- [data/west_coast_critical_areas_index.json](data/west_coast_critical_areas_index.json): all 177 counties with buffer details, sources and dates")
 L.append("- [data/west_coast_critical_areas_index.csv](data/west_coast_critical_areas_index.csv): one row per county")
-L.append("- State files: [Washington](data/washington_counties.csv), [Oregon](data/oregon_counties.csv), [California](data/california_counties.csv)")
+L.append("- State files: [Washington](data/washington_counties.csv), [Oregon](data/oregon_counties.csv), [California](data/california_counties.csv), [Idaho](data/idaho_counties.csv)")
 L.append("- Free county pages and state guides: [" + SITE + "/criticalareas/explorer](" + SITE + "/criticalareas/explorer)")
 L.append("")
 L.append("## How to cite")
 L.append("")
-L.append("Third Harvest Inc. (2026). *2027 West Coast Stream Buffer Index: adopted stream buffer and riparian setback widths for 133 counties in Washington, Oregon and California.* West Coast Critical Areas and Stream Buffer Index. " + SITE)
+L.append("Third Harvest Inc. (2026). *2027 West Coast Stream Buffer Index: adopted stream buffer and riparian setback widths for 177 counties in Washington, Oregon, California and Idaho.* West Coast Critical Areas and Stream Buffer Index. " + SITE)
 L.append("")
 L.append("## Notes")
 L.append("")

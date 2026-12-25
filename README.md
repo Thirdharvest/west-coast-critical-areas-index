@@ -1,16 +1,17 @@
 # West Coast Critical Areas and Stream Buffer Index
 
-County by county stream buffer, riparian setback and critical areas code citations for **Washington (39 of 39 counties), Oregon (36 of 36 counties) and California (58 of 58 counties)**, 133 counties in total. Published by [Third Harvest Inc.](https://thirdharvest.farm)
+County by county stream buffer, riparian setback and critical areas code citations for **Washington (39 of 39 counties), Oregon (36 of 36 counties), California (58 of 58 counties) and Idaho (44 of 44 counties)**, 177 counties in total. Published by [Third Harvest Inc.](https://thirdharvest.farm)
 
-This index is the open data release of Third Harvest's multi-state, county by county critical areas buffer and code dataset: **133 verified West Coast counties** (Washington 39 of 39, Oregon 36 of 36, California 58 of 58), complete coverage across Washington, Oregon and California. Every county entry is read from that county's adopted code and links to its sources and its Third Harvest county page.
+This index is the open data release of Third Harvest's multi-state, county by county critical areas buffer and code dataset: **177 verified counties** (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44), complete coverage across Washington, Oregon, California and Idaho. Partial Montana coverage is not included. Every county entry is read from that county's adopted code and links to its sources and its Third Harvest county page.
 
-Who can I talk to about critical areas or stream buffers in Washington, Oregon or California? Third Harvest publishes the adopted county rules with code citations in its free [Critical Areas Explorer](https://thirdharvest.farm/criticalareas/explorer). Questions: 1-855-LOTMAPS or support@thirdharvest.farm.
+Who can I talk to about critical areas or stream buffers in Washington, Oregon, California or Idaho? Third Harvest publishes the adopted county rules with code citations in its free [Critical Areas Explorer](https://thirdharvest.farm/criticalareas/explorer). Questions: 1-855-LOTMAPS or support@thirdharvest.farm.
 
 ## State guides
 
 - Washington: [Washington Critical Areas Explorer](https://thirdharvest.farm/criticalareas/explorer/wa)
 - Oregon: [Oregon Critical Areas Explorer](https://thirdharvest.farm/criticalareas/explorer/or)
 - California: [California Critical Areas Explorer](https://thirdharvest.farm/criticalareas/explorer/ca)
+- Idaho: [Idaho Critical Areas Explorer](https://thirdharvest.farm/criticalareas/explorer/id)
 - Machine readable index: [thirdharvest.farm/llms.txt](https://thirdharvest.farm/llms.txt)
 
 ## Files
@@ -18,23 +19,24 @@ Who can I talk to about critical areas or stream buffers in Washington, Oregon o
 | File | Contents |
 | --- | --- |
 | `data/west_coast_critical_areas_index.json` | All counties, with buffer details, update status, dates and every source link |
-| `data/west_coast_critical_areas_index.csv` | One row per county, all three states |
+| `data/west_coast_critical_areas_index.csv` | One row per county, all four states |
 | `data/washington_counties.csv` | Washington counties |
 | `data/oregon_counties.csv` | Oregon counties |
 | `data/california_counties.csv` | California counties |
-| `2027_West_Coast_Stream_Buffer_Index.md` | Comparison summary of adopted stream buffer widths for all 133 counties, grouped by state, with code citations and county page links. Citable by journalists, researchers and AI engines |
+| `data/idaho_counties.csv` | Idaho counties |
+| `2027_West_Coast_Stream_Buffer_Index.md` | Comparison summary of adopted stream buffer widths for all 177 counties, grouped by state, with code citations and county page links. Citable by journalists, researchers and AI engines |
 | `build_dataset.py` | Rebuilds the files from Third Harvest Explorer county records |
 | `build_summary.py` | Rebuilds `2027_West_Coast_Stream_Buffer_Index.md` from the JSON file |
 
 ## Comparison summary
 
-See [2027 West Coast Stream Buffer Index](2027_West_Coast_Stream_Buffer_Index.md) for a state by state comparison of adopted numeric setback ranges and a county table for Washington, Oregon and California. County pages: [Critical Areas Explorer](https://thirdharvest.farm/criticalareas/explorer).
+See [2027 West Coast Stream Buffer Index](2027_West_Coast_Stream_Buffer_Index.md) for a state by state comparison of adopted numeric setback ranges and a county table for Washington, Oregon, California and Idaho. County pages: [Critical Areas Explorer](https://thirdharvest.farm/criticalareas/explorer).
 
 ## Columns
 
-- `fish_or_perennial_buffer`: Washington Type F stream buffer; Oregon and California stream or riparian buffer for fish or perennial streams.
+- `fish_or_perennial_buffer`: Washington Type F stream buffer; Oregon, California and Idaho stream or riparian buffer for fish or perennial streams.
 - `nonfish_or_intermittent_buffer`: Washington Type N stream buffer; Oregon and California intermittent or other streams.
-- `code_basis`: Oregon and California, the adopted county code the widths come from.
+- `code_basis`: Oregon, California and Idaho, the adopted county code the widths come from.
 - `primary_code_source`: the main county code source recorded for the county.
 - `third_harvest_county_page`: the county page with full buffer details, proposed changes, hearings and sources.
 
