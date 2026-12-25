@@ -11,15 +11,996 @@
       "Idaho": 44,
       "Montana": 56,
       "Utah": 29,
-      "Wyoming": 23
+      "Wyoming": 23,
+      "Arizona": 15
     },
-    "total_counties": 285,
-    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 285 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23).",
+    "total_counties": 300,
+    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 300 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15).",
     "slogan": "Good land. Real value. Shared future.",
     "license": "CC BY 4.0",
     "note": "Advisory only. Buffer widths summarize each county's adopted code as reviewed on the date shown. Proposed changes are labeled in buffer_details. Not a legal determination."
   },
   "counties": [
+    {
+      "state": "AZ",
+      "state_name": "Arizona",
+      "county": "Apache County",
+      "fips": "04001",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Apache County Flood Damage Prevention Ordinance (amended and adopted March 21, 2017) (Apache County Flood Damage Prevention Ordinance, amended and adopted March 21, 2017 (floodplain and floodway standards; no single countywide numeric stream setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Apache County Flood Damage Prevention Ordinance (amended and adopted March 21, 2017). Rule: Floodplain and floodway standards apply; no countywide numeric stream setback is verified, and none is drawn on mapped NHD lines"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Apache County Flood Damage Prevention Ordinance (amended and adopted March 21, 2017). Rule: Floodplain and floodway standards apply; no countywide numeric stream setback is verified, and none is drawn on mapped NHD lines"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Apache County Flood Damage Prevention Ordinance (amended and adopted March 21, 2017). Rule: Floodplain and floodway standards apply; no countywide numeric stream setback is verified, and none is drawn on mapped NHD lines"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Apache County Flood Damage Prevention Ordinance (amended and adopted March 21, 2017))"
+        },
+        {
+          "category": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Apache County Flood Damage Prevention Ordinance (amended and adopted March 21, 2017))"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Apache County Flood Damage Prevention Ordinance (amended and adopted March 21, 2017))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Apache County, Arizona: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Apache County Flood Damage Prevention Ordinance, amended and adopted March 21, 2017 (floodplain and floodway standards; no single countywide numeric stream setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Apache County Flood Damage Prevention Ordinance (amended and adopted March 21, 2017)",
+          "url": "https://www.apachecountyaz.gov/accnt_591117/site_591118/Documents/Flood-Damage-Prevention-Ordinance.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/az/apache",
+      "statewide_overlays_checked": [
+        "Arizona water management areas and registered wells (ADWR Active Management Areas, Irrigation Non-Expansion Areas, and Well Registry)",
+        "Conservation easements and public-land adjacency (USFS/BLM/Arizona State Trust/Tribal/PAD-US)",
+        "Arizona wildlife and habitat overlays (USFWS Critical Habitat)",
+        "Arizona wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Arizona stream alteration and water quality (Clean Water Act Section 404, ADEQ Section 401, Arizona Surface Water Protection Program)"
+      ]
+    },
+    {
+      "state": "AZ",
+      "state_name": "Arizona",
+      "county": "Cochise County",
+      "fips": "04003",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Cochise County Floodplain Regulations (revised November 14, 2023), Section 5.11 Erosion Hazard Areas and Building Setbacks (Cochise County Floodplain Regulations, revised November 14, 2023, Section 5.11 (300 ft along named major rivers; 20 ft minimum on minor watercourses; widths depend on the watercourse and discharge, not drawn as one band))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "300 ft along the Babocomari, San Pedro and San Simon rivers and 20 ft minimum on minor watercourses, disclosed, not drawn as one band on every mapped NHD line",
+          "notes": "Source: Cochise County Floodplain Regulations (revised November 14, 2023), Section 5.11 Erosion Hazard Areas and Building Setbacks. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "300 ft along the Babocomari, San Pedro and San Simon rivers and 20 ft minimum on minor watercourses, disclosed, not drawn as one band on every mapped NHD line",
+          "notes": "Source: Cochise County Floodplain Regulations (revised November 14, 2023), Section 5.11 Erosion Hazard Areas and Building Setbacks. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "300 ft along the Babocomari, San Pedro and San Simon rivers and 20 ft minimum on minor watercourses, disclosed, not drawn as one band on every mapped NHD line",
+          "notes": "Source: Cochise County Floodplain Regulations (revised November 14, 2023), Section 5.11 Erosion Hazard Areas and Building Setbacks. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Cochise County Floodplain Regulations (revised November 14, 2023), Section 5.11 Erosion Hazard Areas and Building Setbacks)"
+        },
+        {
+          "category": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Cochise County Floodplain Regulations (revised November 14, 2023), Section 5.11 Erosion Hazard Areas and Building Setbacks)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Cochise County Floodplain Regulations (revised November 14, 2023), Section 5.11 Erosion Hazard Areas and Building Setbacks)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Cochise County, Arizona: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Cochise County Floodplain Regulations, revised November 14, 2023, Section 5.11 (300 ft along named major rivers; 20 ft minimum on minor watercourses; widths depend on the watercourse and discharge, not drawn as one band).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Cochise County Floodplain Regulations (revised November 14, 2023), Section 5.11 Erosion Hazard Areas and Building Setbacks",
+          "url": "https://www.cochise.az.gov/DocumentCenter/View/735/Floodplain-Regulations-PDF",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/az/cochise",
+      "statewide_overlays_checked": [
+        "Arizona water management areas and registered wells (ADWR Active Management Areas, Irrigation Non-Expansion Areas, and Well Registry)",
+        "Conservation easements and public-land adjacency (USFS/BLM/Arizona State Trust/Tribal/PAD-US)",
+        "Arizona wildlife and habitat overlays (USFWS Critical Habitat)",
+        "Arizona wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Arizona stream alteration and water quality (Clean Water Act Section 404, ADEQ Section 401, Arizona Surface Water Protection Program)"
+      ]
+    },
+    {
+      "state": "AZ",
+      "state_name": "Arizona",
+      "county": "Coconino County",
+      "fips": "04005",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Coconino County Floodplain Regulations (revised December 2025) (Coconino County Floodplain Regulations, revised December 2025 (floodplain and floodway standards; no single countywide numeric stream setback stated))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Coconino County Floodplain Regulations (revised December 2025). Rule: Floodplain and floodway standards apply; no countywide numeric stream setback is stated, and none is drawn on mapped NHD lines"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Coconino County Floodplain Regulations (revised December 2025). Rule: Floodplain and floodway standards apply; no countywide numeric stream setback is stated, and none is drawn on mapped NHD lines"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Coconino County Floodplain Regulations (revised December 2025). Rule: Floodplain and floodway standards apply; no countywide numeric stream setback is stated, and none is drawn on mapped NHD lines"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Coconino County Floodplain Regulations (revised December 2025))"
+        },
+        {
+          "category": "Floodplain and floodway standards apply; no countywide numeric stream setback is stated, and none is drawn on mapped NHD lines",
+          "distanceFt": "Floodplain and floodway standards apply; no countywide numeric stream setback is stated, and none is drawn on mapped NHD lines",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Coconino County Floodplain Regulations (revised December 2025))"
+        },
+        {
+          "category": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Coconino County Floodplain Regulations (revised December 2025))"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Coconino County Floodplain Regulations (revised December 2025))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Coconino County, Arizona: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Coconino County Floodplain Regulations, revised December 2025 (floodplain and floodway standards; no single countywide numeric stream setback stated).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Coconino County Floodplain Regulations (revised December 2025)",
+          "url": "https://www.coconino.az.gov/DocumentCenter/View/69792/102525-Coconino-County-Floodplain-Regulations",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/az/coconino",
+      "statewide_overlays_checked": [
+        "Arizona water management areas and registered wells (ADWR Active Management Areas, Irrigation Non-Expansion Areas, and Well Registry)",
+        "Conservation easements and public-land adjacency (USFS/BLM/Arizona State Trust/Tribal/PAD-US)",
+        "Arizona wildlife and habitat overlays (USFWS Critical Habitat)",
+        "Arizona wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Arizona stream alteration and water quality (Clean Water Act Section 404, ADEQ Section 401, Arizona Surface Water Protection Program)"
+      ]
+    },
+    {
+      "state": "AZ",
+      "state_name": "Arizona",
+      "county": "Gila County",
+      "fips": "04007",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Gila County Floodplain Management Ordinance (amended October 6, 2015), Sections 5.8 and 5.9 (Gila County Floodplain Management Ordinance, amended October 6, 2015 (20 ft minimum from the top of bank where no floodway is identified; erosion setback not reduced below 20 ft except as Section 5.9 allows; not drawn as one band))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "20 ft minimum from the top of bank where no floodway is identified, disclosed, not drawn as one band on every mapped NHD line",
+          "notes": "Source: Gila County Floodplain Management Ordinance (amended October 6, 2015), Sections 5.8 and 5.9. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "20 ft minimum from the top of bank where no floodway is identified, disclosed, not drawn as one band on every mapped NHD line",
+          "notes": "Source: Gila County Floodplain Management Ordinance (amended October 6, 2015), Sections 5.8 and 5.9. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "20 ft minimum from the top of bank where no floodway is identified, disclosed, not drawn as one band on every mapped NHD line",
+          "notes": "Source: Gila County Floodplain Management Ordinance (amended October 6, 2015), Sections 5.8 and 5.9. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Gila County Floodplain Management Ordinance (amended October 6, 2015), Sections 5.8 and 5.9)"
+        },
+        {
+          "category": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Gila County Floodplain Management Ordinance (amended October 6, 2015), Sections 5.8 and 5.9)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Gila County Floodplain Management Ordinance (amended October 6, 2015), Sections 5.8 and 5.9)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Gila County, Arizona: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Gila County Floodplain Management Ordinance, amended October 6, 2015 (20 ft minimum from the top of bank where no floodway is identified; erosion setback not reduced below 20 ft except as Section 5.9 allows; not drawn as one band).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Gila County Floodplain Management Ordinance (amended October 6, 2015), Sections 5.8 and 5.9",
+          "url": "https://ftp.gilacountyaz.gov/FTP/Floodplain/Floodplain_Ordinance_and_Forms/Floodplain%20Management%20Ordinance%2010-06-15.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/az/gila",
+      "statewide_overlays_checked": [
+        "Arizona water management areas and registered wells (ADWR Active Management Areas, Irrigation Non-Expansion Areas, and Well Registry)",
+        "Conservation easements and public-land adjacency (USFS/BLM/Arizona State Trust/Tribal/PAD-US)",
+        "Arizona wildlife and habitat overlays (USFWS Critical Habitat)",
+        "Arizona wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Arizona stream alteration and water quality (Clean Water Act Section 404, ADEQ Section 401, Arizona Surface Water Protection Program)"
+      ]
+    },
+    {
+      "state": "AZ",
+      "state_name": "Arizona",
+      "county": "Graham County",
+      "fips": "04009",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Graham County Flood Damage Prevention Ordinance (adopted March 16, 1998, revised May 2007), Section 7.3 (Graham County Flood Damage Prevention Ordinance, revised May 2007 (Gila River floodway setback designated by erosion hazard, without a numeric width; no single countywide numeric stream setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Graham County Flood Damage Prevention Ordinance (adopted March 16, 1998, revised May 2007), Section 7.3. Rule: Gila River floodway setback designated by erosion hazard without a numeric width; no countywide numeric stream setback is verified, and none is drawn on mapped NHD lines"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Graham County Flood Damage Prevention Ordinance (adopted March 16, 1998, revised May 2007), Section 7.3. Rule: Gila River floodway setback designated by erosion hazard without a numeric width; no countywide numeric stream setback is verified, and none is drawn on mapped NHD lines"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Graham County Flood Damage Prevention Ordinance (adopted March 16, 1998, revised May 2007), Section 7.3. Rule: Gila River floodway setback designated by erosion hazard without a numeric width; no countywide numeric stream setback is verified, and none is drawn on mapped NHD lines"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Graham County Flood Damage Prevention Ordinance (adopted March 16, 1998, revised May 2007), Section 7.3)"
+        },
+        {
+          "category": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Graham County Flood Damage Prevention Ordinance (adopted March 16, 1998, revised May 2007), Section 7.3)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Graham County Flood Damage Prevention Ordinance (adopted March 16, 1998, revised May 2007), Section 7.3)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Graham County, Arizona: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Graham County Flood Damage Prevention Ordinance, revised May 2007 (Gila River floodway setback designated by erosion hazard, without a numeric width; no single countywide numeric stream setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Graham County Flood Damage Prevention Ordinance (adopted March 16, 1998, revised May 2007), Section 7.3",
+          "url": "https://www.graham.az.gov/DocumentCenter/View/453/Graham-County-Flood-Damage-Prevention-Ordinance-PDF",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/az/graham",
+      "statewide_overlays_checked": [
+        "Arizona water management areas and registered wells (ADWR Active Management Areas, Irrigation Non-Expansion Areas, and Well Registry)",
+        "Conservation easements and public-land adjacency (USFS/BLM/Arizona State Trust/Tribal/PAD-US)",
+        "Arizona wildlife and habitat overlays (USFWS Critical Habitat)",
+        "Arizona wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Arizona stream alteration and water quality (Clean Water Act Section 404, ADEQ Section 401, Arizona Surface Water Protection Program)"
+      ]
+    },
+    {
+      "state": "AZ",
+      "state_name": "Arizona",
+      "county": "Greenlee County",
+      "fips": "04011",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Greenlee County Floodplain Management Ordinance (September 2007, Revision 1 adopted May 3, 2016), Section 5.7 Floodways (Greenlee County Floodplain Management Ordinance, Revision 1 adopted May 3, 2016 (floodplain and floodway standards; no single countywide numeric stream setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Greenlee County Floodplain Management Ordinance (September 2007, Revision 1 adopted May 3, 2016), Section 5.7 Floodways. Rule: Floodplain and floodway standards apply; no countywide numeric stream setback is verified, and none is drawn on mapped NHD lines"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Greenlee County Floodplain Management Ordinance (September 2007, Revision 1 adopted May 3, 2016), Section 5.7 Floodways. Rule: Floodplain and floodway standards apply; no countywide numeric stream setback is verified, and none is drawn on mapped NHD lines"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Greenlee County Floodplain Management Ordinance (September 2007, Revision 1 adopted May 3, 2016), Section 5.7 Floodways. Rule: Floodplain and floodway standards apply; no countywide numeric stream setback is verified, and none is drawn on mapped NHD lines"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Greenlee County Floodplain Management Ordinance (September 2007, Revision 1 adopted May 3, 2016), Section 5.7 Floodways)"
+        },
+        {
+          "category": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Greenlee County Floodplain Management Ordinance (September 2007, Revision 1 adopted May 3, 2016), Section 5.7 Floodways)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Greenlee County Floodplain Management Ordinance (September 2007, Revision 1 adopted May 3, 2016), Section 5.7 Floodways)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Greenlee County, Arizona: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Greenlee County Floodplain Management Ordinance, Revision 1 adopted May 3, 2016 (floodplain and floodway standards; no single countywide numeric stream setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Greenlee County Floodplain Management Ordinance (September 2007, Revision 1 adopted May 3, 2016), Section 5.7 Floodways",
+          "url": "https://greenlee.az.gov/wp-content/uploads/2020/07/Floodplains-Ordinance.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/az/greenlee",
+      "statewide_overlays_checked": [
+        "Arizona water management areas and registered wells (ADWR Active Management Areas, Irrigation Non-Expansion Areas, and Well Registry)",
+        "Conservation easements and public-land adjacency (USFS/BLM/Arizona State Trust/Tribal/PAD-US)",
+        "Arizona wildlife and habitat overlays (USFWS Critical Habitat)",
+        "Arizona wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Arizona stream alteration and water quality (Clean Water Act Section 404, ADEQ Section 401, Arizona Surface Water Protection Program)"
+      ]
+    },
+    {
+      "state": "AZ",
+      "state_name": "Arizona",
+      "county": "La Paz County",
+      "fips": "04012",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "La Paz County Floodplain Management Ordinance No. FCD2023-02 (adopted September 5, 2023, amended by Ordinance No. FCD2024-03), Section 5.8 Erosion Hazard and Setbacks (La Paz County Floodplain Management Ordinance No. FCD2023-02, Section 5.8 (20 ft minimum setback from the edge of a floodway or the bank of a regulatory watercourse; not drawn as one band))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "20 ft minimum from the edge of a floodway or the bank of a regulatory watercourse, disclosed, not drawn as one band on every mapped NHD line",
+          "notes": "Source: La Paz County Floodplain Management Ordinance No. FCD2023-02 (adopted September 5, 2023, amended by Ordinance No. FCD2024-03), Section 5.8 Erosion Hazard and Setbacks. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "20 ft minimum from the edge of a floodway or the bank of a regulatory watercourse, disclosed, not drawn as one band on every mapped NHD line",
+          "notes": "Source: La Paz County Floodplain Management Ordinance No. FCD2023-02 (adopted September 5, 2023, amended by Ordinance No. FCD2024-03), Section 5.8 Erosion Hazard and Setbacks. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "20 ft minimum from the edge of a floodway or the bank of a regulatory watercourse, disclosed, not drawn as one band on every mapped NHD line",
+          "notes": "Source: La Paz County Floodplain Management Ordinance No. FCD2023-02 (adopted September 5, 2023, amended by Ordinance No. FCD2024-03), Section 5.8 Erosion Hazard and Setbacks. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (La Paz County Floodplain Management Ordinance No. FCD2023-02 (adopted September 5, 2023, amended by Ordinance No. FCD2024-03), Section 5.8 Erosion Hazard and Setbacks)"
+        },
+        {
+          "category": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (La Paz County Floodplain Management Ordinance No. FCD2023-02 (adopted September 5, 2023, amended by Ordinance No. FCD2024-03), Section 5.8 Erosion Hazard and Setbacks)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (La Paz County Floodplain Management Ordinance No. FCD2023-02 (adopted September 5, 2023, amended by Ordinance No. FCD2024-03), Section 5.8 Erosion Hazard and Setbacks)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "La Paz County, Arizona: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis La Paz County Floodplain Management Ordinance No. FCD2023-02, Section 5.8 (20 ft minimum setback from the edge of a floodway or the bank of a regulatory watercourse; not drawn as one band).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "La Paz County Floodplain Management Ordinance No. FCD2023-02 (adopted September 5, 2023, amended by Ordinance No. FCD2024-03), Section 5.8 Erosion Hazard and Setbacks",
+          "url": "https://www.lapaz.gov/DocumentCenter/View/8558",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/az/la-paz",
+      "statewide_overlays_checked": [
+        "Arizona water management areas and registered wells (ADWR Active Management Areas, Irrigation Non-Expansion Areas, and Well Registry)",
+        "Conservation easements and public-land adjacency (USFS/BLM/Arizona State Trust/Tribal/PAD-US)",
+        "Arizona wildlife and habitat overlays (USFWS Critical Habitat)",
+        "Arizona wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Arizona stream alteration and water quality (Clean Water Act Section 404, ADEQ Section 401, Arizona Surface Water Protection Program)"
+      ]
+    },
+    {
+      "state": "AZ",
+      "state_name": "Arizona",
+      "county": "Maricopa County",
+      "fips": "04013",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Floodplain Regulations for Maricopa County (adopted January 17, 2018) and Maricopa County Zoning Ordinance (latest revision 2025) (Floodplain Regulations for Maricopa County, adopted January 17, 2018 (erosion setbacks follow Arizona State Standards; no single countywide numeric stream setback drawn))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Floodplain Regulations for Maricopa County (adopted January 17, 2018) and Maricopa County Zoning Ordinance (latest revision 2025). Rule: Flood Control District erosion setbacks follow Arizona State Standards and are not one countywide width"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Floodplain Regulations for Maricopa County (adopted January 17, 2018) and Maricopa County Zoning Ordinance (latest revision 2025). Rule: Flood Control District erosion setbacks follow Arizona State Standards and are not one countywide width"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Floodplain Regulations for Maricopa County (adopted January 17, 2018) and Maricopa County Zoning Ordinance (latest revision 2025). Rule: Flood Control District erosion setbacks follow Arizona State Standards and are not one countywide width"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Floodplain Regulations for Maricopa County (adopted January 17, 2018) and Maricopa County Zoning Ordinance (latest revision 2025))"
+        },
+        {
+          "category": "Flood Control District erosion setbacks follow Arizona State Standards and are not one countywide width",
+          "distanceFt": "Flood Control District erosion setbacks follow Arizona State Standards and are not one countywide width",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Floodplain Regulations for Maricopa County (adopted January 17, 2018) and Maricopa County Zoning Ordinance (latest revision 2025))"
+        },
+        {
+          "category": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Floodplain Regulations for Maricopa County (adopted January 17, 2018) and Maricopa County Zoning Ordinance (latest revision 2025))"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Floodplain Regulations for Maricopa County (adopted January 17, 2018) and Maricopa County Zoning Ordinance (latest revision 2025))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Maricopa County, Arizona: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Floodplain Regulations for Maricopa County, adopted January 17, 2018 (erosion setbacks follow Arizona State Standards; no single countywide numeric stream setback drawn).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Floodplain Regulations for Maricopa County (adopted January 17, 2018) and Maricopa County Zoning Ordinance (latest revision 2025)",
+          "url": "https://www.maricopa.gov/DocumentCenter/View/31723/Floodplain-Regulations-for-Maricopa-County-Final",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/az/maricopa",
+      "statewide_overlays_checked": [
+        "Arizona water management areas and registered wells (ADWR Active Management Areas, Irrigation Non-Expansion Areas, and Well Registry)",
+        "Conservation easements and public-land adjacency (USFS/BLM/Arizona State Trust/Tribal/PAD-US)",
+        "Arizona wildlife and habitat overlays (USFWS Critical Habitat)",
+        "Arizona wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Arizona stream alteration and water quality (Clean Water Act Section 404, ADEQ Section 401, Arizona Surface Water Protection Program)"
+      ]
+    },
+    {
+      "state": "AZ",
+      "state_name": "Arizona",
+      "county": "Mohave County",
+      "fips": "04015",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Mohave County Code Section 18-85, Flood-related erosion prone area, and Drainage Design Manual for Mohave County (3rd Edition, May 2018) (Mohave County Code Section 18-85 and Drainage Design Manual Section 8.2.2.3 (erosion setbacks follow ADWR State Standard 5-96 or are designated by erosion hazard; no single countywide numeric width drawn))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Mohave County Code Section 18-85, Flood-related erosion prone area, and Drainage Design Manual for Mohave County (3rd Edition, May 2018). Rule: Erosion setbacks follow ADWR State Standard 5-96 or are designated by erosion hazard and are disclosed, not drawn on every mapped NHD line"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Mohave County Code Section 18-85, Flood-related erosion prone area, and Drainage Design Manual for Mohave County (3rd Edition, May 2018). Rule: Erosion setbacks follow ADWR State Standard 5-96 or are designated by erosion hazard and are disclosed, not drawn on every mapped NHD line"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Mohave County Code Section 18-85, Flood-related erosion prone area, and Drainage Design Manual for Mohave County (3rd Edition, May 2018). Rule: Erosion setbacks follow ADWR State Standard 5-96 or are designated by erosion hazard and are disclosed, not drawn on every mapped NHD line"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Mohave County Code Section 18-85, Flood-related erosion prone area, and Drainage Design Manual for Mohave County (3rd Edition, May 2018))"
+        },
+        {
+          "category": "Erosion setbacks follow ADWR State Standard 5-96 or are designated by erosion hazard and are disclosed, not drawn on every mapped NHD line",
+          "distanceFt": "Erosion setbacks follow ADWR State Standard 5-96 or are designated by erosion hazard and are disclosed, not drawn on every mapped NHD line",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Mohave County Code Section 18-85, Flood-related erosion prone area, and Drainage Design Manual for Mohave County (3rd Edition, May 2018))"
+        },
+        {
+          "category": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Mohave County Code Section 18-85, Flood-related erosion prone area, and Drainage Design Manual for Mohave County (3rd Edition, May 2018))"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Mohave County Code Section 18-85, Flood-related erosion prone area, and Drainage Design Manual for Mohave County (3rd Edition, May 2018))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Mohave County, Arizona: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Mohave County Code Section 18-85 and Drainage Design Manual Section 8.2.2.3 (erosion setbacks follow ADWR State Standard 5-96 or are designated by erosion hazard; no single countywide numeric width drawn).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Mohave County Code Section 18-85, Flood-related erosion prone area, and Drainage Design Manual for Mohave County (3rd Edition, May 2018)",
+          "url": "https://mohavecounty-az.elaws.us/code/coor_pti_ch18_artii_div3_sec18-85",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/az/mohave",
+      "statewide_overlays_checked": [
+        "Arizona water management areas and registered wells (ADWR Active Management Areas, Irrigation Non-Expansion Areas, and Well Registry)",
+        "Conservation easements and public-land adjacency (USFS/BLM/Arizona State Trust/Tribal/PAD-US)",
+        "Arizona wildlife and habitat overlays (USFWS Critical Habitat)",
+        "Arizona wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Arizona stream alteration and water quality (Clean Water Act Section 404, ADEQ Section 401, Arizona Surface Water Protection Program)"
+      ]
+    },
+    {
+      "state": "AZ",
+      "state_name": "Arizona",
+      "county": "Navajo County",
+      "fips": "04017",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Navajo County Flood Damage Prevention Ordinance (Ordinance No. FCD 01-16, amended November 12, 2024) (Navajo County Flood Damage Prevention Ordinance, amended November 12, 2024 (floodplain and floodway standards; no single countywide numeric stream setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Navajo County Flood Damage Prevention Ordinance (Ordinance No. FCD 01-16, amended November 12, 2024). Rule: Floodplain and floodway standards apply; no countywide numeric stream setback is verified, and none is drawn on mapped NHD lines"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Navajo County Flood Damage Prevention Ordinance (Ordinance No. FCD 01-16, amended November 12, 2024). Rule: Floodplain and floodway standards apply; no countywide numeric stream setback is verified, and none is drawn on mapped NHD lines"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Navajo County Flood Damage Prevention Ordinance (Ordinance No. FCD 01-16, amended November 12, 2024). Rule: Floodplain and floodway standards apply; no countywide numeric stream setback is verified, and none is drawn on mapped NHD lines"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Navajo County Flood Damage Prevention Ordinance (Ordinance No. FCD 01-16, amended November 12, 2024))"
+        },
+        {
+          "category": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Navajo County Flood Damage Prevention Ordinance (Ordinance No. FCD 01-16, amended November 12, 2024))"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Navajo County Flood Damage Prevention Ordinance (Ordinance No. FCD 01-16, amended November 12, 2024))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Navajo County, Arizona: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Navajo County Flood Damage Prevention Ordinance, amended November 12, 2024 (floodplain and floodway standards; no single countywide numeric stream setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Navajo County Flood Damage Prevention Ordinance (Ordinance No. FCD 01-16, amended November 12, 2024)",
+          "url": "https://www.navajocountyaz.gov/DocumentCenter/View/1129/Floodplain-Ordinance-PDF",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/az/navajo",
+      "statewide_overlays_checked": [
+        "Arizona water management areas and registered wells (ADWR Active Management Areas, Irrigation Non-Expansion Areas, and Well Registry)",
+        "Conservation easements and public-land adjacency (USFS/BLM/Arizona State Trust/Tribal/PAD-US)",
+        "Arizona wildlife and habitat overlays (USFWS Critical Habitat)",
+        "Arizona wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Arizona stream alteration and water quality (Clean Water Act Section 404, ADEQ Section 401, Arizona Surface Water Protection Program)"
+      ]
+    },
+    {
+      "state": "AZ",
+      "state_name": "Arizona",
+      "county": "Pima County",
+      "fips": "04019",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Pima County Code Title 16, Chapters 16.28 and 16.30 (2026 S-64) (Pima County Code Chapters 16.28 and 16.30 (erosion-hazard setbacks depend on discharge and named watercourses; regulated riparian habitat is a mitigation overlay; no single countywide width drawn))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Pima County Code Title 16, Chapters 16.28 and 16.30 (2026 S-64). Rule: Erosion-hazard setbacks of 500, 250, 100, 75, 50 and 25 ft depend on the watercourse and discharge, and Chapter 16.30 regulates mapped riparian habitat"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Pima County Code Title 16, Chapters 16.28 and 16.30 (2026 S-64). Rule: Erosion-hazard setbacks of 500, 250, 100, 75, 50 and 25 ft depend on the watercourse and discharge, and Chapter 16.30 regulates mapped riparian habitat"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Pima County Code Title 16, Chapters 16.28 and 16.30 (2026 S-64). Rule: Erosion-hazard setbacks of 500, 250, 100, 75, 50 and 25 ft depend on the watercourse and discharge, and Chapter 16.30 regulates mapped riparian habitat"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Pima County Code Title 16, Chapters 16.28 and 16.30 (2026 S-64))"
+        },
+        {
+          "category": "Erosion-hazard setbacks of 500, 250, 100, 75, 50 and 25 ft depend on the watercourse and discharge, and Chapter 16.30 regulates mapped riparian habitat",
+          "distanceFt": "Erosion-hazard setbacks of 500, 250, 100, 75, 50 and 25 ft depend on the watercourse and discharge, and Chapter 16.30 regulates mapped riparian habitat",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Pima County Code Title 16, Chapters 16.28 and 16.30 (2026 S-64))"
+        },
+        {
+          "category": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Pima County Code Title 16, Chapters 16.28 and 16.30 (2026 S-64))"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Pima County Code Title 16, Chapters 16.28 and 16.30 (2026 S-64))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Pima County, Arizona: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Pima County Code Chapters 16.28 and 16.30 (erosion-hazard setbacks depend on discharge and named watercourses; regulated riparian habitat is a mitigation overlay; no single countywide width drawn).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Pima County Code Title 16, Chapters 16.28 and 16.30 (2026 S-64)",
+          "url": "https://codelibrary.amlegal.com/codes/pimacounty/latest/pimacounty_az/0-0-0-10254",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/az/pima",
+      "statewide_overlays_checked": [
+        "Arizona water management areas and registered wells (ADWR Active Management Areas, Irrigation Non-Expansion Areas, and Well Registry)",
+        "Conservation easements and public-land adjacency (USFS/BLM/Arizona State Trust/Tribal/PAD-US)",
+        "Arizona wildlife and habitat overlays (USFWS Critical Habitat)",
+        "Arizona wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Arizona stream alteration and water quality (Clean Water Act Section 404, ADEQ Section 401, Arizona Surface Water Protection Program)"
+      ]
+    },
+    {
+      "state": "AZ",
+      "state_name": "Arizona",
+      "county": "Pinal County",
+      "fips": "04021",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Pinal County Floodplain Management Ordinance (adopted April 10, 2019, effective May 10, 2019) (Pinal County Floodplain Management Ordinance, adopted April 10, 2019 (erosion hazard setback defined; no single countywide numeric width stated))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Pinal County Floodplain Management Ordinance (adopted April 10, 2019, effective May 10, 2019). Rule: Erosion hazard zones are reviewed, but the adopted ordinance states no single countywide numeric width"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Pinal County Floodplain Management Ordinance (adopted April 10, 2019, effective May 10, 2019). Rule: Erosion hazard zones are reviewed, but the adopted ordinance states no single countywide numeric width"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Pinal County Floodplain Management Ordinance (adopted April 10, 2019, effective May 10, 2019). Rule: Erosion hazard zones are reviewed, but the adopted ordinance states no single countywide numeric width"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Pinal County Floodplain Management Ordinance (adopted April 10, 2019, effective May 10, 2019))"
+        },
+        {
+          "category": "Erosion hazard zones are reviewed, but the adopted ordinance states no single countywide numeric width",
+          "distanceFt": "Erosion hazard zones are reviewed, but the adopted ordinance states no single countywide numeric width",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Pinal County Floodplain Management Ordinance (adopted April 10, 2019, effective May 10, 2019))"
+        },
+        {
+          "category": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Pinal County Floodplain Management Ordinance (adopted April 10, 2019, effective May 10, 2019))"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Pinal County Floodplain Management Ordinance (adopted April 10, 2019, effective May 10, 2019))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Pinal County, Arizona: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Pinal County Floodplain Management Ordinance, adopted April 10, 2019 (erosion hazard setback defined; no single countywide numeric width stated).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Pinal County Floodplain Management Ordinance (adopted April 10, 2019, effective May 10, 2019)",
+          "url": "https://www.pinal.gov/DocumentCenter/View/7510/Pinal-County-Floodplain-Ordinance-PDF",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/az/pinal",
+      "statewide_overlays_checked": [
+        "Arizona water management areas and registered wells (ADWR Active Management Areas, Irrigation Non-Expansion Areas, and Well Registry)",
+        "Conservation easements and public-land adjacency (USFS/BLM/Arizona State Trust/Tribal/PAD-US)",
+        "Arizona wildlife and habitat overlays (USFWS Critical Habitat)",
+        "Arizona wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Arizona stream alteration and water quality (Clean Water Act Section 404, ADEQ Section 401, Arizona Surface Water Protection Program)"
+      ]
+    },
+    {
+      "state": "AZ",
+      "state_name": "Arizona",
+      "county": "Santa Cruz County",
+      "fips": "04023",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Santa Cruz County Floodplain and Erosion Hazard Management Ordinance No. 2001-03 (adopted May 1, 2001), Section 5.10 Erosion Hazard Areas and Building Setbacks (Santa Cruz County Floodplain and Erosion Hazard Management Ordinance No. 2001-03, Section 5.10 (building setback from the top of bank based on base flood peak flow; 500 ft along the Santa Cruz River; not drawn as one band))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "Building setback from the top of bank based on base flood peak flow, and 500 ft along the Santa Cruz River, disclosed, not drawn as one band on every mapped NHD line",
+          "notes": "Source: Santa Cruz County Floodplain and Erosion Hazard Management Ordinance No. 2001-03 (adopted May 1, 2001), Section 5.10 Erosion Hazard Areas and Building Setbacks. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "Building setback from the top of bank based on base flood peak flow, and 500 ft along the Santa Cruz River, disclosed, not drawn as one band on every mapped NHD line",
+          "notes": "Source: Santa Cruz County Floodplain and Erosion Hazard Management Ordinance No. 2001-03 (adopted May 1, 2001), Section 5.10 Erosion Hazard Areas and Building Setbacks. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "Building setback from the top of bank based on base flood peak flow, and 500 ft along the Santa Cruz River, disclosed, not drawn as one band on every mapped NHD line",
+          "notes": "Source: Santa Cruz County Floodplain and Erosion Hazard Management Ordinance No. 2001-03 (adopted May 1, 2001), Section 5.10 Erosion Hazard Areas and Building Setbacks. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Santa Cruz County Floodplain and Erosion Hazard Management Ordinance No. 2001-03 (adopted May 1, 2001), Section 5.10 Erosion Hazard Areas and Building Setbacks)"
+        },
+        {
+          "category": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Santa Cruz County Floodplain and Erosion Hazard Management Ordinance No. 2001-03 (adopted May 1, 2001), Section 5.10 Erosion Hazard Areas and Building Setbacks)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Santa Cruz County Floodplain and Erosion Hazard Management Ordinance No. 2001-03 (adopted May 1, 2001), Section 5.10 Erosion Hazard Areas and Building Setbacks)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Santa Cruz County, Arizona: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Santa Cruz County Floodplain and Erosion Hazard Management Ordinance No. 2001-03, Section 5.10 (building setback from the top of bank based on base flood peak flow; 500 ft along the Santa Cruz River; not drawn as one band).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Santa Cruz County Floodplain and Erosion Hazard Management Ordinance No. 2001-03 (adopted May 1, 2001), Section 5.10 Erosion Hazard Areas and Building Setbacks",
+          "url": "https://www.santacruzcountyaz.gov/DocumentCenter/View/3333/Floodplain-and-Erosion-Hazard-Management-Ordinance",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/az/santa-cruz",
+      "statewide_overlays_checked": [
+        "Arizona water management areas and registered wells (ADWR Active Management Areas, Irrigation Non-Expansion Areas, and Well Registry)",
+        "Conservation easements and public-land adjacency (USFS/BLM/Arizona State Trust/Tribal/PAD-US)",
+        "Arizona wildlife and habitat overlays (USFWS Critical Habitat)",
+        "Arizona wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Arizona stream alteration and water quality (Clean Water Act Section 404, ADEQ Section 401, Arizona Surface Water Protection Program)"
+      ]
+    },
+    {
+      "state": "AZ",
+      "state_name": "Arizona",
+      "county": "Yavapai County",
+      "fips": "04025",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Yavapai County Flood Control District Ordinance 2018-1, Flood Damage Prevention Ordinance (Yavapai County Flood Control District Ordinance 2018-1 (20 ft minimum from a floodway edge or regulatory watercourse bank; not drawn as one band on every mapped NHD line))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Yavapai County Flood Control District Ordinance 2018-1, Flood Damage Prevention Ordinance. Rule: The 20 ft minimum is measured from a floodway edge or regulatory watercourse bank and is disclosed, not drawn on every mapped NHD line"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Yavapai County Flood Control District Ordinance 2018-1, Flood Damage Prevention Ordinance. Rule: The 20 ft minimum is measured from a floodway edge or regulatory watercourse bank and is disclosed, not drawn on every mapped NHD line"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Yavapai County Flood Control District Ordinance 2018-1, Flood Damage Prevention Ordinance. Rule: The 20 ft minimum is measured from a floodway edge or regulatory watercourse bank and is disclosed, not drawn on every mapped NHD line"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Yavapai County Flood Control District Ordinance 2018-1, Flood Damage Prevention Ordinance)"
+        },
+        {
+          "category": "The 20 ft minimum is measured from a floodway edge or regulatory watercourse bank and is disclosed, not drawn on every mapped NHD line",
+          "distanceFt": "The 20 ft minimum is measured from a floodway edge or regulatory watercourse bank and is disclosed, not drawn on every mapped NHD line",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Yavapai County Flood Control District Ordinance 2018-1, Flood Damage Prevention Ordinance)"
+        },
+        {
+          "category": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Yavapai County Flood Control District Ordinance 2018-1, Flood Damage Prevention Ordinance)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Yavapai County Flood Control District Ordinance 2018-1, Flood Damage Prevention Ordinance)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Yavapai County, Arizona: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Yavapai County Flood Control District Ordinance 2018-1 (20 ft minimum from a floodway edge or regulatory watercourse bank; not drawn as one band on every mapped NHD line).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Yavapai County Flood Control District Ordinance 2018-1, Flood Damage Prevention Ordinance",
+          "url": "https://www.yavapaiaz.gov/files/sharedassets/public/v/3/resident-services/environmental-safety/documents/ycfcd-ordinance.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/az/yavapai",
+      "statewide_overlays_checked": [
+        "Arizona water management areas and registered wells (ADWR Active Management Areas, Irrigation Non-Expansion Areas, and Well Registry)",
+        "Conservation easements and public-land adjacency (USFS/BLM/Arizona State Trust/Tribal/PAD-US)",
+        "Arizona wildlife and habitat overlays (USFWS Critical Habitat)",
+        "Arizona wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Arizona stream alteration and water quality (Clean Water Act Section 404, ADEQ Section 401, Arizona Surface Water Protection Program)"
+      ]
+    },
+    {
+      "state": "AZ",
+      "state_name": "Arizona",
+      "county": "Yuma County",
+      "fips": "04027",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Floodplain Regulations for Yuma County, Arizona, Yuma County Flood Control District (revised 2022) (Floodplain Regulations for Yuma County, Yuma County Flood Control District, revised 2022 (erosion setbacks meet Arizona State Standards 5-96 or an engineering determination; no single countywide numeric width stated))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Floodplain Regulations for Yuma County, Arizona, Yuma County Flood Control District (revised 2022). Rule: Erosion setbacks meet Arizona State Standards 5-96 or an engineering determination and are disclosed, not drawn on every mapped NHD line"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Floodplain Regulations for Yuma County, Arizona, Yuma County Flood Control District (revised 2022). Rule: Erosion setbacks meet Arizona State Standards 5-96 or an engineering determination and are disclosed, not drawn on every mapped NHD line"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Floodplain Regulations for Yuma County, Arizona, Yuma County Flood Control District (revised 2022). Rule: Erosion setbacks meet Arizona State Standards 5-96 or an engineering determination and are disclosed, not drawn on every mapped NHD line"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Floodplain Regulations for Yuma County, Arizona, Yuma County Flood Control District (revised 2022))"
+        },
+        {
+          "category": "Erosion setbacks meet Arizona State Standards 5-96 or an engineering determination and are disclosed, not drawn on every mapped NHD line",
+          "distanceFt": "Erosion setbacks meet Arizona State Standards 5-96 or an engineering determination and are disclosed, not drawn on every mapped NHD line",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Floodplain Regulations for Yuma County, Arizona, Yuma County Flood Control District (revised 2022))"
+        },
+        {
+          "category": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Arizona DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Floodplain Regulations for Yuma County, Arizona, Yuma County Flood Control District (revised 2022))"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Floodplain Regulations for Yuma County, Arizona, Yuma County Flood Control District (revised 2022))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Yuma County, Arizona: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Floodplain Regulations for Yuma County, Yuma County Flood Control District, revised 2022 (erosion setbacks meet Arizona State Standards 5-96 or an engineering determination; no single countywide numeric width stated).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Floodplain Regulations for Yuma County, Arizona, Yuma County Flood Control District (revised 2022)",
+          "url": "https://www.yumacountyaz.gov/files/assets/yumacounty/v/1/engineering/documents/flood-control/2022-final-adopted-floodplain-regulations.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/az/yuma",
+      "statewide_overlays_checked": [
+        "Arizona water management areas and registered wells (ADWR Active Management Areas, Irrigation Non-Expansion Areas, and Well Registry)",
+        "Conservation easements and public-land adjacency (USFS/BLM/Arizona State Trust/Tribal/PAD-US)",
+        "Arizona wildlife and habitat overlays (USFWS Critical Habitat)",
+        "Arizona wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Arizona stream alteration and water quality (Clean Water Act Section 404, ADEQ Section 401, Arizona Surface Water Protection Program)"
+      ]
+    },
     {
       "state": "CA",
       "state_name": "California",
