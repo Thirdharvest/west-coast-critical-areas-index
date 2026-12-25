@@ -13,10 +13,11 @@
       "Utah": 29,
       "Wyoming": 23,
       "Arizona": 15,
-      "Nevada": 17
+      "Nevada": 17,
+      "Hawaii": 5
     },
-    "total_counties": 317,
-    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 317 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17).",
+    "total_counties": 322,
+    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 322 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5).",
     "slogan": "Good land. Real value. Shared future.",
     "license": "CC BY 4.0",
     "note": "Advisory only. Buffer widths summarize each county's adopted code as reviewed on the date shown. Proposed changes are labeled in buffer_details. Not a legal determination."
@@ -4776,6 +4777,341 @@
         "California Coastal Commission Coastal Zone boundary",
         "CAL FIRE Fire Hazard Severity Zones",
         "CGS Seismic Hazard Zones (liquefaction and earthquake-induced landslides)"
+      ]
+    },
+    {
+      "state": "HI",
+      "state_name": "Hawaii",
+      "county": "City and County of Honolulu",
+      "fips": "15003",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Revised Ordinances of Honolulu Chapter 26, Shoreline Setbacks, Section 26-1.4 (amended by Ordinance 23-3) (ROH Chapter 26 shoreline setbacks, Section 26-1.4, as amended by Ordinance 23-3: after July 1, 2024 the shoreline setback line is 60 ft plus 70 times the annual coastal erosion rate, up to 130 ft, outside the Primary Urban Center, and 60 ft in the Primary Urban Center and where erosion data are missing, accreting or zero; this is a shoreline setback, not one countywide numeric stream setback, disclosed, not drawn as one band)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Revised Ordinances of Honolulu Chapter 26, Shoreline Setbacks, Section 26-1.4 (amended by Ordinance 23-3). Rule: ROH Chapter 26 shoreline setbacks, Section 26-1.4, as amended by Ordinance 23-3: after July 1, 2024 the shoreline setback line is 60 ft plus 70 times the annual coastal erosion rate, up to 130 ft, outside the Primary Urban Center, and 60 ft in the Primary Urban Center and where erosion data are missing, accreting or zero; this is a shoreline setback, not one countywide numeric stream setback, disclosed, not drawn as one band"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Revised Ordinances of Honolulu Chapter 26, Shoreline Setbacks, Section 26-1.4 (amended by Ordinance 23-3). Rule: ROH Chapter 26 shoreline setbacks, Section 26-1.4, as amended by Ordinance 23-3: after July 1, 2024 the shoreline setback line is 60 ft plus 70 times the annual coastal erosion rate, up to 130 ft, outside the Primary Urban Center, and 60 ft in the Primary Urban Center and where erosion data are missing, accreting or zero; this is a shoreline setback, not one countywide numeric stream setback, disclosed, not drawn as one band"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Revised Ordinances of Honolulu Chapter 26, Shoreline Setbacks, Section 26-1.4 (amended by Ordinance 23-3). Rule: ROH Chapter 26 shoreline setbacks, Section 26-1.4, as amended by Ordinance 23-3: after July 1, 2024 the shoreline setback line is 60 ft plus 70 times the annual coastal erosion rate, up to 130 ft, outside the Primary Urban Center, and 60 ft in the Primary Urban Center and where erosion data are missing, accreting or zero; this is a shoreline setback, not one countywide numeric stream setback, disclosed, not drawn as one band"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and shoreline rules",
+          "notes": "Source: Stream, Shoreline & Wetland Screening Widths (Revised Ordinances of Honolulu Chapter 26, Shoreline Setbacks, Section 26-1.4 (amended by Ordinance 23-3))"
+        },
+        {
+          "category": "ROH Chapter 26 shoreline setbacks, Section 26-1.4, as amended by Ordinance 23-3: after July 1, 2024 the shoreline setback line is 60 ft plus 70 times the annual coastal erosion rate, up to 130 ft, outside the Primary Urban Center, and 60 ft in the Primary Urban Center and where erosion data are missing, accreting or zero; this is a shoreline setback, not one countywide numeric stream setback, disclosed, not drawn as one band",
+          "distanceFt": "ROH Chapter 26 shoreline setbacks, Section 26-1.4, as amended by Ordinance 23-3: after July 1, 2024 the shoreline setback line is 60 ft plus 70 times the annual coastal erosion rate, up to 130 ft, outside the Primary Urban Center, and 60 ft in the Primary Urban Center and where erosion data are missing, accreting or zero; this is a shoreline setback, not one countywide numeric stream setback, disclosed, not drawn as one band",
+          "notes": "Source: Stream, Shoreline & Wetland Screening Widths (Revised Ordinances of Honolulu Chapter 26, Shoreline Setbacks, Section 26-1.4 (amended by Ordinance 23-3))"
+        },
+        {
+          "category": "Section 404, HRS Chapter 174C stream channel alteration, and shoreline setback rules may still apply",
+          "distanceFt": "Section 404, HRS Chapter 174C stream channel alteration, and shoreline setback rules may still apply",
+          "notes": "Source: Stream, Shoreline & Wetland Screening Widths (Revised Ordinances of Honolulu Chapter 26, Shoreline Setbacks, Section 26-1.4 (amended by Ordinance 23-3))"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Shoreline & Wetland Screening Widths (Revised Ordinances of Honolulu Chapter 26, Shoreline Setbacks, Section 26-1.4 (amended by Ordinance 23-3))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "City and County of Honolulu, Hawaii: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis ROH Chapter 26 shoreline setbacks, Section 26-1.4, as amended by Ordinance 23-3: after July 1, 2024 the shoreline setback line is 60 ft plus 70 times the annual coastal erosion rate, up to 130 ft, outside the Primary Urban Center, and 60 ft in the Primary Urban Center and where erosion data are missing, accreting or zero; this is a shoreline setback, not one countywide numeric stream setback, disclosed, not drawn as one band.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Revised Ordinances of Honolulu Chapter 26, Shoreline Setbacks, Section 26-1.4 (amended by Ordinance 23-3)",
+          "url": "https://codelibrary.amlegal.com/codes/honolulu/latest/honolulu/0-0-0-35518",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/hi/honolulu",
+      "statewide_overlays_checked": [
+        "Hawaii State Land Use Districts (HRS Chapter 205) and Conservation District subzones (DLNR OCCL, HAR Chapter 13-5)",
+        "Hawaii Coastal Zone Management Special Management Area and shoreline setbacks (HRS Chapter 205A)",
+        "DLNR Commission on Water Resource Management streams, stream channel alteration permits, and groundwater management areas (HRS Chapter 174C)",
+        "Hawaii Statewide GIS Tax Map Key parcels, FEMA flood zones, National Wetlands Inventory wetlands, and lava flow hazard zones"
+      ]
+    },
+    {
+      "state": "HI",
+      "state_name": "Hawaii",
+      "county": "Hawaii County",
+      "fips": "15001",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Hawaii County Planning Department Rules of Practice and Procedure, Rule 11, Shoreline Setback, Section 11-5 (Hawaii County Planning Department Rule 11-5: lots that abut the shoreline have a minimum shoreline setback line of 40 ft, with a 20 ft minimum for certain lots created before adoption of the rule; this is a shoreline setback, not one countywide numeric stream setback, disclosed, not drawn as one band)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Hawaii County Planning Department Rules of Practice and Procedure, Rule 11, Shoreline Setback, Section 11-5. Rule: Hawaii County Planning Department Rule 11-5: lots that abut the shoreline have a minimum shoreline setback line of 40 ft, with a 20 ft minimum for certain lots created before adoption of the rule; this is a shoreline setback, not one countywide numeric stream setback, disclosed, not drawn as one band"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Hawaii County Planning Department Rules of Practice and Procedure, Rule 11, Shoreline Setback, Section 11-5. Rule: Hawaii County Planning Department Rule 11-5: lots that abut the shoreline have a minimum shoreline setback line of 40 ft, with a 20 ft minimum for certain lots created before adoption of the rule; this is a shoreline setback, not one countywide numeric stream setback, disclosed, not drawn as one band"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Hawaii County Planning Department Rules of Practice and Procedure, Rule 11, Shoreline Setback, Section 11-5. Rule: Hawaii County Planning Department Rule 11-5: lots that abut the shoreline have a minimum shoreline setback line of 40 ft, with a 20 ft minimum for certain lots created before adoption of the rule; this is a shoreline setback, not one countywide numeric stream setback, disclosed, not drawn as one band"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and shoreline rules",
+          "notes": "Source: Stream, Shoreline & Wetland Screening Widths (Hawaii County Planning Department Rules of Practice and Procedure, Rule 11, Shoreline Setback, Section 11-5)"
+        },
+        {
+          "category": "Hawaii County Planning Department Rule 11-5: lots that abut the shoreline have a minimum shoreline setback line of 40 ft, with a 20 ft minimum for certain lots created before adoption of the rule; this is a shoreline setback, not one countywide numeric stream setback, disclosed, not drawn as one band",
+          "distanceFt": "Hawaii County Planning Department Rule 11-5: lots that abut the shoreline have a minimum shoreline setback line of 40 ft, with a 20 ft minimum for certain lots created before adoption of the rule; this is a shoreline setback, not one countywide numeric stream setback, disclosed, not drawn as one band",
+          "notes": "Source: Stream, Shoreline & Wetland Screening Widths (Hawaii County Planning Department Rules of Practice and Procedure, Rule 11, Shoreline Setback, Section 11-5)"
+        },
+        {
+          "category": "Section 404, HRS Chapter 174C stream channel alteration, and shoreline setback rules may still apply",
+          "distanceFt": "Section 404, HRS Chapter 174C stream channel alteration, and shoreline setback rules may still apply",
+          "notes": "Source: Stream, Shoreline & Wetland Screening Widths (Hawaii County Planning Department Rules of Practice and Procedure, Rule 11, Shoreline Setback, Section 11-5)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Shoreline & Wetland Screening Widths (Hawaii County Planning Department Rules of Practice and Procedure, Rule 11, Shoreline Setback, Section 11-5)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Hawaii County, Hawaii: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Hawaii County Planning Department Rule 11-5: lots that abut the shoreline have a minimum shoreline setback line of 40 ft, with a 20 ft minimum for certain lots created before adoption of the rule; this is a shoreline setback, not one countywide numeric stream setback, disclosed, not drawn as one band.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Hawaii County Planning Department Rules of Practice and Procedure, Rule 11, Shoreline Setback, Section 11-5",
+          "url": "https://www.planning.hawaiicounty.gov/home/showdocument?id=301497",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/hi/hawaii",
+      "statewide_overlays_checked": [
+        "Hawaii State Land Use Districts (HRS Chapter 205) and Conservation District subzones (DLNR OCCL, HAR Chapter 13-5)",
+        "Hawaii Coastal Zone Management Special Management Area and shoreline setbacks (HRS Chapter 205A)",
+        "DLNR Commission on Water Resource Management streams, stream channel alteration permits, and groundwater management areas (HRS Chapter 174C)",
+        "Hawaii Statewide GIS Tax Map Key parcels, FEMA flood zones, National Wetlands Inventory wetlands, and lava flow hazard zones"
+      ]
+    },
+    {
+      "state": "HI",
+      "state_name": "Hawaii",
+      "county": "Kalawao County",
+      "fips": "15005",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "HRS Chapter 326, Section 326-34, County of Kalawao governance, and HRS Chapter 205A, Section 205A-43, shoreline setbacks (HRS Section 326-34 places Kalawao County, the Kalaupapa peninsula, under the jurisdiction and control of the Department of Health, and Kalawao has no elected county council; HRS Section 205A-43 establishes shoreline setbacks of not less than 40 feet; no Kalawao county shoreline or stream ordinance was verified, disclosed, not drawn as one band)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: HRS Chapter 326, Section 326-34, County of Kalawao governance, and HRS Chapter 205A, Section 205A-43, shoreline setbacks. Rule: HRS Section 326-34 places Kalawao County, the Kalaupapa peninsula, under the jurisdiction and control of the Department of Health, and Kalawao has no elected county council; HRS Section 205A-43 establishes shoreline setbacks of not less than 40 feet; no Kalawao county shoreline or stream ordinance was verified, disclosed, not drawn as one band"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: HRS Chapter 326, Section 326-34, County of Kalawao governance, and HRS Chapter 205A, Section 205A-43, shoreline setbacks. Rule: HRS Section 326-34 places Kalawao County, the Kalaupapa peninsula, under the jurisdiction and control of the Department of Health, and Kalawao has no elected county council; HRS Section 205A-43 establishes shoreline setbacks of not less than 40 feet; no Kalawao county shoreline or stream ordinance was verified, disclosed, not drawn as one band"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: HRS Chapter 326, Section 326-34, County of Kalawao governance, and HRS Chapter 205A, Section 205A-43, shoreline setbacks. Rule: HRS Section 326-34 places Kalawao County, the Kalaupapa peninsula, under the jurisdiction and control of the Department of Health, and Kalawao has no elected county council; HRS Section 205A-43 establishes shoreline setbacks of not less than 40 feet; no Kalawao county shoreline or stream ordinance was verified, disclosed, not drawn as one band"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and shoreline rules",
+          "notes": "Source: Stream, Shoreline & Wetland Screening Widths (HRS Chapter 326, Section 326-34, County of Kalawao governance, and HRS Chapter 205A, Section 205A-43, shoreline setbacks)"
+        },
+        {
+          "category": "HRS Section 326-34 places Kalawao County, the Kalaupapa peninsula, under the jurisdiction and control of the Department of Health, and Kalawao has no elected county council; HRS Section 205A-43 establishes shoreline setbacks of not less than 40 feet; no Kalawao county shoreline or stream ordinance was verified, disclosed, not drawn as one band",
+          "distanceFt": "HRS Section 326-34 places Kalawao County, the Kalaupapa peninsula, under the jurisdiction and control of the Department of Health, and Kalawao has no elected county council; HRS Section 205A-43 establishes shoreline setbacks of not less than 40 feet; no Kalawao county shoreline or stream ordinance was verified, disclosed, not drawn as one band",
+          "notes": "Source: Stream, Shoreline & Wetland Screening Widths (HRS Chapter 326, Section 326-34, County of Kalawao governance, and HRS Chapter 205A, Section 205A-43, shoreline setbacks)"
+        },
+        {
+          "category": "Section 404, HRS Chapter 174C stream channel alteration, and shoreline setback rules may still apply",
+          "distanceFt": "Section 404, HRS Chapter 174C stream channel alteration, and shoreline setback rules may still apply",
+          "notes": "Source: Stream, Shoreline & Wetland Screening Widths (HRS Chapter 326, Section 326-34, County of Kalawao governance, and HRS Chapter 205A, Section 205A-43, shoreline setbacks)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Shoreline & Wetland Screening Widths (HRS Chapter 326, Section 326-34, County of Kalawao governance, and HRS Chapter 205A, Section 205A-43, shoreline setbacks)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Kalawao County, Hawaii: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis HRS Section 326-34 places Kalawao County, the Kalaupapa peninsula, under the jurisdiction and control of the Department of Health, and Kalawao has no elected county council; HRS Section 205A-43 establishes shoreline setbacks of not less than 40 feet; no Kalawao county shoreline or stream ordinance was verified, disclosed, not drawn as one band.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "HRS Chapter 326, Section 326-34, County of Kalawao governance, and HRS Chapter 205A, Section 205A-43, shoreline setbacks",
+          "url": "https://law.justia.com/codes/hawaii/title-19/chapter-326/section-326-34/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/hi/kalawao",
+      "statewide_overlays_checked": [
+        "Hawaii State Land Use Districts (HRS Chapter 205) and Conservation District subzones (DLNR OCCL, HAR Chapter 13-5)",
+        "Hawaii Coastal Zone Management Special Management Area and shoreline setbacks (HRS Chapter 205A)",
+        "DLNR Commission on Water Resource Management streams, stream channel alteration permits, and groundwater management areas (HRS Chapter 174C)",
+        "Hawaii Statewide GIS Tax Map Key parcels, FEMA flood zones, National Wetlands Inventory wetlands, and lava flow hazard zones"
+      ]
+    },
+    {
+      "state": "HI",
+      "state_name": "Hawaii",
+      "county": "Kauai County",
+      "fips": "15007",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Kauai County Code Chapter 8, Article 27, Shoreline Setback and Coastal Protection, Sections 8-27.3 and 8-27.4 (Kauai County Code Chapter 8 Article 27, Section 8-27.3, sets an erosion-rate and lot-depth shoreline setback, including 40 ft plus 70 times the annual coastal erosion rate plus a mandatory 20 ft safety buffer on lots in the Kauai Coastal Erosion Study, and Section 8-27.4 sets a minimum shoreline setback of 60 ft except as provided; not one countywide numeric stream setback, disclosed, not drawn as one band)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Kauai County Code Chapter 8, Article 27, Shoreline Setback and Coastal Protection, Sections 8-27.3 and 8-27.4. Rule: Kauai County Code Chapter 8 Article 27, Section 8-27.3, sets an erosion-rate and lot-depth shoreline setback, including 40 ft plus 70 times the annual coastal erosion rate plus a mandatory 20 ft safety buffer on lots in the Kauai Coastal Erosion Study, and Section 8-27.4 sets a minimum shoreline setback of 60 ft except as provided; not one countywide numeric stream setback, disclosed, not drawn as one band"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Kauai County Code Chapter 8, Article 27, Shoreline Setback and Coastal Protection, Sections 8-27.3 and 8-27.4. Rule: Kauai County Code Chapter 8 Article 27, Section 8-27.3, sets an erosion-rate and lot-depth shoreline setback, including 40 ft plus 70 times the annual coastal erosion rate plus a mandatory 20 ft safety buffer on lots in the Kauai Coastal Erosion Study, and Section 8-27.4 sets a minimum shoreline setback of 60 ft except as provided; not one countywide numeric stream setback, disclosed, not drawn as one band"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Kauai County Code Chapter 8, Article 27, Shoreline Setback and Coastal Protection, Sections 8-27.3 and 8-27.4. Rule: Kauai County Code Chapter 8 Article 27, Section 8-27.3, sets an erosion-rate and lot-depth shoreline setback, including 40 ft plus 70 times the annual coastal erosion rate plus a mandatory 20 ft safety buffer on lots in the Kauai Coastal Erosion Study, and Section 8-27.4 sets a minimum shoreline setback of 60 ft except as provided; not one countywide numeric stream setback, disclosed, not drawn as one band"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and shoreline rules",
+          "notes": "Source: Stream, Shoreline & Wetland Screening Widths (Kauai County Code Chapter 8, Article 27, Shoreline Setback and Coastal Protection, Sections 8-27.3 and 8-27.4)"
+        },
+        {
+          "category": "Kauai County Code Chapter 8 Article 27, Section 8-27.3, sets an erosion-rate and lot-depth shoreline setback, including 40 ft plus 70 times the annual coastal erosion rate plus a mandatory 20 ft safety buffer on lots in the Kauai Coastal Erosion Study, and Section 8-27.4 sets a minimum shoreline setback of 60 ft except as provided; not one countywide numeric stream setback, disclosed, not drawn as one band",
+          "distanceFt": "Kauai County Code Chapter 8 Article 27, Section 8-27.3, sets an erosion-rate and lot-depth shoreline setback, including 40 ft plus 70 times the annual coastal erosion rate plus a mandatory 20 ft safety buffer on lots in the Kauai Coastal Erosion Study, and Section 8-27.4 sets a minimum shoreline setback of 60 ft except as provided; not one countywide numeric stream setback, disclosed, not drawn as one band",
+          "notes": "Source: Stream, Shoreline & Wetland Screening Widths (Kauai County Code Chapter 8, Article 27, Shoreline Setback and Coastal Protection, Sections 8-27.3 and 8-27.4)"
+        },
+        {
+          "category": "Section 404, HRS Chapter 174C stream channel alteration, and shoreline setback rules may still apply",
+          "distanceFt": "Section 404, HRS Chapter 174C stream channel alteration, and shoreline setback rules may still apply",
+          "notes": "Source: Stream, Shoreline & Wetland Screening Widths (Kauai County Code Chapter 8, Article 27, Shoreline Setback and Coastal Protection, Sections 8-27.3 and 8-27.4)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Shoreline & Wetland Screening Widths (Kauai County Code Chapter 8, Article 27, Shoreline Setback and Coastal Protection, Sections 8-27.3 and 8-27.4)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Kauai County, Hawaii: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Kauai County Code Chapter 8 Article 27, Section 8-27.3, sets an erosion-rate and lot-depth shoreline setback, including 40 ft plus 70 times the annual coastal erosion rate plus a mandatory 20 ft safety buffer on lots in the Kauai Coastal Erosion Study, and Section 8-27.4 sets a minimum shoreline setback of 60 ft except as provided; not one countywide numeric stream setback, disclosed, not drawn as one band.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Kauai County Code Chapter 8, Article 27, Shoreline Setback and Coastal Protection, Sections 8-27.3 and 8-27.4",
+          "url": "https://ecode360.com/42671856",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/hi/kauai",
+      "statewide_overlays_checked": [
+        "Hawaii State Land Use Districts (HRS Chapter 205) and Conservation District subzones (DLNR OCCL, HAR Chapter 13-5)",
+        "Hawaii Coastal Zone Management Special Management Area and shoreline setbacks (HRS Chapter 205A)",
+        "DLNR Commission on Water Resource Management streams, stream channel alteration permits, and groundwater management areas (HRS Chapter 174C)",
+        "Hawaii Statewide GIS Tax Map Key parcels, FEMA flood zones, National Wetlands Inventory wetlands, and lava flow hazard zones"
+      ]
+    },
+    {
+      "state": "HI",
+      "state_name": "Hawaii",
+      "county": "Maui County",
+      "fips": "15009",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Maui Planning Commission Shoreline Rules, Chapter 12-203, Section 12-203-6, effective August 25, 2024, and Molokai Planning Commission shoreline rules, Chapter 12-304, Section 12-304-6 (Maui Island shoreline setback under Section 12-203-6, updated effective August 25, 2024, uses the erosion hazard line for 3.2 ft of sea level rise, or 200 ft or an optional lot-depth setback where no erosion hazard line is mapped; Molokai Planning Commission Section 12-304-6 sets a 40 ft shoreline setback with lot-depth variations; not one countywide numeric stream setback, disclosed, not drawn as one band)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Maui Planning Commission Shoreline Rules, Chapter 12-203, Section 12-203-6, effective August 25, 2024, and Molokai Planning Commission shoreline rules, Chapter 12-304, Section 12-304-6. Rule: Maui Island shoreline setback under Section 12-203-6, updated effective August 25, 2024, uses the erosion hazard line for 3.2 ft of sea level rise, or 200 ft or an optional lot-depth setback where no erosion hazard line is mapped; Molokai Planning Commission Section 12-304-6 sets a 40 ft shoreline setback with lot-depth variations; not one countywide numeric stream setback, disclosed, not drawn as one band"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Maui Planning Commission Shoreline Rules, Chapter 12-203, Section 12-203-6, effective August 25, 2024, and Molokai Planning Commission shoreline rules, Chapter 12-304, Section 12-304-6. Rule: Maui Island shoreline setback under Section 12-203-6, updated effective August 25, 2024, uses the erosion hazard line for 3.2 ft of sea level rise, or 200 ft or an optional lot-depth setback where no erosion hazard line is mapped; Molokai Planning Commission Section 12-304-6 sets a 40 ft shoreline setback with lot-depth variations; not one countywide numeric stream setback, disclosed, not drawn as one band"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Maui Planning Commission Shoreline Rules, Chapter 12-203, Section 12-203-6, effective August 25, 2024, and Molokai Planning Commission shoreline rules, Chapter 12-304, Section 12-304-6. Rule: Maui Island shoreline setback under Section 12-203-6, updated effective August 25, 2024, uses the erosion hazard line for 3.2 ft of sea level rise, or 200 ft or an optional lot-depth setback where no erosion hazard line is mapped; Molokai Planning Commission Section 12-304-6 sets a 40 ft shoreline setback with lot-depth variations; not one countywide numeric stream setback, disclosed, not drawn as one band"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and shoreline rules",
+          "notes": "Source: Stream, Shoreline & Wetland Screening Widths (Maui Planning Commission Shoreline Rules, Chapter 12-203, Section 12-203-6, effective August 25, 2024, and Molokai Planning Commission shoreline rules, Chapter 12-304, Section 12-304-6)"
+        },
+        {
+          "category": "Maui Island shoreline setback under Section 12-203-6, updated effective August 25, 2024, uses the erosion hazard line for 3.2 ft of sea level rise, or 200 ft or an optional lot-depth setback where no erosion hazard line is mapped; Molokai Planning Commission Section 12-304-6 sets a 40 ft shoreline setback with lot-depth variations; not one countywide numeric stream setback, disclosed, not drawn as one band",
+          "distanceFt": "Maui Island shoreline setback under Section 12-203-6, updated effective August 25, 2024, uses the erosion hazard line for 3.2 ft of sea level rise, or 200 ft or an optional lot-depth setback where no erosion hazard line is mapped; Molokai Planning Commission Section 12-304-6 sets a 40 ft shoreline setback with lot-depth variations; not one countywide numeric stream setback, disclosed, not drawn as one band",
+          "notes": "Source: Stream, Shoreline & Wetland Screening Widths (Maui Planning Commission Shoreline Rules, Chapter 12-203, Section 12-203-6, effective August 25, 2024, and Molokai Planning Commission shoreline rules, Chapter 12-304, Section 12-304-6)"
+        },
+        {
+          "category": "Section 404, HRS Chapter 174C stream channel alteration, and shoreline setback rules may still apply",
+          "distanceFt": "Section 404, HRS Chapter 174C stream channel alteration, and shoreline setback rules may still apply",
+          "notes": "Source: Stream, Shoreline & Wetland Screening Widths (Maui Planning Commission Shoreline Rules, Chapter 12-203, Section 12-203-6, effective August 25, 2024, and Molokai Planning Commission shoreline rules, Chapter 12-304, Section 12-304-6)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Shoreline & Wetland Screening Widths (Maui Planning Commission Shoreline Rules, Chapter 12-203, Section 12-203-6, effective August 25, 2024, and Molokai Planning Commission shoreline rules, Chapter 12-304, Section 12-304-6)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Maui County, Hawaii: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Maui Island shoreline setback under Section 12-203-6, updated effective August 25, 2024, uses the erosion hazard line for 3.2 ft of sea level rise, or 200 ft or an optional lot-depth setback where no erosion hazard line is mapped; Molokai Planning Commission Section 12-304-6 sets a 40 ft shoreline setback with lot-depth variations; not one countywide numeric stream setback, disclosed, not drawn as one band.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Maui Planning Commission Shoreline Rules, Chapter 12-203, Section 12-203-6, effective August 25, 2024, and Molokai Planning Commission shoreline rules, Chapter 12-304, Section 12-304-6",
+          "url": "https://www.mauicounty.gov/2799/Maui-Island-Shoreline-Rule-Update-2024",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/hi/maui",
+      "statewide_overlays_checked": [
+        "Hawaii State Land Use Districts (HRS Chapter 205) and Conservation District subzones (DLNR OCCL, HAR Chapter 13-5)",
+        "Hawaii Coastal Zone Management Special Management Area and shoreline setbacks (HRS Chapter 205A)",
+        "DLNR Commission on Water Resource Management streams, stream channel alteration permits, and groundwater management areas (HRS Chapter 174C)",
+        "Hawaii Statewide GIS Tax Map Key parcels, FEMA flood zones, National Wetlands Inventory wetlands, and lava flow hazard zones"
       ]
     },
     {

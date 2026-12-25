@@ -1,13 +1,13 @@
 # 2027 West Coast Stream Buffer Index
 
-Adopted stream buffer and riparian setback widths for **all 317 counties of Washington, Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona and Nevada** (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17), with the county code each width comes from. Published by [Third Harvest Inc.](https://thirdharvest.farm) as part of the [West Coast Critical Areas and Stream Buffer Index](README.md) open dataset (CC BY 4.0).
+Adopted stream buffer and riparian setback widths for **all 322 counties of Washington, Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada and Hawaii** (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5), with the county code each width comes from. Published by [Third Harvest Inc.](https://thirdharvest.farm) as part of the [West Coast Critical Areas and Stream Buffer Index](README.md) open dataset (CC BY 4.0).
 
 Dataset generated 2026-12-25. County records were last reviewed between 2026-12-17 and 2026-12-23.
 
 ## How to read this index
 
-- **Fish or perennial stream**: Washington Type F streams; Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona and Nevada fish-bearing or perennial streams.
-- **Non-fish or intermittent stream**: Washington Type N streams; Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona and Nevada intermittent or other streams.
+- **Fish or perennial stream**: Washington Type F streams; Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada and Hawaii fish-bearing or perennial streams.
+- **Non-fish or intermittent stream**: Washington Type N streams; Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada and Hawaii intermittent or other streams.
 - Widths are in feet unless the value says otherwise (for example, Kittitas County, Washington uses one site-potential tree height, SPTH, with a minimum).
 - **Site-specific** means the county sets the buffer case by case. **No adopted numeric width** means the county code reviewed does not set one countywide number; narrower or area-specific rules may still apply and are listed in each county's buffer details in the JSON file and on its county page.
 - Ranges such as "50 to 150" are the range recorded in the adopted code, which can vary by stream size, zoning, land use intensity or shoreline designation.
@@ -25,6 +25,7 @@ Dataset generated 2026-12-25. County records were last reviewed between 2026-12-
 | [Wyoming](https://thirdharvest.farm/criticalareas/explorer/wy) | 23 of 23 | 3 of 23 | 30 to 150 | 50 | 30 to 100 |
 | [Arizona](https://thirdharvest.farm/criticalareas/explorer/az) | 15 of 15 | 0 of 15 | None recorded | None recorded | None recorded |
 | [Nevada](https://thirdharvest.farm/criticalareas/explorer/nv) | 17 of 17 | 0 of 17 | None recorded | None recorded | None recorded |
+| [Hawaii](https://thirdharvest.farm/criticalareas/explorer/hi) | 5 of 5 | 0 of 5 | None recorded | None recorded | None recorded |
 
 The median is taken across counties that record a numeric width, using the midpoint of each county's recorded range.
 
@@ -438,16 +439,30 @@ Counties without one adopted numeric fish or perennial width: 17 no adopted nume
 | Washoe County | No adopted numeric width | No adopted numeric width | Washoe County Development Code Article 418, Significant Hydrologic Resources (Washoe County Development Code Article 418, Section 110.418.15 (30 ft critical stream zone and 150 ft sensitive stream zone from the centerline of mapped perennial streams; not drawn as one band on every mapped NHD line)) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nv/washoe) |
 | White Pine County | No adopted numeric width | No adopted numeric width | White Pine County Code Chapter 17.112, Floodplain Management (Ordinance 408, 2008) (White Pine County Code Chapter 17.112 floodplain management (Ordinance 408, 2008), without one countywide numeric width, disclosed, not drawn as one band) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nv/white-pine) |
 
+## Hawaii (5 of 5 counties)
+
+Hawaii has no single statewide numeric stream setback for every county. State land use starts with HRS Chapter 205, which classifies land into Urban, Rural, Agricultural and Conservation districts, and the Conservation District is administered under HAR Chapter 13-5. Shoreline setbacks are regulated under HRS Chapter 205A, including shoreline setbacks of not less than 40 feet under HRS Section 205A-43, and each county adopts its own shoreline setback rules, which can depend on the annual coastal erosion rate, lot depth, or a mapped erosion hazard line. Where no single countywide numeric stream width applies to every mapped USGS NHD line, the county code band is drawn at 0 ft and the adopted shoreline rules are disclosed. Kalawao County is the Kalaupapa peninsula; HRS Section 326-34 places it under the jurisdiction and control of the Department of Health, and Kalawao has no elected county council. Hawaii reports also check statewide overlay layers for State Land Use Districts and Conservation District subzones, the Coastal Zone Management Special Management Area, Commission on Water Resource Management streams and groundwater management areas under HRS Chapter 174C, and lava flow hazard zones.
+
+Counties without one adopted numeric fish or perennial width: 5 no adopted numeric width.
+
+| County | Fish or perennial (ft) | Non-fish or intermittent (ft) | Code citation | County page |
+| --- | --- | --- | --- | --- |
+| City and County of Honolulu | No adopted numeric width | No adopted numeric width | Revised Ordinances of Honolulu Chapter 26, Shoreline Setbacks, Section 26-1.4 (amended by Ordinance 23-3) (ROH Chapter 26 shoreline setbacks, Section 26-1.4, as amended by Ordinance 23-3: after July 1, 2024 the shoreline setback line is 60 ft plus 70 times the annual coastal erosion rate, up to 130 ft, outside the Primary Urban Center, and 60 ft in the Primary Urban Center and where erosion data are missing, accreting or zero; this is a shoreline setback, not one countywide numeric stream setback, disclosed, not drawn as one band) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/hi/honolulu) |
+| Hawaii County | No adopted numeric width | No adopted numeric width | Hawaii County Planning Department Rules of Practice and Procedure, Rule 11, Shoreline Setback, Section 11-5 (Hawaii County Planning Department Rule 11-5: lots that abut the shoreline have a minimum shoreline setback line of 40 ft, with a 20 ft minimum for certain lots created before adoption of the rule; this is a shoreline setback, not one countywide numeric stream setback, disclosed, not drawn as one band) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/hi/hawaii) |
+| Kalawao County | No adopted numeric width | No adopted numeric width | HRS Chapter 326, Section 326-34, County of Kalawao governance, and HRS Chapter 205A, Section 205A-43, shoreline setbacks (HRS Section 326-34 places Kalawao County, the Kalaupapa peninsula, under the jurisdiction and control of the Department of Health, and Kalawao has no elected county council; HRS Section 205A-43 establishes shoreline setbacks of not less than 40 feet; no Kalawao county shoreline or stream ordinance was verified, disclosed, not drawn as one band) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/hi/kalawao) |
+| Kauai County | No adopted numeric width | No adopted numeric width | Kauai County Code Chapter 8, Article 27, Shoreline Setback and Coastal Protection, Sections 8-27.3 and 8-27.4 (Kauai County Code Chapter 8 Article 27, Section 8-27.3, sets an erosion-rate and lot-depth shoreline setback, including 40 ft plus 70 times the annual coastal erosion rate plus a mandatory 20 ft safety buffer on lots in the Kauai Coastal Erosion Study, and Section 8-27.4 sets a minimum shoreline setback of 60 ft except as provided; not one countywide numeric stream setback, disclosed, not drawn as one band) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/hi/kauai) |
+| Maui County | No adopted numeric width | No adopted numeric width | Maui Planning Commission Shoreline Rules, Chapter 12-203, Section 12-203-6, effective August 25, 2024, and Molokai Planning Commission shoreline rules, Chapter 12-304, Section 12-304-6 (Maui Island shoreline setback under Section 12-203-6, updated effective August 25, 2024, uses the erosion hazard line for 3.2 ft of sea level rise, or 200 ft or an optional lot-depth setback where no erosion hazard line is mapped; Molokai Planning Commission Section 12-304-6 sets a 40 ft shoreline setback with lot-depth variations; not one countywide numeric stream setback, disclosed, not drawn as one band) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/hi/maui) |
+
 ## Data files
 
-- [data/west_coast_critical_areas_index.json](data/west_coast_critical_areas_index.json): all 317 counties with buffer details, sources and dates
+- [data/west_coast_critical_areas_index.json](data/west_coast_critical_areas_index.json): all 322 counties with buffer details, sources and dates
 - [data/west_coast_critical_areas_index.csv](data/west_coast_critical_areas_index.csv): one row per county
 - State files: [Washington](data/washington_counties.csv), [Oregon](data/oregon_counties.csv), [California](data/california_counties.csv), [Idaho](data/idaho_counties.csv), [Montana](data/montana_counties.csv), [Utah](data/utah_counties.csv), [Wyoming](data/wyoming_counties.csv), [Arizona](data/arizona_counties.csv), [Nevada](data/nevada_counties.csv)
 - Free county pages and state guides: [https://thirdharvest.farm/criticalareas/explorer](https://thirdharvest.farm/criticalareas/explorer)
 
 ## How to cite
 
-Third Harvest Inc. (2026). *2027 West Coast Stream Buffer Index: adopted stream buffer and riparian setback widths for 317 counties in Washington, Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona and Nevada.* West Coast Critical Areas and Stream Buffer Index. https://thirdharvest.farm
+Third Harvest Inc. (2026). *2027 West Coast Stream Buffer Index: adopted stream buffer and riparian setback widths for 322 counties in Washington, Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada and Hawaii.* West Coast Critical Areas and Stream Buffer Index. https://thirdharvest.farm
 
 ## Notes
 
