@@ -7,7 +7,7 @@ import csv, json, sys, glob, os, subprocess, datetime
 SRC = sys.argv[1]
 OUT = os.path.dirname(os.path.abspath(__file__))
 SITE = "https://thirdharvest.farm"
-STATES = {"wa": "Washington", "or": "Oregon", "ca": "California", "id": "Idaho", "mt": "Montana", "ut": "Utah", "wy": "Wyoming", "az": "Arizona", "nv": "Nevada", "hi": "Hawaii", "ak": "Alaska"}
+STATES = {"wa": "Washington", "or": "Oregon", "ca": "California", "id": "Idaho", "mt": "Montana", "ut": "Utah", "wy": "Wyoming", "az": "Arizona", "nv": "Nevada", "hi": "Hawaii", "ak": "Alaska", "nm": "New Mexico"}
 
 def primary_source(r):
     src = r["sources"]
@@ -60,7 +60,7 @@ meta = {
     "generated": datetime.date.today().isoformat(),
     "county_counts": counts,
     "total_counties": len(records),
-    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for " + str(len(records)) + " verified West Coast counties (" + ", ".join(STATES[s] + " " + str(counts[STATES[s]]) + " of " + str({"wa": 39, "or": 36, "ca": 58, "id": 44, "mt": 56, "ut": 29, "wy": 23, "az": 15, "nv": 17, "hi": 5, "ak": 30}[s]) for s in STATES) + ").",
+    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for " + str(len(records)) + " verified West Coast counties (" + ", ".join(STATES[s] + " " + str(counts[STATES[s]]) + " of " + str({"wa": 39, "or": 36, "ca": 58, "id": 44, "mt": 56, "ut": 29, "wy": 23, "az": 15, "nv": 17, "hi": 5, "ak": 30, "nm": 33}[s]) for s in STATES) + ").",
     "slogan": "Good land. Real value. Shared future.",
     "license": "CC BY 4.0",
     "note": "Advisory only. Buffer widths summarize each county's adopted code as reviewed on the date shown. Proposed changes are labeled in buffer_details. Not a legal determination.",
@@ -79,7 +79,7 @@ with open(os.path.join(OUT, "data", "west_coast_critical_areas_index.csv"), "w",
 
 for st, name in STATES.items():
     rows = [r for r in records if r["state"] == st.upper()]
-    with open(os.path.join(OUT, "data", name.lower() + "_counties.csv"), "w", newline="") as fh:
+    with open(os.path.join(OUT, "data", name.lower().replace(" ", "_") + "_counties.csv"), "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=cols)
         w.writeheader()
         for r in rows:
