@@ -1,13 +1,13 @@
 # 2027 West Coast Stream Buffer Index
 
-Adopted stream buffer and riparian setback widths for **all 385 counties of Washington, Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada, Hawaii, Alaska and New Mexico** (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5), with the county code each width comes from. Published by [Third Harvest Inc.](https://thirdharvest.farm) as part of the [West Coast Critical Areas and Stream Buffer Index](README.md) open dataset (CC BY 4.0).
+Adopted stream buffer and riparian setback widths for **all 388 counties of Washington, Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada, Hawaii, Alaska, New Mexico and Delaware** (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5), with the county code each width comes from. Published by [Third Harvest Inc.](https://thirdharvest.farm) as part of the [West Coast Critical Areas and Stream Buffer Index](README.md) open dataset (CC BY 4.0).
 
 Dataset generated 2026-12-25. County records were last reviewed between 2026-12-17 and 2026-12-23.
 
 ## How to read this index
 
-- **Fish or perennial stream**: Washington Type F streams; Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada, Hawaii, Alaska and New Mexico fish-bearing or perennial streams.
-- **Non-fish or intermittent stream**: Washington Type N streams; Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada, Hawaii, Alaska and New Mexico intermittent or other streams.
+- **Fish or perennial stream**: Washington Type F streams; Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada, Hawaii, Alaska, New Mexico and Delaware fish-bearing or perennial streams.
+- **Non-fish or intermittent stream**: Washington Type N streams; Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada, Hawaii, Alaska, New Mexico and Delaware intermittent or other streams.
 - Widths are in feet unless the value says otherwise (for example, Kittitas County, Washington uses one site-potential tree height, SPTH, with a minimum).
 - **Site-specific** means the county sets the buffer case by case. **No adopted numeric width** means the county code reviewed does not set one countywide number; narrower or area-specific rules may still apply and are listed in each county's buffer details in the JSON file and on its county page.
 - Ranges such as "50 to 150" are the range recorded in the adopted code, which can vary by stream size, zoning, land use intensity or shoreline designation.
@@ -28,6 +28,7 @@ Dataset generated 2026-12-25. County records were last reviewed between 2026-12-
 | [Hawaii](https://thirdharvest.farm/criticalareas/explorer/hi) | 5 of 5 | 0 of 5 | None recorded | None recorded | None recorded |
 | [Alaska](https://thirdharvest.farm/criticalareas/explorer/ak) | 30 of 30 | 0 of 30 | None recorded | None recorded | None recorded |
 | [New Mexico](https://thirdharvest.farm/criticalareas/explorer/nm) | 33 of 33 | 0 of 33 | None recorded | None recorded | None recorded |
+| [Delaware](https://thirdharvest.farm/criticalareas/explorer/de) | 3 of 3 | 0 of 3 | None recorded | None recorded | None recorded |
 
 The median is taken across counties that record a numeric width, using the midpoint of each county's recorded range.
 
@@ -536,16 +537,28 @@ Counties without one adopted numeric fish or perennial width: 33 no adopted nume
 | Union County | No adopted numeric width | No adopted numeric width | Union County land status, with Best Available Guidance (Union County, New Mexico publishes assessor parcel points and ownership lines, but no public county parcel polygon service with parcel IDs was reachable, so parcel lookups use Best Available Guidance; Union County is not listed as a participating county NFIP community in the FEMA Community Status Book read December 25, 2026 (the Town of Clayton is listed separately), and no countywide numeric stream or arroyo setback was verified, so the County code band is drawn at 0 ft) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nm/union) |
 | Valencia County | No adopted numeric width | No adopted numeric width | Valencia County Code Chapter 153, Flood Damage Prevention (Valencia County Code Chapter 153, Flood Damage Prevention, Ordinance 87-1 as amended by Ordinance 2010-02, establishes a development permit and floodway standards for areas of special flood hazard; no countywide numeric stream or arroyo setback was verified, so the County code band is drawn at 0 ft) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nm/valencia) |
 
+## Delaware (3 of 3 counties)
+
+Delaware has no single statewide numeric stream or wetland buffer for every county. County ordinances and formalized county processes come first: New Castle County Unified Development Code Article 10 riparian buffer areas, Kent County Code Chapter 187 wetland and riparian buffers, and Sussex County Code Section 115-193 resource buffers. Where no single countywide numeric width applies to every mapped USGS NHD line, the county code band is drawn at 0 ft and the adopted widths are disclosed. Best available science is the data; Best Available Guidance is what we do about it.
+
+Counties without one adopted numeric fish or perennial width: 3 no adopted numeric width.
+
+| County | Fish or perennial (ft) | Non-fish or intermittent (ft) | Code citation | County page |
+| --- | --- | --- | --- | --- |
+| Kent County | No adopted numeric width | No adopted numeric width | Kent County Code Chapter 187, Subdivision and Land Development, Article XI, Sections 187-77 and 187-78 (Kent County Code Chapter 187, Subdivision and Land Development, Section 187-78, bars buildings, structures or paved surfaces nearer than one hundred (100) feet to the shoreline of any tidal water body, tidal stream or tidal marsh, or of any nontidal freshwater water body, lake, pond or blue-line stream, or nearer than fifty (50) feet to any non-blue-line stream, creek or drainage ditch; Section 187-77 bars buildings, fill or land disturbance nearer than 25 feet to a delineated wetlands area; because the setback depends on whether the stream is tidal or blue-line, those widths are disclosed and are not drawn as one band on every mapped USGS NHD line) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/de/kent) |
+| New Castle County | No adopted numeric width | No adopted numeric width | New Castle County Code Chapter 40, Unified Development Code, Article 10, Environmental Standards (New Castle County Code Chapter 40, Unified Development Code, Article 10, Environmental Standards, defines the riparian buffer area as one hundred (100) feet on either side of perennial and intermittent streams, lakes and tidal wetlands, all of the floodplain plus an additional fifty (50) feet of adjacent land, and all of a nontidal wetland greater than twenty thousand (20,000) square feet in area plus an additional fifty (50) feet of adjacent land; because the riparian buffer width depends on the watercourse, the floodplain and the wetland size and type, those widths are disclosed and are not drawn as one band on every mapped USGS NHD line) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/de/new-castle) |
+| Sussex County | No adopted numeric width | No adopted numeric width | Sussex County Code Chapter 115, Zoning, Section 115-193, Resource protection (Sussex County Code Chapter 115, Zoning, Section 115-193, Resource protection, establishes resource buffer widths in Table 1: tidal waters 100 ft, tidal wetlands 100 ft, perennial nontidal rivers and streams 50 ft, nontidal wetlands 30 ft, intermittent streams 30 ft, and ephemeral streams 0 ft, each split into Zone A and Zone B; because the resource buffer width depends on the resource type, those widths are disclosed and are not drawn as one band on every mapped USGS NHD line) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/de/sussex) |
+
 ## Data files
 
-- [data/west_coast_critical_areas_index.json](data/west_coast_critical_areas_index.json): all 385 counties with buffer details, sources and dates
+- [data/west_coast_critical_areas_index.json](data/west_coast_critical_areas_index.json): all 388 counties with buffer details, sources and dates
 - [data/west_coast_critical_areas_index.csv](data/west_coast_critical_areas_index.csv): one row per county
 - State files: [Washington](data/washington_counties.csv), [Oregon](data/oregon_counties.csv), [California](data/california_counties.csv), [Idaho](data/idaho_counties.csv), [Montana](data/montana_counties.csv), [Utah](data/utah_counties.csv), [Wyoming](data/wyoming_counties.csv), [Arizona](data/arizona_counties.csv), [Nevada](data/nevada_counties.csv)
 - Free county pages and state guides: [https://thirdharvest.farm/criticalareas/explorer](https://thirdharvest.farm/criticalareas/explorer)
 
 ## How to cite
 
-Third Harvest Inc. (2026). *2027 West Coast Stream Buffer Index: adopted stream buffer and riparian setback widths for 385 counties in Washington, Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada, Hawaii, Alaska and New Mexico.* West Coast Critical Areas and Stream Buffer Index. https://thirdharvest.farm
+Third Harvest Inc. (2026). *2027 West Coast Stream Buffer Index: adopted stream buffer and riparian setback widths for 388 counties in Washington, Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada, Hawaii, Alaska, New Mexico and Delaware.* West Coast Critical Areas and Stream Buffer Index. https://thirdharvest.farm
 
 ## Notes
 

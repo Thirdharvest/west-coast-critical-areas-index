@@ -16,10 +16,11 @@
       "Nevada": 17,
       "Hawaii": 5,
       "Alaska": 30,
-      "New Mexico": 33
+      "New Mexico": 33,
+      "Delaware": 3
     },
-    "total_counties": 385,
-    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 385 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5, Alaska 30 of 30, New Mexico 33 of 33).",
+    "total_counties": 388,
+    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 388 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5, Alaska 30 of 30, New Mexico 33 of 33, Delaware 3 of 3).",
     "slogan": "Good land. Real value. Shared future.",
     "license": "CC BY 4.0",
     "note": "Advisory only. Buffer widths summarize each county's adopted code as reviewed on the date shown. Proposed changes are labeled in buffer_details. Not a legal determination."
@@ -6789,6 +6790,210 @@
         "California Coastal Commission Coastal Zone boundary",
         "CAL FIRE Fire Hazard Severity Zones",
         "CGS Seismic Hazard Zones (liquefaction and earthquake-induced landslides)"
+      ]
+    },
+    {
+      "state": "DE",
+      "state_name": "Delaware",
+      "county": "Kent County",
+      "fips": "10001",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Kent County Code Chapter 187, Subdivision and Land Development, Article XI, Sections 187-77 and 187-78 (Kent County Code Chapter 187, Subdivision and Land Development, Section 187-78, bars buildings, structures or paved surfaces nearer than one hundred (100) feet to the shoreline of any tidal water body, tidal stream or tidal marsh, or of any nontidal freshwater water body, lake, pond or blue-line stream, or nearer than fifty (50) feet to any non-blue-line stream, creek or drainage ditch; Section 187-77 bars buildings, fill or land disturbance nearer than 25 feet to a delineated wetlands area; because the setback depends on whether the stream is tidal or blue-line, those widths are disclosed and are not drawn as one band on every mapped USGS NHD line)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and waterways (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Kent County Code Chapter 187, Subdivision and Land Development, Article XI, Sections 187-77 and 187-78. Rule: Kent County Code Chapter 187, Subdivision and Land Development, Section 187-78, bars buildings, structures or paved surfaces nearer than one hundred (100) feet to the shoreline of any tidal water body, tidal stream or tidal marsh, or of any nontidal freshwater water body, lake, pond or blue-line stream, or nearer than fifty (50) feet to any non-blue-line stream, creek or drainage ditch; Section 187-77 bars buildings, fill or land disturbance nearer than 25 feet to a delineated wetlands area; because the setback depends on whether the stream is tidal or blue-line, those widths are disclosed and are not drawn as one band on every mapped USGS NHD line"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Kent County Code Chapter 187, Subdivision and Land Development, Article XI, Sections 187-77 and 187-78. Rule: Kent County Code Chapter 187, Subdivision and Land Development, Section 187-78, bars buildings, structures or paved surfaces nearer than one hundred (100) feet to the shoreline of any tidal water body, tidal stream or tidal marsh, or of any nontidal freshwater water body, lake, pond or blue-line stream, or nearer than fifty (50) feet to any non-blue-line stream, creek or drainage ditch; Section 187-77 bars buildings, fill or land disturbance nearer than 25 feet to a delineated wetlands area; because the setback depends on whether the stream is tidal or blue-line, those widths are disclosed and are not drawn as one band on every mapped USGS NHD line"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Kent County Code Chapter 187, Subdivision and Land Development, Article XI, Sections 187-77 and 187-78. Rule: Kent County Code Chapter 187, Subdivision and Land Development, Section 187-78, bars buildings, structures or paved surfaces nearer than one hundred (100) feet to the shoreline of any tidal water body, tidal stream or tidal marsh, or of any nontidal freshwater water body, lake, pond or blue-line stream, or nearer than fifty (50) feet to any non-blue-line stream, creek or drainage ditch; Section 187-77 bars buildings, fill or land disturbance nearer than 25 feet to a delineated wetlands area; because the setback depends on whether the stream is tidal or blue-line, those widths are disclosed and are not drawn as one band on every mapped USGS NHD line"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream, waterway and riparian rules",
+          "notes": "Source: Stream, Waterway, Riparian & Wetland Screening Widths (Kent County Code Chapter 187, Subdivision and Land Development, Article XI, Sections 187-77 and 187-78)"
+        },
+        {
+          "category": "Kent County Code Chapter 187, Subdivision and Land Development, Section 187-78, bars buildings, structures or paved surfaces nearer than one hundred (100) feet to the shoreline of any tidal water body, tidal stream or tidal marsh, or of any nontidal freshwater water body, lake, pond or blue-line stream, or nearer than fifty (50) feet to any non-blue-line stream, creek or drainage ditch; Section 187-77 bars buildings, fill or land disturbance nearer than 25 feet to a delineated wetlands area; because the setback depends on whether the stream is tidal or blue-line, those widths are disclosed and are not drawn as one band on every mapped USGS NHD line",
+          "distanceFt": "Kent County Code Chapter 187, Subdivision and Land Development, Section 187-78, bars buildings, structures or paved surfaces nearer than one hundred (100) feet to the shoreline of any tidal water body, tidal stream or tidal marsh, or of any nontidal freshwater water body, lake, pond or blue-line stream, or nearer than fifty (50) feet to any non-blue-line stream, creek or drainage ditch; Section 187-77 bars buildings, fill or land disturbance nearer than 25 feet to a delineated wetlands area; because the setback depends on whether the stream is tidal or blue-line, those widths are disclosed and are not drawn as one band on every mapped USGS NHD line",
+          "notes": "Source: Stream, Waterway, Riparian & Wetland Screening Widths (Kent County Code Chapter 187, Subdivision and Land Development, Article XI, Sections 187-77 and 187-78)"
+        },
+        {
+          "category": "Section 404, Delaware Department of Natural Resources and Environmental Control wetlands permits and floodplain rules may still apply",
+          "distanceFt": "Section 404, Delaware Department of Natural Resources and Environmental Control wetlands permits and floodplain rules may still apply",
+          "notes": "Source: Stream, Waterway, Riparian & Wetland Screening Widths (Kent County Code Chapter 187, Subdivision and Land Development, Article XI, Sections 187-77 and 187-78)"
+        },
+        {
+          "category": "No single countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "Kent County Code Section 187-77 requires that no buildings, structures, impervious surface, fill, obstructions to drainage, or land disturbance be situated nearer than 25 feet to a delineated wetlands area; the 25 ft wetland setback is disclosed and no wetland band is drawn.",
+          "notes": "Source: Stream, Waterway, Riparian & Wetland Screening Widths (Kent County Code Chapter 187, Subdivision and Land Development, Article XI, Sections 187-77 and 187-78)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Kent County, Delaware: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Kent County Code Chapter 187, Subdivision and Land Development, Section 187-78, bars buildings, structures or paved surfaces nearer than one hundred (100) feet to the shoreline of any tidal water body, tidal stream or tidal marsh, or of any nontidal freshwater water body, lake, pond or blue-line stream, or nearer than fifty (50) feet to any non-blue-line stream, creek or drainage ditch; Section 187-77 bars buildings, fill or land disturbance nearer than 25 feet to a delineated wetlands area; because the setback depends on whether the stream is tidal or blue-line, those widths are disclosed and are not drawn as one band on every mapped USGS NHD line.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Kent County Code Chapter 187, Subdivision and Land Development, Article XI, Sections 187-77 and 187-78",
+          "url": "https://ecode360.com/7600505",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/de/kent",
+      "statewide_overlays_checked": [
+        "Delaware FirstMap statewide parcels (State of Delaware Parcels)",
+        "Delaware DNREC 2017 statewide wetland mapping and DNREC stream flowlines",
+        "Delaware tax ditch segments and tax ditch maximum rights-of-way",
+        "Delaware Coastal Zone (7 Del. C. Chapter 70) and DNREC Saltwater Tidal Buffer",
+        "DNREC conservation easements, public protected lands and nature preserves, and USFWS critical habitat"
+      ]
+    },
+    {
+      "state": "DE",
+      "state_name": "Delaware",
+      "county": "New Castle County",
+      "fips": "10003",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "New Castle County Code Chapter 40, Unified Development Code, Article 10, Environmental Standards (New Castle County Code Chapter 40, Unified Development Code, Article 10, Environmental Standards, defines the riparian buffer area as one hundred (100) feet on either side of perennial and intermittent streams, lakes and tidal wetlands, all of the floodplain plus an additional fifty (50) feet of adjacent land, and all of a nontidal wetland greater than twenty thousand (20,000) square feet in area plus an additional fifty (50) feet of adjacent land; because the riparian buffer width depends on the watercourse, the floodplain and the wetland size and type, those widths are disclosed and are not drawn as one band on every mapped USGS NHD line)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and waterways (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: New Castle County Code Chapter 40, Unified Development Code, Article 10, Environmental Standards. Rule: New Castle County Code Chapter 40, Unified Development Code, Article 10, Environmental Standards, defines the riparian buffer area as one hundred (100) feet on either side of perennial and intermittent streams, lakes and tidal wetlands, all of the floodplain plus an additional fifty (50) feet of adjacent land, and all of a nontidal wetland greater than twenty thousand (20,000) square feet in area plus an additional fifty (50) feet of adjacent land; because the riparian buffer width depends on the watercourse, the floodplain and the wetland size and type, those widths are disclosed and are not drawn as one band on every mapped USGS NHD line"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: New Castle County Code Chapter 40, Unified Development Code, Article 10, Environmental Standards. Rule: New Castle County Code Chapter 40, Unified Development Code, Article 10, Environmental Standards, defines the riparian buffer area as one hundred (100) feet on either side of perennial and intermittent streams, lakes and tidal wetlands, all of the floodplain plus an additional fifty (50) feet of adjacent land, and all of a nontidal wetland greater than twenty thousand (20,000) square feet in area plus an additional fifty (50) feet of adjacent land; because the riparian buffer width depends on the watercourse, the floodplain and the wetland size and type, those widths are disclosed and are not drawn as one band on every mapped USGS NHD line"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: New Castle County Code Chapter 40, Unified Development Code, Article 10, Environmental Standards. Rule: New Castle County Code Chapter 40, Unified Development Code, Article 10, Environmental Standards, defines the riparian buffer area as one hundred (100) feet on either side of perennial and intermittent streams, lakes and tidal wetlands, all of the floodplain plus an additional fifty (50) feet of adjacent land, and all of a nontidal wetland greater than twenty thousand (20,000) square feet in area plus an additional fifty (50) feet of adjacent land; because the riparian buffer width depends on the watercourse, the floodplain and the wetland size and type, those widths are disclosed and are not drawn as one band on every mapped USGS NHD line"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream, waterway and riparian rules",
+          "notes": "Source: Stream, Waterway, Riparian & Wetland Screening Widths (New Castle County Code Chapter 40, Unified Development Code, Article 10, Environmental Standards)"
+        },
+        {
+          "category": "New Castle County Code Chapter 40, Unified Development Code, Article 10, Environmental Standards, defines the riparian buffer area as one hundred (100) feet on either side of perennial and intermittent streams, lakes and tidal wetlands, all of the floodplain plus an additional fifty (50) feet of adjacent land, and all of a nontidal wetland greater than twenty thousand (20,000) square feet in area plus an additional fifty (50) feet of adjacent land; because the riparian buffer width depends on the watercourse, the floodplain and the wetland size and type, those widths are disclosed and are not drawn as one band on every mapped USGS NHD line",
+          "distanceFt": "New Castle County Code Chapter 40, Unified Development Code, Article 10, Environmental Standards, defines the riparian buffer area as one hundred (100) feet on either side of perennial and intermittent streams, lakes and tidal wetlands, all of the floodplain plus an additional fifty (50) feet of adjacent land, and all of a nontidal wetland greater than twenty thousand (20,000) square feet in area plus an additional fifty (50) feet of adjacent land; because the riparian buffer width depends on the watercourse, the floodplain and the wetland size and type, those widths are disclosed and are not drawn as one band on every mapped USGS NHD line",
+          "notes": "Source: Stream, Waterway, Riparian & Wetland Screening Widths (New Castle County Code Chapter 40, Unified Development Code, Article 10, Environmental Standards)"
+        },
+        {
+          "category": "Section 404, Delaware Department of Natural Resources and Environmental Control wetlands permits and floodplain rules may still apply",
+          "distanceFt": "Section 404, Delaware Department of Natural Resources and Environmental Control wetlands permits and floodplain rules may still apply",
+          "notes": "Source: Stream, Waterway, Riparian & Wetland Screening Widths (New Castle County Code Chapter 40, Unified Development Code, Article 10, Environmental Standards)"
+        },
+        {
+          "category": "No single countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "New Castle County Code Chapter 40, Article 10, protects wetlands at a 1.00 resource protection level and adds fifty (50) feet of adjacent land to the riparian buffer around a nontidal wetland greater than twenty thousand (20,000) square feet; the wetland width depends on wetland size and type, so no wetland band is drawn.",
+          "notes": "Source: Stream, Waterway, Riparian & Wetland Screening Widths (New Castle County Code Chapter 40, Unified Development Code, Article 10, Environmental Standards)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "New Castle County, Delaware: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis New Castle County Code Chapter 40, Unified Development Code, Article 10, Environmental Standards, defines the riparian buffer area as one hundred (100) feet on either side of perennial and intermittent streams, lakes and tidal wetlands, all of the floodplain plus an additional fifty (50) feet of adjacent land, and all of a nontidal wetland greater than twenty thousand (20,000) square feet in area plus an additional fifty (50) feet of adjacent land; because the riparian buffer width depends on the watercourse, the floodplain and the wetland size and type, those widths are disclosed and are not drawn as one band on every mapped USGS NHD line.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "New Castle County Code Chapter 40, Unified Development Code, Article 10, Environmental Standards",
+          "url": "https://www.newcastlede.gov/DocumentCenter/View/63366/UDC-Revision-03102026",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/de/new-castle",
+      "statewide_overlays_checked": [
+        "Delaware FirstMap statewide parcels (State of Delaware Parcels)",
+        "Delaware DNREC 2017 statewide wetland mapping and DNREC stream flowlines",
+        "Delaware tax ditch segments and tax ditch maximum rights-of-way",
+        "Delaware Coastal Zone (7 Del. C. Chapter 70) and DNREC Saltwater Tidal Buffer",
+        "DNREC conservation easements, public protected lands and nature preserves, and USFWS critical habitat"
+      ]
+    },
+    {
+      "state": "DE",
+      "state_name": "Delaware",
+      "county": "Sussex County",
+      "fips": "10005",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Sussex County Code Chapter 115, Zoning, Section 115-193, Resource protection (Sussex County Code Chapter 115, Zoning, Section 115-193, Resource protection, establishes resource buffer widths in Table 1: tidal waters 100 ft, tidal wetlands 100 ft, perennial nontidal rivers and streams 50 ft, nontidal wetlands 30 ft, intermittent streams 30 ft, and ephemeral streams 0 ft, each split into Zone A and Zone B; because the resource buffer width depends on the resource type, those widths are disclosed and are not drawn as one band on every mapped USGS NHD line)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and waterways (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Sussex County Code Chapter 115, Zoning, Section 115-193, Resource protection. Rule: Sussex County Code Chapter 115, Zoning, Section 115-193, Resource protection, establishes resource buffer widths in Table 1: tidal waters 100 ft, tidal wetlands 100 ft, perennial nontidal rivers and streams 50 ft, nontidal wetlands 30 ft, intermittent streams 30 ft, and ephemeral streams 0 ft, each split into Zone A and Zone B; because the resource buffer width depends on the resource type, those widths are disclosed and are not drawn as one band on every mapped USGS NHD line"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Sussex County Code Chapter 115, Zoning, Section 115-193, Resource protection. Rule: Sussex County Code Chapter 115, Zoning, Section 115-193, Resource protection, establishes resource buffer widths in Table 1: tidal waters 100 ft, tidal wetlands 100 ft, perennial nontidal rivers and streams 50 ft, nontidal wetlands 30 ft, intermittent streams 30 ft, and ephemeral streams 0 ft, each split into Zone A and Zone B; because the resource buffer width depends on the resource type, those widths are disclosed and are not drawn as one band on every mapped USGS NHD line"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Sussex County Code Chapter 115, Zoning, Section 115-193, Resource protection. Rule: Sussex County Code Chapter 115, Zoning, Section 115-193, Resource protection, establishes resource buffer widths in Table 1: tidal waters 100 ft, tidal wetlands 100 ft, perennial nontidal rivers and streams 50 ft, nontidal wetlands 30 ft, intermittent streams 30 ft, and ephemeral streams 0 ft, each split into Zone A and Zone B; because the resource buffer width depends on the resource type, those widths are disclosed and are not drawn as one band on every mapped USGS NHD line"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream, waterway and riparian rules",
+          "notes": "Source: Stream, Waterway, Riparian & Wetland Screening Widths (Sussex County Code Chapter 115, Zoning, Section 115-193, Resource protection)"
+        },
+        {
+          "category": "Sussex County Code Chapter 115, Zoning, Section 115-193, Resource protection, establishes resource buffer widths in Table 1: tidal waters 100 ft, tidal wetlands 100 ft, perennial nontidal rivers and streams 50 ft, nontidal wetlands 30 ft, intermittent streams 30 ft, and ephemeral streams 0 ft, each split into Zone A and Zone B; because the resource buffer width depends on the resource type, those widths are disclosed and are not drawn as one band on every mapped USGS NHD line",
+          "distanceFt": "Sussex County Code Chapter 115, Zoning, Section 115-193, Resource protection, establishes resource buffer widths in Table 1: tidal waters 100 ft, tidal wetlands 100 ft, perennial nontidal rivers and streams 50 ft, nontidal wetlands 30 ft, intermittent streams 30 ft, and ephemeral streams 0 ft, each split into Zone A and Zone B; because the resource buffer width depends on the resource type, those widths are disclosed and are not drawn as one band on every mapped USGS NHD line",
+          "notes": "Source: Stream, Waterway, Riparian & Wetland Screening Widths (Sussex County Code Chapter 115, Zoning, Section 115-193, Resource protection)"
+        },
+        {
+          "category": "Section 404, Delaware Department of Natural Resources and Environmental Control wetlands permits and floodplain rules may still apply",
+          "distanceFt": "Section 404, Delaware Department of Natural Resources and Environmental Control wetlands permits and floodplain rules may still apply",
+          "notes": "Source: Stream, Waterway, Riparian & Wetland Screening Widths (Sussex County Code Chapter 115, Zoning, Section 115-193, Resource protection)"
+        },
+        {
+          "category": "No single countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "Sussex County Code Section 115-193, Table 1, sets a 100 ft resource buffer for tidal wetlands and a 30 ft resource buffer for nontidal wetlands; the wetland width depends on wetland type, so no wetland band is drawn.",
+          "notes": "Source: Stream, Waterway, Riparian & Wetland Screening Widths (Sussex County Code Chapter 115, Zoning, Section 115-193, Resource protection)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Sussex County, Delaware: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Sussex County Code Chapter 115, Zoning, Section 115-193, Resource protection, establishes resource buffer widths in Table 1: tidal waters 100 ft, tidal wetlands 100 ft, perennial nontidal rivers and streams 50 ft, nontidal wetlands 30 ft, intermittent streams 30 ft, and ephemeral streams 0 ft, each split into Zone A and Zone B; because the resource buffer width depends on the resource type, those widths are disclosed and are not drawn as one band on every mapped USGS NHD line.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Sussex County Code Chapter 115, Zoning, Section 115-193, Resource protection",
+          "url": "https://ecode360.com/8885102",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/de/sussex",
+      "statewide_overlays_checked": [
+        "Delaware FirstMap statewide parcels (State of Delaware Parcels)",
+        "Delaware DNREC 2017 statewide wetland mapping and DNREC stream flowlines",
+        "Delaware tax ditch segments and tax ditch maximum rights-of-way",
+        "Delaware Coastal Zone (7 Del. C. Chapter 70) and DNREC Saltwater Tidal Buffer",
+        "DNREC conservation easements, public protected lands and nature preserves, and USFWS critical habitat"
       ]
     },
     {
