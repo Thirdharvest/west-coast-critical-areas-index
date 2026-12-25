@@ -12,10 +12,11 @@
       "Montana": 56,
       "Utah": 29,
       "Wyoming": 23,
-      "Arizona": 15
+      "Arizona": 15,
+      "Nevada": 17
     },
-    "total_counties": 300,
-    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 300 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15).",
+    "total_counties": 317,
+    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 317 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17).",
     "slogan": "Good land. Real value. Shared future.",
     "license": "CC BY 4.0",
     "note": "Advisory only. Buffer widths summarize each county's adopted code as reviewed on the date shown. Proposed changes are labeled in buffer_details. Not a legal determination."
@@ -10141,6 +10142,1162 @@
         "Conservation Easements and Public-Land Adjacency (USFS/BLM/State Trust)",
         "Montana FWP Wildlife/Habitat Overlays (Sage-Grouse core areas and big-game winter range)",
         "Montana DNRC Wildfire Risk / WUI"
+      ]
+    },
+    {
+      "state": "NV",
+      "state_name": "Nevada",
+      "county": "Carson City",
+      "fips": "32510",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Carson City Municipal Code Title 12, Chapter 12.09, Flood Damage Prevention (Ordinance No. 2011-15) (Carson City Municipal Code Chapter 12.09, Flood Damage Prevention (development permit in a special flood hazard area; no single jurisdiction-wide numeric stream setback drawn))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Carson City Municipal Code Title 12, Chapter 12.09, Flood Damage Prevention (Ordinance No. 2011-15). Rule: Chapter 12.09 requires a development permit in a special flood hazard area; no single jurisdiction-wide numeric stream setback is drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Carson City Municipal Code Title 12, Chapter 12.09, Flood Damage Prevention (Ordinance No. 2011-15). Rule: Chapter 12.09 requires a development permit in a special flood hazard area; no single jurisdiction-wide numeric stream setback is drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Carson City Municipal Code Title 12, Chapter 12.09, Flood Damage Prevention (Ordinance No. 2011-15). Rule: Chapter 12.09 requires a development permit in a special flood hazard area; no single jurisdiction-wide numeric stream setback is drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Carson City Municipal Code Title 12, Chapter 12.09, Flood Damage Prevention (Ordinance No. 2011-15))"
+        },
+        {
+          "category": "Chapter 12.09 requires a development permit in a special flood hazard area; no single jurisdiction-wide numeric stream setback is drawn",
+          "distanceFt": "Chapter 12.09 requires a development permit in a special flood hazard area; no single jurisdiction-wide numeric stream setback is drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Carson City Municipal Code Title 12, Chapter 12.09, Flood Damage Prevention (Ordinance No. 2011-15))"
+        },
+        {
+          "category": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Carson City Municipal Code Title 12, Chapter 12.09, Flood Damage Prevention (Ordinance No. 2011-15))"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Carson City Municipal Code Title 12, Chapter 12.09, Flood Damage Prevention (Ordinance No. 2011-15))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Carson City, Nevada: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Carson City Municipal Code Chapter 12.09, Flood Damage Prevention (development permit in a special flood hazard area; no single jurisdiction-wide numeric stream setback drawn).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Carson City Municipal Code Title 12, Chapter 12.09, Flood Damage Prevention (Ordinance No. 2011-15)",
+          "url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/16249/513634/pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nv/carson-city",
+      "statewide_overlays_checked": [
+        "Nevada Division of Water Resources water rights, hydrographic basins and designated groundwater basins",
+        "Conservation easements and public-land adjacency (BLM/USFS/Nevada State Lands/PAD-US) and the TRPA Lake Tahoe Basin boundary",
+        "Nevada Sagebrush Ecosystem Program Greater Sage-Grouse habitat and USFWS Critical Habitat",
+        "Nevada wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Nevada stream alteration and water quality (Clean Water Act Section 404, NDEP Bureau of Water Pollution Control, Nevada Division of State Lands navigable waters)"
+      ]
+    },
+    {
+      "state": "NV",
+      "state_name": "Nevada",
+      "county": "Churchill County",
+      "fips": "32001",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Churchill County Code Title 19, Section 19.11.070, Floodways, and Title 16 development standards (Churchill County Code Section 19.11.070: where no floodway is identified, a setback from the stream bank equal to five times the stream width at the top of bank or 20 ft on each side, whichever is greater, disclosed, not drawn as one band)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Churchill County Code Title 19, Section 19.11.070, Floodways, and Title 16 development standards. Rule: Section 19.11.070 sets a floodway setback, where no floodway is identified, of five times the stream width at the top of bank or 20 ft on each side, whichever is greater, disclosed and not drawn as one band"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Churchill County Code Title 19, Section 19.11.070, Floodways, and Title 16 development standards. Rule: Section 19.11.070 sets a floodway setback, where no floodway is identified, of five times the stream width at the top of bank or 20 ft on each side, whichever is greater, disclosed and not drawn as one band"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Churchill County Code Title 19, Section 19.11.070, Floodways, and Title 16 development standards. Rule: Section 19.11.070 sets a floodway setback, where no floodway is identified, of five times the stream width at the top of bank or 20 ft on each side, whichever is greater, disclosed and not drawn as one band"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Churchill County Code Title 19, Section 19.11.070, Floodways, and Title 16 development standards)"
+        },
+        {
+          "category": "Section 19.11.070 sets a floodway setback, where no floodway is identified, of five times the stream width at the top of bank or 20 ft on each side, whichever is greater, disclosed and not drawn as one band",
+          "distanceFt": "Section 19.11.070 sets a floodway setback, where no floodway is identified, of five times the stream width at the top of bank or 20 ft on each side, whichever is greater, disclosed and not drawn as one band",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Churchill County Code Title 19, Section 19.11.070, Floodways, and Title 16 development standards)"
+        },
+        {
+          "category": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Churchill County Code Title 19, Section 19.11.070, Floodways, and Title 16 development standards)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Churchill County Code Title 19, Section 19.11.070, Floodways, and Title 16 development standards)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Churchill County, Nevada: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Churchill County Code Section 19.11.070: where no floodway is identified, a setback from the stream bank equal to five times the stream width at the top of bank or 20 ft on each side, whichever is greater, disclosed, not drawn as one band.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Churchill County Code Title 19, Section 19.11.070, Floodways, and Title 16 development standards",
+          "url": "https://churchillcounty.municipalcodeonline.com/book/print?type=ordinances&name=19.11.070_Floodways",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nv/churchill",
+      "statewide_overlays_checked": [
+        "Nevada Division of Water Resources water rights, hydrographic basins and designated groundwater basins",
+        "Conservation easements and public-land adjacency (BLM/USFS/Nevada State Lands/PAD-US) and the TRPA Lake Tahoe Basin boundary",
+        "Nevada Sagebrush Ecosystem Program Greater Sage-Grouse habitat and USFWS Critical Habitat",
+        "Nevada wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Nevada stream alteration and water quality (Clean Water Act Section 404, NDEP Bureau of Water Pollution Control, Nevada Division of State Lands navigable waters)"
+      ]
+    },
+    {
+      "state": "NV",
+      "state_name": "Nevada",
+      "county": "Clark County",
+      "fips": "32003",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Clark County Code Title 30 (effective November 19, 2026) and Clark County Regional Flood Control District drainage regulations (Clark County Code Title 30 (effective November 19, 2026): 50 ft residential setback from a drainage-channel right-of-way, not drawn as one band on every mapped NHD line)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Clark County Code Title 30 (effective November 19, 2026) and Clark County Regional Flood Control District drainage regulations. Rule: Title 30 sets a 50 ft residential setback from a drainage-channel right-of-way; not one countywide width on every mapped NHD line"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Clark County Code Title 30 (effective November 19, 2026) and Clark County Regional Flood Control District drainage regulations. Rule: Title 30 sets a 50 ft residential setback from a drainage-channel right-of-way; not one countywide width on every mapped NHD line"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Clark County Code Title 30 (effective November 19, 2026) and Clark County Regional Flood Control District drainage regulations. Rule: Title 30 sets a 50 ft residential setback from a drainage-channel right-of-way; not one countywide width on every mapped NHD line"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Clark County Code Title 30 (effective November 19, 2026) and Clark County Regional Flood Control District drainage regulations)"
+        },
+        {
+          "category": "Title 30 sets a 50 ft residential setback from a drainage-channel right-of-way; not one countywide width on every mapped NHD line",
+          "distanceFt": "Title 30 sets a 50 ft residential setback from a drainage-channel right-of-way; not one countywide width on every mapped NHD line",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Clark County Code Title 30 (effective November 19, 2026) and Clark County Regional Flood Control District drainage regulations)"
+        },
+        {
+          "category": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Clark County Code Title 30 (effective November 19, 2026) and Clark County Regional Flood Control District drainage regulations)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Clark County Code Title 30 (effective November 19, 2026) and Clark County Regional Flood Control District drainage regulations)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Clark County, Nevada: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Clark County Code Title 30 (effective November 19, 2026): 50 ft residential setback from a drainage-channel right-of-way, not drawn as one band on every mapped NHD line.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Clark County Code Title 30 (effective November 19, 2026) and Clark County Regional Flood Control District drainage regulations",
+          "url": "https://www.clarkcountynv.gov/adobe/assets/urn%3Aaaid%3Aaem%3A21c4b813-cca7-4657-ae69-2c93db279da7/original/as/OFFTitle30.EFF.11.19.26.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nv/clark",
+      "statewide_overlays_checked": [
+        "Nevada Division of Water Resources water rights, hydrographic basins and designated groundwater basins",
+        "Conservation easements and public-land adjacency (BLM/USFS/Nevada State Lands/PAD-US) and the TRPA Lake Tahoe Basin boundary",
+        "Nevada Sagebrush Ecosystem Program Greater Sage-Grouse habitat and USFWS Critical Habitat",
+        "Nevada wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Nevada stream alteration and water quality (Clean Water Act Section 404, NDEP Bureau of Water Pollution Control, Nevada Division of State Lands navigable waters)"
+      ]
+    },
+    {
+      "state": "NV",
+      "state_name": "Nevada",
+      "county": "Douglas County",
+      "fips": "32005",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Douglas County Code Title 20, Section 20.690.030.Y.5, restricted use areas, and Title 20.50, Floodplain Management (Douglas County Code Title 20 restricted use areas (Section 20.690.030.Y.5): 50 ft minimum setback from the bank of any river for development, disclosed, not drawn as one band on every mapped NHD line)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Douglas County Code Title 20, Section 20.690.030.Y.5, restricted use areas, and Title 20.50, Floodplain Management. Rule: Restricted use areas under Section 20.690.030.Y.5 include a 50 ft minimum setback from the bank of any river, disclosed and not drawn as one band on every mapped NHD line; TRPA stream environment zone rules may apply inside the Lake Tahoe Basin"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Douglas County Code Title 20, Section 20.690.030.Y.5, restricted use areas, and Title 20.50, Floodplain Management. Rule: Restricted use areas under Section 20.690.030.Y.5 include a 50 ft minimum setback from the bank of any river, disclosed and not drawn as one band on every mapped NHD line; TRPA stream environment zone rules may apply inside the Lake Tahoe Basin"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Douglas County Code Title 20, Section 20.690.030.Y.5, restricted use areas, and Title 20.50, Floodplain Management. Rule: Restricted use areas under Section 20.690.030.Y.5 include a 50 ft minimum setback from the bank of any river, disclosed and not drawn as one band on every mapped NHD line; TRPA stream environment zone rules may apply inside the Lake Tahoe Basin"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Douglas County Code Title 20, Section 20.690.030.Y.5, restricted use areas, and Title 20.50, Floodplain Management)"
+        },
+        {
+          "category": "Restricted use areas under Section 20.690.030.Y.5 include a 50 ft minimum setback from the bank of any river, disclosed and not drawn as one band on every mapped NHD line; TRPA stream environment zone rules may apply inside the Lake Tahoe Basin",
+          "distanceFt": "Restricted use areas under Section 20.690.030.Y.5 include a 50 ft minimum setback from the bank of any river, disclosed and not drawn as one band on every mapped NHD line; TRPA stream environment zone rules may apply inside the Lake Tahoe Basin",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Douglas County Code Title 20, Section 20.690.030.Y.5, restricted use areas, and Title 20.50, Floodplain Management)"
+        },
+        {
+          "category": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Douglas County Code Title 20, Section 20.690.030.Y.5, restricted use areas, and Title 20.50, Floodplain Management)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Douglas County Code Title 20, Section 20.690.030.Y.5, restricted use areas, and Title 20.50, Floodplain Management)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Douglas County, Nevada: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Douglas County Code Title 20 restricted use areas (Section 20.690.030.Y.5): 50 ft minimum setback from the bank of any river for development, disclosed, not drawn as one band on every mapped NHD line.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Douglas County Code Title 20, Section 20.690.030.Y.5, restricted use areas, and Title 20.50, Floodplain Management",
+          "url": "https://www.douglascountynv.gov/GOVERNMENT/departments/community-development/stormwater-and-flood-management/flood-protection-information",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nv/douglas",
+      "statewide_overlays_checked": [
+        "Nevada Division of Water Resources water rights, hydrographic basins and designated groundwater basins",
+        "Conservation easements and public-land adjacency (BLM/USFS/Nevada State Lands/PAD-US) and the TRPA Lake Tahoe Basin boundary",
+        "Nevada Sagebrush Ecosystem Program Greater Sage-Grouse habitat and USFWS Critical Habitat",
+        "Nevada wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Nevada stream alteration and water quality (Clean Water Act Section 404, NDEP Bureau of Water Pollution Control, Nevada Division of State Lands navigable waters)"
+      ]
+    },
+    {
+      "state": "NV",
+      "state_name": "Nevada",
+      "county": "Elko County",
+      "fips": "32007",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Elko County Zoning Ordinance, Section 4-7-8, SC Stream Corridor Districts, and Chapter 13, Flood Damage Prevention (Elko County Zoning Ordinance Section 4-7-8 SC Stream Corridor Districts requires a use permit that states setback distances for improvements, without one countywide numeric width, disclosed, not drawn as one band)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Elko County Zoning Ordinance, Section 4-7-8, SC Stream Corridor Districts, and Chapter 13, Flood Damage Prevention. Rule: SC Stream Corridor Districts require a use permit that states setback distances for improvements, without one countywide numeric stream setback, disclosed and not drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Elko County Zoning Ordinance, Section 4-7-8, SC Stream Corridor Districts, and Chapter 13, Flood Damage Prevention. Rule: SC Stream Corridor Districts require a use permit that states setback distances for improvements, without one countywide numeric stream setback, disclosed and not drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Elko County Zoning Ordinance, Section 4-7-8, SC Stream Corridor Districts, and Chapter 13, Flood Damage Prevention. Rule: SC Stream Corridor Districts require a use permit that states setback distances for improvements, without one countywide numeric stream setback, disclosed and not drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Elko County Zoning Ordinance, Section 4-7-8, SC Stream Corridor Districts, and Chapter 13, Flood Damage Prevention)"
+        },
+        {
+          "category": "SC Stream Corridor Districts require a use permit that states setback distances for improvements, without one countywide numeric stream setback, disclosed and not drawn",
+          "distanceFt": "SC Stream Corridor Districts require a use permit that states setback distances for improvements, without one countywide numeric stream setback, disclosed and not drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Elko County Zoning Ordinance, Section 4-7-8, SC Stream Corridor Districts, and Chapter 13, Flood Damage Prevention)"
+        },
+        {
+          "category": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Elko County Zoning Ordinance, Section 4-7-8, SC Stream Corridor Districts, and Chapter 13, Flood Damage Prevention)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Elko County Zoning Ordinance, Section 4-7-8, SC Stream Corridor Districts, and Chapter 13, Flood Damage Prevention)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Elko County, Nevada: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Elko County Zoning Ordinance Section 4-7-8 SC Stream Corridor Districts requires a use permit that states setback distances for improvements, without one countywide numeric width, disclosed, not drawn as one band.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Elko County Zoning Ordinance, Section 4-7-8, SC Stream Corridor Districts, and Chapter 13, Flood Damage Prevention",
+          "url": "https://www.zoneomics.com/code/elko-county-unincorporated-NV/chapter_7",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nv/elko",
+      "statewide_overlays_checked": [
+        "Nevada Division of Water Resources water rights, hydrographic basins and designated groundwater basins",
+        "Conservation easements and public-land adjacency (BLM/USFS/Nevada State Lands/PAD-US) and the TRPA Lake Tahoe Basin boundary",
+        "Nevada Sagebrush Ecosystem Program Greater Sage-Grouse habitat and USFWS Critical Habitat",
+        "Nevada wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Nevada stream alteration and water quality (Clean Water Act Section 404, NDEP Bureau of Water Pollution Control, Nevada Division of State Lands navigable waters)"
+      ]
+    },
+    {
+      "state": "NV",
+      "state_name": "Nevada",
+      "county": "Esmeralda County",
+      "fips": "32009",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Esmeralda County Local Hazard Mitigation Plan capability assessment and Esmeralda County Master Plan draft (August 15, 2025); no adopted county floodplain or stream setback ordinance was verified (Esmeralda County Local Hazard Mitigation Plan reports no zoning ordinance, subdivision regulations or special purpose floodplain management ordinances, and the county does not participate in the NFIP; no countywide numeric stream setback, disclosed, not drawn as one band)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Esmeralda County Local Hazard Mitigation Plan capability assessment and Esmeralda County Master Plan draft (August 15, 2025); no adopted county floodplain or stream setback ordinance was verified. Rule: The Esmeralda County Local Hazard Mitigation Plan reports no zoning ordinance, subdivision regulations or special purpose floodplain management ordinances, and the county does not participate in the NFIP; no countywide numeric stream setback, disclosed and not drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Esmeralda County Local Hazard Mitigation Plan capability assessment and Esmeralda County Master Plan draft (August 15, 2025); no adopted county floodplain or stream setback ordinance was verified. Rule: The Esmeralda County Local Hazard Mitigation Plan reports no zoning ordinance, subdivision regulations or special purpose floodplain management ordinances, and the county does not participate in the NFIP; no countywide numeric stream setback, disclosed and not drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Esmeralda County Local Hazard Mitigation Plan capability assessment and Esmeralda County Master Plan draft (August 15, 2025); no adopted county floodplain or stream setback ordinance was verified. Rule: The Esmeralda County Local Hazard Mitigation Plan reports no zoning ordinance, subdivision regulations or special purpose floodplain management ordinances, and the county does not participate in the NFIP; no countywide numeric stream setback, disclosed and not drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Esmeralda County Local Hazard Mitigation Plan capability assessment and Esmeralda County Master Plan draft (August 15, 2025); no adopted county floodplain or stream setback ordinance was verified)"
+        },
+        {
+          "category": "The Esmeralda County Local Hazard Mitigation Plan reports no zoning ordinance, subdivision regulations or special purpose floodplain management ordinances, and the county does not participate in the NFIP; no countywide numeric stream setback, disclosed and not drawn",
+          "distanceFt": "The Esmeralda County Local Hazard Mitigation Plan reports no zoning ordinance, subdivision regulations or special purpose floodplain management ordinances, and the county does not participate in the NFIP; no countywide numeric stream setback, disclosed and not drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Esmeralda County Local Hazard Mitigation Plan capability assessment and Esmeralda County Master Plan draft (August 15, 2025); no adopted county floodplain or stream setback ordinance was verified)"
+        },
+        {
+          "category": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Esmeralda County Local Hazard Mitigation Plan capability assessment and Esmeralda County Master Plan draft (August 15, 2025); no adopted county floodplain or stream setback ordinance was verified)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Esmeralda County Local Hazard Mitigation Plan capability assessment and Esmeralda County Master Plan draft (August 15, 2025); no adopted county floodplain or stream setback ordinance was verified)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Esmeralda County, Nevada: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Esmeralda County Local Hazard Mitigation Plan reports no zoning ordinance, subdivision regulations or special purpose floodplain management ordinances, and the county does not participate in the NFIP; no countywide numeric stream setback, disclosed, not drawn as one band.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Esmeralda County Local Hazard Mitigation Plan capability assessment and Esmeralda County Master Plan draft (August 15, 2025); no adopted county floodplain or stream setback ordinance was verified",
+          "url": "https://nbmg.unr.edu/nhmpc/Approved_County_and_Tribal_Hazard_Mitigation_Plans/approved_local/Esmeralda.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nv/esmeralda",
+      "statewide_overlays_checked": [
+        "Nevada Division of Water Resources water rights, hydrographic basins and designated groundwater basins",
+        "Conservation easements and public-land adjacency (BLM/USFS/Nevada State Lands/PAD-US) and the TRPA Lake Tahoe Basin boundary",
+        "Nevada Sagebrush Ecosystem Program Greater Sage-Grouse habitat and USFWS Critical Habitat",
+        "Nevada wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Nevada stream alteration and water quality (Clean Water Act Section 404, NDEP Bureau of Water Pollution Control, Nevada Division of State Lands navigable waters)"
+      ]
+    },
+    {
+      "state": "NV",
+      "state_name": "Nevada",
+      "county": "Eureka County",
+      "fips": "32011",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Eureka County Code Title 8, Planning Commission (July 2018), Chapter 50, Section .110, Easements for drainage and utilities, and Chapter 130, Flood Damage Prevention (Eureka County Code Title 8 Chapter 50 Section .110 requires a conservation easement along drainages whose width is determined by stream flow requirements, and Chapter 130 flood damage prevention regulates floodways, without one countywide numeric width, disclosed, not drawn as one band)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Eureka County Code Title 8, Planning Commission (July 2018), Chapter 50, Section .110, Easements for drainage and utilities, and Chapter 130, Flood Damage Prevention. Rule: Eureka County Code Title 8 Chapter 50 Section .110 requires a conservation easement along drainages whose width is determined by stream flow requirements, and Chapter 130 flood damage prevention regulates floodways, without one countywide numeric width, disclosed and not drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Eureka County Code Title 8, Planning Commission (July 2018), Chapter 50, Section .110, Easements for drainage and utilities, and Chapter 130, Flood Damage Prevention. Rule: Eureka County Code Title 8 Chapter 50 Section .110 requires a conservation easement along drainages whose width is determined by stream flow requirements, and Chapter 130 flood damage prevention regulates floodways, without one countywide numeric width, disclosed and not drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Eureka County Code Title 8, Planning Commission (July 2018), Chapter 50, Section .110, Easements for drainage and utilities, and Chapter 130, Flood Damage Prevention. Rule: Eureka County Code Title 8 Chapter 50 Section .110 requires a conservation easement along drainages whose width is determined by stream flow requirements, and Chapter 130 flood damage prevention regulates floodways, without one countywide numeric width, disclosed and not drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Eureka County Code Title 8, Planning Commission (July 2018), Chapter 50, Section .110, Easements for drainage and utilities, and Chapter 130, Flood Damage Prevention)"
+        },
+        {
+          "category": "Eureka County Code Title 8 Chapter 50 Section .110 requires a conservation easement along drainages whose width is determined by stream flow requirements, and Chapter 130 flood damage prevention regulates floodways, without one countywide numeric width, disclosed and not drawn",
+          "distanceFt": "Eureka County Code Title 8 Chapter 50 Section .110 requires a conservation easement along drainages whose width is determined by stream flow requirements, and Chapter 130 flood damage prevention regulates floodways, without one countywide numeric width, disclosed and not drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Eureka County Code Title 8, Planning Commission (July 2018), Chapter 50, Section .110, Easements for drainage and utilities, and Chapter 130, Flood Damage Prevention)"
+        },
+        {
+          "category": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Eureka County Code Title 8, Planning Commission (July 2018), Chapter 50, Section .110, Easements for drainage and utilities, and Chapter 130, Flood Damage Prevention)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Eureka County Code Title 8, Planning Commission (July 2018), Chapter 50, Section .110, Easements for drainage and utilities, and Chapter 130, Flood Damage Prevention)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Eureka County, Nevada: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Eureka County Code Title 8 Chapter 50 Section .110 requires a conservation easement along drainages whose width is determined by stream flow requirements, and Chapter 130 flood damage prevention regulates floodways, without one countywide numeric width, disclosed, not drawn as one band.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Eureka County Code Title 8, Planning Commission (July 2018), Chapter 50, Section .110, Easements for drainage and utilities, and Chapter 130, Flood Damage Prevention",
+          "url": "https://www.eurekacountynv.gov/media/cqjd5ywz/title-8-planning-commission.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nv/eureka",
+      "statewide_overlays_checked": [
+        "Nevada Division of Water Resources water rights, hydrographic basins and designated groundwater basins",
+        "Conservation easements and public-land adjacency (BLM/USFS/Nevada State Lands/PAD-US) and the TRPA Lake Tahoe Basin boundary",
+        "Nevada Sagebrush Ecosystem Program Greater Sage-Grouse habitat and USFWS Critical Habitat",
+        "Nevada wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Nevada stream alteration and water quality (Clean Water Act Section 404, NDEP Bureau of Water Pollution Control, Nevada Division of State Lands navigable waters)"
+      ]
+    },
+    {
+      "state": "NV",
+      "state_name": "Nevada",
+      "county": "Humboldt County",
+      "fips": "32013",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Humboldt County Code Chapter 15.16, Flood Damage Prevention, and Title 16, Section 16.32.120, Watercourses (Humboldt County Code Chapter 15.16 flood damage prevention and Section 16.32.120 watercourse easements, whose width is determined by the board, without one countywide numeric width, disclosed, not drawn as one band)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Humboldt County Code Chapter 15.16, Flood Damage Prevention, and Title 16, Section 16.32.120, Watercourses. Rule: Chapter 15.16 flood damage prevention regulates development in special flood hazard areas, and Section 16.32.120 requires subdivision watercourse easements whose width is determined by the board, without one countywide numeric stream setback, disclosed and not drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Humboldt County Code Chapter 15.16, Flood Damage Prevention, and Title 16, Section 16.32.120, Watercourses. Rule: Chapter 15.16 flood damage prevention regulates development in special flood hazard areas, and Section 16.32.120 requires subdivision watercourse easements whose width is determined by the board, without one countywide numeric stream setback, disclosed and not drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Humboldt County Code Chapter 15.16, Flood Damage Prevention, and Title 16, Section 16.32.120, Watercourses. Rule: Chapter 15.16 flood damage prevention regulates development in special flood hazard areas, and Section 16.32.120 requires subdivision watercourse easements whose width is determined by the board, without one countywide numeric stream setback, disclosed and not drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Humboldt County Code Chapter 15.16, Flood Damage Prevention, and Title 16, Section 16.32.120, Watercourses)"
+        },
+        {
+          "category": "Chapter 15.16 flood damage prevention regulates development in special flood hazard areas, and Section 16.32.120 requires subdivision watercourse easements whose width is determined by the board, without one countywide numeric stream setback, disclosed and not drawn",
+          "distanceFt": "Chapter 15.16 flood damage prevention regulates development in special flood hazard areas, and Section 16.32.120 requires subdivision watercourse easements whose width is determined by the board, without one countywide numeric stream setback, disclosed and not drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Humboldt County Code Chapter 15.16, Flood Damage Prevention, and Title 16, Section 16.32.120, Watercourses)"
+        },
+        {
+          "category": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Humboldt County Code Chapter 15.16, Flood Damage Prevention, and Title 16, Section 16.32.120, Watercourses)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Humboldt County Code Chapter 15.16, Flood Damage Prevention, and Title 16, Section 16.32.120, Watercourses)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Humboldt County, Nevada: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Humboldt County Code Chapter 15.16 flood damage prevention and Section 16.32.120 watercourse easements, whose width is determined by the board, without one countywide numeric width, disclosed, not drawn as one band.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Humboldt County Code Chapter 15.16, Flood Damage Prevention, and Title 16, Section 16.32.120, Watercourses",
+          "url": "https://www.codepublishing.com/NV/HumboldtCounty/html/HumboldtCounty15/HumboldtCounty1516.html",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nv/humboldt",
+      "statewide_overlays_checked": [
+        "Nevada Division of Water Resources water rights, hydrographic basins and designated groundwater basins",
+        "Conservation easements and public-land adjacency (BLM/USFS/Nevada State Lands/PAD-US) and the TRPA Lake Tahoe Basin boundary",
+        "Nevada Sagebrush Ecosystem Program Greater Sage-Grouse habitat and USFWS Critical Habitat",
+        "Nevada wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Nevada stream alteration and water quality (Clean Water Act Section 404, NDEP Bureau of Water Pollution Control, Nevada Division of State Lands navigable waters)"
+      ]
+    },
+    {
+      "state": "NV",
+      "state_name": "Nevada",
+      "county": "Lander County",
+      "fips": "32015",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Lander County Code Chapter 15, Flood Damage Prevention Ordinance, and Lander County written procedures for enforcement of NFIP regulations (Lander County Code Chapter 15 flood damage prevention ordinance, without one countywide numeric stream setback; zoning yard setbacks are measured from property lines, disclosed, not drawn as one band)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Lander County Code Chapter 15, Flood Damage Prevention Ordinance, and Lander County written procedures for enforcement of NFIP regulations. Rule: Lander County Code Chapter 15 flood damage prevention regulates development in areas of special flood hazard; the county zoning setback table lists yard setbacks from property lines, not a countywide numeric stream setback, disclosed and not drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Lander County Code Chapter 15, Flood Damage Prevention Ordinance, and Lander County written procedures for enforcement of NFIP regulations. Rule: Lander County Code Chapter 15 flood damage prevention regulates development in areas of special flood hazard; the county zoning setback table lists yard setbacks from property lines, not a countywide numeric stream setback, disclosed and not drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Lander County Code Chapter 15, Flood Damage Prevention Ordinance, and Lander County written procedures for enforcement of NFIP regulations. Rule: Lander County Code Chapter 15 flood damage prevention regulates development in areas of special flood hazard; the county zoning setback table lists yard setbacks from property lines, not a countywide numeric stream setback, disclosed and not drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Lander County Code Chapter 15, Flood Damage Prevention Ordinance, and Lander County written procedures for enforcement of NFIP regulations)"
+        },
+        {
+          "category": "Lander County Code Chapter 15 flood damage prevention regulates development in areas of special flood hazard; the county zoning setback table lists yard setbacks from property lines, not a countywide numeric stream setback, disclosed and not drawn",
+          "distanceFt": "Lander County Code Chapter 15 flood damage prevention regulates development in areas of special flood hazard; the county zoning setback table lists yard setbacks from property lines, not a countywide numeric stream setback, disclosed and not drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Lander County Code Chapter 15, Flood Damage Prevention Ordinance, and Lander County written procedures for enforcement of NFIP regulations)"
+        },
+        {
+          "category": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Lander County Code Chapter 15, Flood Damage Prevention Ordinance, and Lander County written procedures for enforcement of NFIP regulations)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Lander County Code Chapter 15, Flood Damage Prevention Ordinance, and Lander County written procedures for enforcement of NFIP regulations)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Lander County, Nevada: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Lander County Code Chapter 15 flood damage prevention ordinance, without one countywide numeric stream setback; zoning yard setbacks are measured from property lines, disclosed, not drawn as one band.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Lander County Code Chapter 15, Flood Damage Prevention Ordinance, and Lander County written procedures for enforcement of NFIP regulations",
+          "url": "https://cms1files.revize.com/landercounty25/document_center/Building/Flood%20Damage%20Prevention%20Procedures.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nv/lander",
+      "statewide_overlays_checked": [
+        "Nevada Division of Water Resources water rights, hydrographic basins and designated groundwater basins",
+        "Conservation easements and public-land adjacency (BLM/USFS/Nevada State Lands/PAD-US) and the TRPA Lake Tahoe Basin boundary",
+        "Nevada Sagebrush Ecosystem Program Greater Sage-Grouse habitat and USFWS Critical Habitat",
+        "Nevada wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Nevada stream alteration and water quality (Clean Water Act Section 404, NDEP Bureau of Water Pollution Control, Nevada Division of State Lands navigable waters)"
+      ]
+    },
+    {
+      "state": "NV",
+      "state_name": "Nevada",
+      "county": "Lincoln County",
+      "fips": "32017",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Lincoln County Code Title 12, Flood Damage Prevention (Ordinance 2010-03, effective August 21, 2010), including Section 12-5-3 standards for subdivisions and Section 12-5-8 standards for parcel maps (Lincoln County Code Title 12 flood damage prevention (Ordinance 2010-03, 2010): floodway encroachment prohibited unless no increase in flood levels is shown, and parcel maps indicate mapped waterways, dry washes and streams, without one countywide numeric stream setback, disclosed, not drawn as one band)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Lincoln County Code Title 12, Flood Damage Prevention (Ordinance 2010-03, effective August 21, 2010), including Section 12-5-3 standards for subdivisions and Section 12-5-8 standards for parcel maps. Rule: Lincoln County Code Title 12 flood damage prevention (Ordinance 2010-03, 2010) prohibits floodway encroachment unless no increase in flood levels is shown, and Section 12-5-8 requires parcel maps to indicate mapped waterways, dry washes and streams, without one countywide numeric stream setback, disclosed and not drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Lincoln County Code Title 12, Flood Damage Prevention (Ordinance 2010-03, effective August 21, 2010), including Section 12-5-3 standards for subdivisions and Section 12-5-8 standards for parcel maps. Rule: Lincoln County Code Title 12 flood damage prevention (Ordinance 2010-03, 2010) prohibits floodway encroachment unless no increase in flood levels is shown, and Section 12-5-8 requires parcel maps to indicate mapped waterways, dry washes and streams, without one countywide numeric stream setback, disclosed and not drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Lincoln County Code Title 12, Flood Damage Prevention (Ordinance 2010-03, effective August 21, 2010), including Section 12-5-3 standards for subdivisions and Section 12-5-8 standards for parcel maps. Rule: Lincoln County Code Title 12 flood damage prevention (Ordinance 2010-03, 2010) prohibits floodway encroachment unless no increase in flood levels is shown, and Section 12-5-8 requires parcel maps to indicate mapped waterways, dry washes and streams, without one countywide numeric stream setback, disclosed and not drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Lincoln County Code Title 12, Flood Damage Prevention (Ordinance 2010-03, effective August 21, 2010), including Section 12-5-3 standards for subdivisions and Section 12-5-8 standards for parcel maps)"
+        },
+        {
+          "category": "Lincoln County Code Title 12 flood damage prevention (Ordinance 2010-03, 2010) prohibits floodway encroachment unless no increase in flood levels is shown, and Section 12-5-8 requires parcel maps to indicate mapped waterways, dry washes and streams, without one countywide numeric stream setback, disclosed and not drawn",
+          "distanceFt": "Lincoln County Code Title 12 flood damage prevention (Ordinance 2010-03, 2010) prohibits floodway encroachment unless no increase in flood levels is shown, and Section 12-5-8 requires parcel maps to indicate mapped waterways, dry washes and streams, without one countywide numeric stream setback, disclosed and not drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Lincoln County Code Title 12, Flood Damage Prevention (Ordinance 2010-03, effective August 21, 2010), including Section 12-5-3 standards for subdivisions and Section 12-5-8 standards for parcel maps)"
+        },
+        {
+          "category": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Lincoln County Code Title 12, Flood Damage Prevention (Ordinance 2010-03, effective August 21, 2010), including Section 12-5-3 standards for subdivisions and Section 12-5-8 standards for parcel maps)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Lincoln County Code Title 12, Flood Damage Prevention (Ordinance 2010-03, effective August 21, 2010), including Section 12-5-3 standards for subdivisions and Section 12-5-8 standards for parcel maps)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Lincoln County, Nevada: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Lincoln County Code Title 12 flood damage prevention (Ordinance 2010-03, 2010): floodway encroachment prohibited unless no increase in flood levels is shown, and parcel maps indicate mapped waterways, dry washes and streams, without one countywide numeric stream setback, disclosed, not drawn as one band.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Lincoln County Code Title 12, Flood Damage Prevention (Ordinance 2010-03, effective August 21, 2010), including Section 12-5-3 standards for subdivisions and Section 12-5-8 standards for parcel maps",
+          "url": "https://codelibrary.amlegal.com/codes/lincolncountynv/latest/lincolncounty_nv/0-0-0-4759",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nv/lincoln",
+      "statewide_overlays_checked": [
+        "Nevada Division of Water Resources water rights, hydrographic basins and designated groundwater basins",
+        "Conservation easements and public-land adjacency (BLM/USFS/Nevada State Lands/PAD-US) and the TRPA Lake Tahoe Basin boundary",
+        "Nevada Sagebrush Ecosystem Program Greater Sage-Grouse habitat and USFWS Critical Habitat",
+        "Nevada wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Nevada stream alteration and water quality (Clean Water Act Section 404, NDEP Bureau of Water Pollution Control, Nevada Division of State Lands navigable waters)"
+      ]
+    },
+    {
+      "state": "NV",
+      "state_name": "Nevada",
+      "county": "Lyon County",
+      "fips": "32019",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Lyon County Title 15, Chapters 15.800 through 15.811, Floodplain Management and Facilities Standards (revised November 1, 2018) (Lyon County Title 15 floodplain standards (revised November 1, 2018) and Lyon County Drainage Guidelines (revised September 2024; 15 ft, 25 ft and 50 ft from the centerline of non-perennial drainage ways, disclosed, not drawn as one band))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Lyon County Title 15, Chapters 15.800 through 15.811, Floodplain Management and Facilities Standards (revised November 1, 2018). Rule: Title 15 floodplain standards do not state one countywide numeric stream setback; drainage guidelines list 15 ft, 25 ft and 50 ft from non-perennial drainage-way centerlines, disclosed and not drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Lyon County Title 15, Chapters 15.800 through 15.811, Floodplain Management and Facilities Standards (revised November 1, 2018). Rule: Title 15 floodplain standards do not state one countywide numeric stream setback; drainage guidelines list 15 ft, 25 ft and 50 ft from non-perennial drainage-way centerlines, disclosed and not drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Lyon County Title 15, Chapters 15.800 through 15.811, Floodplain Management and Facilities Standards (revised November 1, 2018). Rule: Title 15 floodplain standards do not state one countywide numeric stream setback; drainage guidelines list 15 ft, 25 ft and 50 ft from non-perennial drainage-way centerlines, disclosed and not drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Lyon County Title 15, Chapters 15.800 through 15.811, Floodplain Management and Facilities Standards (revised November 1, 2018))"
+        },
+        {
+          "category": "Title 15 floodplain standards do not state one countywide numeric stream setback; drainage guidelines list 15 ft, 25 ft and 50 ft from non-perennial drainage-way centerlines, disclosed and not drawn",
+          "distanceFt": "Title 15 floodplain standards do not state one countywide numeric stream setback; drainage guidelines list 15 ft, 25 ft and 50 ft from non-perennial drainage-way centerlines, disclosed and not drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Lyon County Title 15, Chapters 15.800 through 15.811, Floodplain Management and Facilities Standards (revised November 1, 2018))"
+        },
+        {
+          "category": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Lyon County Title 15, Chapters 15.800 through 15.811, Floodplain Management and Facilities Standards (revised November 1, 2018))"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Lyon County Title 15, Chapters 15.800 through 15.811, Floodplain Management and Facilities Standards (revised November 1, 2018))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Lyon County, Nevada: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Lyon County Title 15 floodplain standards (revised November 1, 2018) and Lyon County Drainage Guidelines (revised September 2024; 15 ft, 25 ft and 50 ft from the centerline of non-perennial drainage ways, disclosed, not drawn as one band).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Lyon County Title 15, Chapters 15.800 through 15.811, Floodplain Management and Facilities Standards (revised November 1, 2018)",
+          "url": "https://www.lyon-county.org/DocumentCenter/View/8604/7---Title-15---Chapters-15800-15811-Floodplains-Facilities-BOC-11-01-2018",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nv/lyon",
+      "statewide_overlays_checked": [
+        "Nevada Division of Water Resources water rights, hydrographic basins and designated groundwater basins",
+        "Conservation easements and public-land adjacency (BLM/USFS/Nevada State Lands/PAD-US) and the TRPA Lake Tahoe Basin boundary",
+        "Nevada Sagebrush Ecosystem Program Greater Sage-Grouse habitat and USFWS Critical Habitat",
+        "Nevada wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Nevada stream alteration and water quality (Clean Water Act Section 404, NDEP Bureau of Water Pollution Control, Nevada Division of State Lands navigable waters)"
+      ]
+    },
+    {
+      "state": "NV",
+      "state_name": "Nevada",
+      "county": "Mineral County",
+      "fips": "32021",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Mineral County Code Chapter 14.04, Flood Hazard Areas (Ordinance 213A, 2010), Section 14.04.210, Floodways (Mineral County Code Chapter 14.04 flood hazard areas (Ordinance 213A, 2010), Section 14.04.210 floodways prohibit encroachments unless no increase in flood levels is shown; Chapter 17.28 setbacks are yard and road setbacks, without one countywide numeric stream setback, disclosed, not drawn as one band)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Mineral County Code Chapter 14.04, Flood Hazard Areas (Ordinance 213A, 2010), Section 14.04.210, Floodways. Rule: Mineral County Code Chapter 14.04 flood hazard areas (Ordinance 213A, 2010), Section 14.04.210, prohibits floodway encroachments unless no increase in flood levels is shown; Chapter 17.28 setbacks are yard and road setbacks, without one countywide numeric stream setback, disclosed and not drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Mineral County Code Chapter 14.04, Flood Hazard Areas (Ordinance 213A, 2010), Section 14.04.210, Floodways. Rule: Mineral County Code Chapter 14.04 flood hazard areas (Ordinance 213A, 2010), Section 14.04.210, prohibits floodway encroachments unless no increase in flood levels is shown; Chapter 17.28 setbacks are yard and road setbacks, without one countywide numeric stream setback, disclosed and not drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Mineral County Code Chapter 14.04, Flood Hazard Areas (Ordinance 213A, 2010), Section 14.04.210, Floodways. Rule: Mineral County Code Chapter 14.04 flood hazard areas (Ordinance 213A, 2010), Section 14.04.210, prohibits floodway encroachments unless no increase in flood levels is shown; Chapter 17.28 setbacks are yard and road setbacks, without one countywide numeric stream setback, disclosed and not drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Mineral County Code Chapter 14.04, Flood Hazard Areas (Ordinance 213A, 2010), Section 14.04.210, Floodways)"
+        },
+        {
+          "category": "Mineral County Code Chapter 14.04 flood hazard areas (Ordinance 213A, 2010), Section 14.04.210, prohibits floodway encroachments unless no increase in flood levels is shown; Chapter 17.28 setbacks are yard and road setbacks, without one countywide numeric stream setback, disclosed and not drawn",
+          "distanceFt": "Mineral County Code Chapter 14.04 flood hazard areas (Ordinance 213A, 2010), Section 14.04.210, prohibits floodway encroachments unless no increase in flood levels is shown; Chapter 17.28 setbacks are yard and road setbacks, without one countywide numeric stream setback, disclosed and not drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Mineral County Code Chapter 14.04, Flood Hazard Areas (Ordinance 213A, 2010), Section 14.04.210, Floodways)"
+        },
+        {
+          "category": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Mineral County Code Chapter 14.04, Flood Hazard Areas (Ordinance 213A, 2010), Section 14.04.210, Floodways)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Mineral County Code Chapter 14.04, Flood Hazard Areas (Ordinance 213A, 2010), Section 14.04.210, Floodways)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Mineral County, Nevada: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Mineral County Code Chapter 14.04 flood hazard areas (Ordinance 213A, 2010), Section 14.04.210 floodways prohibit encroachments unless no increase in flood levels is shown; Chapter 17.28 setbacks are yard and road setbacks, without one countywide numeric stream setback, disclosed, not drawn as one band.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Mineral County Code Chapter 14.04, Flood Hazard Areas (Ordinance 213A, 2010), Section 14.04.210, Floodways",
+          "url": "https://codelibrary.amlegal.com/codes/mineralcountynv/latest/mineral_nv/0-0-0-4286",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nv/mineral",
+      "statewide_overlays_checked": [
+        "Nevada Division of Water Resources water rights, hydrographic basins and designated groundwater basins",
+        "Conservation easements and public-land adjacency (BLM/USFS/Nevada State Lands/PAD-US) and the TRPA Lake Tahoe Basin boundary",
+        "Nevada Sagebrush Ecosystem Program Greater Sage-Grouse habitat and USFWS Critical Habitat",
+        "Nevada wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Nevada stream alteration and water quality (Clean Water Act Section 404, NDEP Bureau of Water Pollution Control, Nevada Division of State Lands navigable waters)"
+      ]
+    },
+    {
+      "state": "NV",
+      "state_name": "Nevada",
+      "county": "Nye County",
+      "fips": "32023",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Nye County Code Chapter 15.12, Flood Damage Prevention (Ordinance 358, 2008), and Section 16.12.110, Easements (Nye County Code Chapter 15.12 flood damage prevention (Ordinance 358, 2008) and Section 16.12.110 easements along natural watercourses, without one countywide numeric width, disclosed, not drawn as one band)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Nye County Code Chapter 15.12, Flood Damage Prevention (Ordinance 358, 2008), and Section 16.12.110, Easements. Rule: Chapter 15.12 floodplain and floodway standards and Section 16.12.110 watercourse easements do not state one countywide numeric stream setback, disclosed and not drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Nye County Code Chapter 15.12, Flood Damage Prevention (Ordinance 358, 2008), and Section 16.12.110, Easements. Rule: Chapter 15.12 floodplain and floodway standards and Section 16.12.110 watercourse easements do not state one countywide numeric stream setback, disclosed and not drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Nye County Code Chapter 15.12, Flood Damage Prevention (Ordinance 358, 2008), and Section 16.12.110, Easements. Rule: Chapter 15.12 floodplain and floodway standards and Section 16.12.110 watercourse easements do not state one countywide numeric stream setback, disclosed and not drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Nye County Code Chapter 15.12, Flood Damage Prevention (Ordinance 358, 2008), and Section 16.12.110, Easements)"
+        },
+        {
+          "category": "Chapter 15.12 floodplain and floodway standards and Section 16.12.110 watercourse easements do not state one countywide numeric stream setback, disclosed and not drawn",
+          "distanceFt": "Chapter 15.12 floodplain and floodway standards and Section 16.12.110 watercourse easements do not state one countywide numeric stream setback, disclosed and not drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Nye County Code Chapter 15.12, Flood Damage Prevention (Ordinance 358, 2008), and Section 16.12.110, Easements)"
+        },
+        {
+          "category": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Nye County Code Chapter 15.12, Flood Damage Prevention (Ordinance 358, 2008), and Section 16.12.110, Easements)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Nye County Code Chapter 15.12, Flood Damage Prevention (Ordinance 358, 2008), and Section 16.12.110, Easements)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Nye County, Nevada: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Nye County Code Chapter 15.12 flood damage prevention (Ordinance 358, 2008) and Section 16.12.110 easements along natural watercourses, without one countywide numeric width, disclosed, not drawn as one band.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Nye County Code Chapter 15.12, Flood Damage Prevention (Ordinance 358, 2008), and Section 16.12.110, Easements",
+          "url": "https://nyecounty.municipalcodeonline.com/book/print?type=ordinances&name=15.12.210:_Floodways",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nv/nye",
+      "statewide_overlays_checked": [
+        "Nevada Division of Water Resources water rights, hydrographic basins and designated groundwater basins",
+        "Conservation easements and public-land adjacency (BLM/USFS/Nevada State Lands/PAD-US) and the TRPA Lake Tahoe Basin boundary",
+        "Nevada Sagebrush Ecosystem Program Greater Sage-Grouse habitat and USFWS Critical Habitat",
+        "Nevada wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Nevada stream alteration and water quality (Clean Water Act Section 404, NDEP Bureau of Water Pollution Control, Nevada Division of State Lands navigable waters)"
+      ]
+    },
+    {
+      "state": "NV",
+      "state_name": "Nevada",
+      "county": "Pershing County",
+      "fips": "32027",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Pershing County Development Code Chapter 510, Flood Protection Standards (December 16, 2024), Section 17.510.15 (Pershing County Development Code Chapter 510 flood protection standards (December 16, 2024): no development shall be allowed in a designated floodway district, without one countywide numeric stream setback, disclosed, not drawn as one band)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Pershing County Development Code Chapter 510, Flood Protection Standards (December 16, 2024), Section 17.510.15. Rule: Chapter 510 flood protection standards require a permit in mapped floodplain areas and provide that no development shall be allowed in a designated floodway district, without one countywide numeric stream setback, disclosed and not drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Pershing County Development Code Chapter 510, Flood Protection Standards (December 16, 2024), Section 17.510.15. Rule: Chapter 510 flood protection standards require a permit in mapped floodplain areas and provide that no development shall be allowed in a designated floodway district, without one countywide numeric stream setback, disclosed and not drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Pershing County Development Code Chapter 510, Flood Protection Standards (December 16, 2024), Section 17.510.15. Rule: Chapter 510 flood protection standards require a permit in mapped floodplain areas and provide that no development shall be allowed in a designated floodway district, without one countywide numeric stream setback, disclosed and not drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Pershing County Development Code Chapter 510, Flood Protection Standards (December 16, 2024), Section 17.510.15)"
+        },
+        {
+          "category": "Chapter 510 flood protection standards require a permit in mapped floodplain areas and provide that no development shall be allowed in a designated floodway district, without one countywide numeric stream setback, disclosed and not drawn",
+          "distanceFt": "Chapter 510 flood protection standards require a permit in mapped floodplain areas and provide that no development shall be allowed in a designated floodway district, without one countywide numeric stream setback, disclosed and not drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Pershing County Development Code Chapter 510, Flood Protection Standards (December 16, 2024), Section 17.510.15)"
+        },
+        {
+          "category": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Pershing County Development Code Chapter 510, Flood Protection Standards (December 16, 2024), Section 17.510.15)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Pershing County Development Code Chapter 510, Flood Protection Standards (December 16, 2024), Section 17.510.15)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Pershing County, Nevada: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Pershing County Development Code Chapter 510 flood protection standards (December 16, 2024): no development shall be allowed in a designated floodway district, without one countywide numeric stream setback, disclosed, not drawn as one band.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Pershing County Development Code Chapter 510, Flood Protection Standards (December 16, 2024), Section 17.510.15",
+          "url": "https://cms7files.revize.com/pershingcountynv/document_center/Department/planning-building/2024-12-16-pershing-county-develpoment-code.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nv/pershing",
+      "statewide_overlays_checked": [
+        "Nevada Division of Water Resources water rights, hydrographic basins and designated groundwater basins",
+        "Conservation easements and public-land adjacency (BLM/USFS/Nevada State Lands/PAD-US) and the TRPA Lake Tahoe Basin boundary",
+        "Nevada Sagebrush Ecosystem Program Greater Sage-Grouse habitat and USFWS Critical Habitat",
+        "Nevada wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Nevada stream alteration and water quality (Clean Water Act Section 404, NDEP Bureau of Water Pollution Control, Nevada Division of State Lands navigable waters)"
+      ]
+    },
+    {
+      "state": "NV",
+      "state_name": "Nevada",
+      "county": "Storey County",
+      "fips": "32029",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Storey County Code Chapter 15.20, Flood Damage Prevention (Ordinance 184, 2003, as amended by Ordinance No. 13-248, 2013), Section 15.20.360, Flood-related erosion-prone areas (Storey County Code Chapter 15.20 flood damage prevention (Ordinance 184, 2003, as amended 2013), Section 15.20.360 requires a setback in a special flood-related erosion hazard (Zone E) designated by the erosion hazard and erosion rate, without one countywide numeric width, disclosed, not drawn as one band)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Storey County Code Chapter 15.20, Flood Damage Prevention (Ordinance 184, 2003, as amended by Ordinance No. 13-248, 2013), Section 15.20.360, Flood-related erosion-prone areas. Rule: Storey County Code Chapter 15.20 flood damage prevention (Ordinance 184, 2003, as amended 2013), Section 15.20.360, requires a setback in a special flood-related erosion hazard (Zone E) designated according to the erosion hazard and erosion rate, without one countywide numeric width, disclosed and not drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Storey County Code Chapter 15.20, Flood Damage Prevention (Ordinance 184, 2003, as amended by Ordinance No. 13-248, 2013), Section 15.20.360, Flood-related erosion-prone areas. Rule: Storey County Code Chapter 15.20 flood damage prevention (Ordinance 184, 2003, as amended 2013), Section 15.20.360, requires a setback in a special flood-related erosion hazard (Zone E) designated according to the erosion hazard and erosion rate, without one countywide numeric width, disclosed and not drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Storey County Code Chapter 15.20, Flood Damage Prevention (Ordinance 184, 2003, as amended by Ordinance No. 13-248, 2013), Section 15.20.360, Flood-related erosion-prone areas. Rule: Storey County Code Chapter 15.20 flood damage prevention (Ordinance 184, 2003, as amended 2013), Section 15.20.360, requires a setback in a special flood-related erosion hazard (Zone E) designated according to the erosion hazard and erosion rate, without one countywide numeric width, disclosed and not drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Storey County Code Chapter 15.20, Flood Damage Prevention (Ordinance 184, 2003, as amended by Ordinance No. 13-248, 2013), Section 15.20.360, Flood-related erosion-prone areas)"
+        },
+        {
+          "category": "Storey County Code Chapter 15.20 flood damage prevention (Ordinance 184, 2003, as amended 2013), Section 15.20.360, requires a setback in a special flood-related erosion hazard (Zone E) designated according to the erosion hazard and erosion rate, without one countywide numeric width, disclosed and not drawn",
+          "distanceFt": "Storey County Code Chapter 15.20 flood damage prevention (Ordinance 184, 2003, as amended 2013), Section 15.20.360, requires a setback in a special flood-related erosion hazard (Zone E) designated according to the erosion hazard and erosion rate, without one countywide numeric width, disclosed and not drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Storey County Code Chapter 15.20, Flood Damage Prevention (Ordinance 184, 2003, as amended by Ordinance No. 13-248, 2013), Section 15.20.360, Flood-related erosion-prone areas)"
+        },
+        {
+          "category": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Storey County Code Chapter 15.20, Flood Damage Prevention (Ordinance 184, 2003, as amended by Ordinance No. 13-248, 2013), Section 15.20.360, Flood-related erosion-prone areas)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Storey County Code Chapter 15.20, Flood Damage Prevention (Ordinance 184, 2003, as amended by Ordinance No. 13-248, 2013), Section 15.20.360, Flood-related erosion-prone areas)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Storey County, Nevada: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Storey County Code Chapter 15.20 flood damage prevention (Ordinance 184, 2003, as amended 2013), Section 15.20.360 requires a setback in a special flood-related erosion hazard (Zone E) designated by the erosion hazard and erosion rate, without one countywide numeric width, disclosed, not drawn as one band.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Storey County Code Chapter 15.20, Flood Damage Prevention (Ordinance 184, 2003, as amended by Ordinance No. 13-248, 2013), Section 15.20.360, Flood-related erosion-prone areas",
+          "url": "https://library.municode.com/nv/storey_county/codes/code_of_ordinances",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nv/storey",
+      "statewide_overlays_checked": [
+        "Nevada Division of Water Resources water rights, hydrographic basins and designated groundwater basins",
+        "Conservation easements and public-land adjacency (BLM/USFS/Nevada State Lands/PAD-US) and the TRPA Lake Tahoe Basin boundary",
+        "Nevada Sagebrush Ecosystem Program Greater Sage-Grouse habitat and USFWS Critical Habitat",
+        "Nevada wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Nevada stream alteration and water quality (Clean Water Act Section 404, NDEP Bureau of Water Pollution Control, Nevada Division of State Lands navigable waters)"
+      ]
+    },
+    {
+      "state": "NV",
+      "state_name": "Nevada",
+      "county": "Washoe County",
+      "fips": "32031",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Washoe County Development Code Article 418, Significant Hydrologic Resources (Washoe County Development Code Article 418, Section 110.418.15 (30 ft critical stream zone and 150 ft sensitive stream zone from the centerline of mapped perennial streams; not drawn as one band on every mapped NHD line))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Washoe County Development Code Article 418, Significant Hydrologic Resources. Rule: Article 418 sets a 30 ft critical stream zone and a 150 ft sensitive stream zone from the centerline of mapped perennial streams; not drawn on every mapped NHD line"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Washoe County Development Code Article 418, Significant Hydrologic Resources. Rule: Article 418 sets a 30 ft critical stream zone and a 150 ft sensitive stream zone from the centerline of mapped perennial streams; not drawn on every mapped NHD line"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Washoe County Development Code Article 418, Significant Hydrologic Resources. Rule: Article 418 sets a 30 ft critical stream zone and a 150 ft sensitive stream zone from the centerline of mapped perennial streams; not drawn on every mapped NHD line"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Washoe County Development Code Article 418, Significant Hydrologic Resources)"
+        },
+        {
+          "category": "Article 418 sets a 30 ft critical stream zone and a 150 ft sensitive stream zone from the centerline of mapped perennial streams; not drawn on every mapped NHD line",
+          "distanceFt": "Article 418 sets a 30 ft critical stream zone and a 150 ft sensitive stream zone from the centerline of mapped perennial streams; not drawn on every mapped NHD line",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Washoe County Development Code Article 418, Significant Hydrologic Resources)"
+        },
+        {
+          "category": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Washoe County Development Code Article 418, Significant Hydrologic Resources)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Washoe County Development Code Article 418, Significant Hydrologic Resources)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Washoe County, Nevada: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Washoe County Development Code Article 418, Section 110.418.15 (30 ft critical stream zone and 150 ft sensitive stream zone from the centerline of mapped perennial streams; not drawn as one band on every mapped NHD line).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Washoe County Development Code Article 418, Significant Hydrologic Resources",
+          "url": "https://www.washoecounty.gov/csd/planning_and_development/code_enforcement/files_forms_reports_manuals/dev_code/Cdc400_Annotated_07-24-26.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nv/washoe",
+      "statewide_overlays_checked": [
+        "Nevada Division of Water Resources water rights, hydrographic basins and designated groundwater basins",
+        "Conservation easements and public-land adjacency (BLM/USFS/Nevada State Lands/PAD-US) and the TRPA Lake Tahoe Basin boundary",
+        "Nevada Sagebrush Ecosystem Program Greater Sage-Grouse habitat and USFWS Critical Habitat",
+        "Nevada wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Nevada stream alteration and water quality (Clean Water Act Section 404, NDEP Bureau of Water Pollution Control, Nevada Division of State Lands navigable waters)"
+      ]
+    },
+    {
+      "state": "NV",
+      "state_name": "Nevada",
+      "county": "White Pine County",
+      "fips": "32033",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "White Pine County Code Chapter 17.112, Floodplain Management (Ordinance 408, 2008) (White Pine County Code Chapter 17.112 floodplain management (Ordinance 408, 2008), without one countywide numeric width, disclosed, not drawn as one band)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: White Pine County Code Chapter 17.112, Floodplain Management (Ordinance 408, 2008). Rule: Chapter 17.112 floodplain management regulates development in areas of special flood hazard and floodway encroachments, without one countywide numeric stream setback, disclosed and not drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: White Pine County Code Chapter 17.112, Floodplain Management (Ordinance 408, 2008). Rule: Chapter 17.112 floodplain management regulates development in areas of special flood hazard and floodway encroachments, without one countywide numeric stream setback, disclosed and not drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: White Pine County Code Chapter 17.112, Floodplain Management (Ordinance 408, 2008). Rule: Chapter 17.112 floodplain management regulates development in areas of special flood hazard and floodway encroachments, without one countywide numeric stream setback, disclosed and not drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (White Pine County Code Chapter 17.112, Floodplain Management (Ordinance 408, 2008))"
+        },
+        {
+          "category": "Chapter 17.112 floodplain management regulates development in areas of special flood hazard and floodway encroachments, without one countywide numeric stream setback, disclosed and not drawn",
+          "distanceFt": "Chapter 17.112 floodplain management regulates development in areas of special flood hazard and floodway encroachments, without one countywide numeric stream setback, disclosed and not drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (White Pine County Code Chapter 17.112, Floodplain Management (Ordinance 408, 2008))"
+        },
+        {
+          "category": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Nevada DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (White Pine County Code Chapter 17.112, Floodplain Management (Ordinance 408, 2008))"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (White Pine County Code Chapter 17.112, Floodplain Management (Ordinance 408, 2008))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "White Pine County, Nevada: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis White Pine County Code Chapter 17.112 floodplain management (Ordinance 408, 2008), without one countywide numeric width, disclosed, not drawn as one band.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "White Pine County Code Chapter 17.112, Floodplain Management (Ordinance 408, 2008)",
+          "url": "https://codelibrary.amlegal.com/codes/whitepinecountynv/latest/whitepinecounty_nv/0-0-0-9046",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nv/white-pine",
+      "statewide_overlays_checked": [
+        "Nevada Division of Water Resources water rights, hydrographic basins and designated groundwater basins",
+        "Conservation easements and public-land adjacency (BLM/USFS/Nevada State Lands/PAD-US) and the TRPA Lake Tahoe Basin boundary",
+        "Nevada Sagebrush Ecosystem Program Greater Sage-Grouse habitat and USFWS Critical Habitat",
+        "Nevada wildfire risk and wildland-urban interface (USFS WUI 2020)",
+        "Nevada stream alteration and water quality (Clean Water Act Section 404, NDEP Bureau of Water Pollution Control, Nevada Division of State Lands navigable waters)"
       ]
     },
     {
