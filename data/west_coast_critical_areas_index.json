@@ -3,17 +3,18 @@
     "title": "West Coast Critical Areas and Stream Buffer Index",
     "publisher": "Third Harvest Inc.",
     "website": "https://thirdharvest.farm",
-    "generated": "2026-12-24",
+    "generated": "2026-12-25",
     "county_counts": {
       "Washington": 39,
       "Oregon": 36,
       "California": 58,
       "Idaho": 44,
       "Montana": 56,
-      "Utah": 29
+      "Utah": 29,
+      "Wyoming": 23
     },
-    "total_counties": 262,
-    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 262 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29).",
+    "total_counties": 285,
+    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 285 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23).",
     "slogan": "Good land. Real value. Shared future.",
     "license": "CC BY 4.0",
     "note": "Advisory only. Buffer widths summarize each county's adopted code as reviewed on the date shown. Proposed changes are labeled in buffer_details. Not a legal determination."
@@ -15781,6 +15782,1560 @@
       ],
       "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/wa/yakima",
       "gma_planning_status": "fully-planning"
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "county": "Albany County",
+      "fips": "56001",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Albany County Zoning Resolution (general update effective October 1, 2015, as amended through April 7, 2026), including the Aquifer Protection Overlay Zone (Albany County Zoning Resolution (100 ft from vulnerable features, including perennial, intermittent and ephemeral drainages, applies only inside the Aquifer Protection Overlay Zone; no countywide numeric stream, riparian or wetland setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Albany County Zoning Resolution (general update effective October 1, 2015, as amended through April 7, 2026). Rule: No countywide numeric stream or riparian setback drawn; 100 ft from vulnerable features only inside the Aquifer Protection Overlay Zone"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Albany County Zoning Resolution (general update effective October 1, 2015, as amended through April 7, 2026). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Albany County Zoning Resolution (general update effective October 1, 2015, as amended through April 7, 2026). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Albany County Zoning Resolution (general update effective October 1, 2015, as amended through April 7, 2026))"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Albany County Zoning Resolution (general update effective October 1, 2015, as amended through April 7, 2026))"
+        },
+        {
+          "category": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Albany County Zoning Resolution (general update effective October 1, 2015, as amended through April 7, 2026))"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Albany County Zoning Resolution (general update effective October 1, 2015, as amended through April 7, 2026))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Albany County, Wyoming: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Albany County Zoning Resolution (100 ft from vulnerable features, including perennial, intermittent and ephemeral drainages, applies only inside the Aquifer Protection Overlay Zone; no countywide numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Albany County Zoning Resolution (general update effective October 1, 2015, as amended through April 7, 2026)",
+          "url": "https://www.albanycountywy.gov/DocumentCenter/View/1004/Zoning-Resolution-",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/wy/albany",
+      "statewide_overlays_checked": [
+        "Wyoming State Engineer's Office water rights and points of diversion (not checked: no public statewide REST layer verified)",
+        "Conservation easements and public-land adjacency (WGFD easements; USFS/BLM/State of Wyoming surface management)",
+        "Wyoming Game and Fish Department wildlife overlays (Greater Sage-Grouse Core Areas Version 5 and mule deer, elk and pronghorn crucial range)",
+        "Wildland-urban interface, USFS Wildland-Urban Interface 2020 (interface and intermix)",
+        "Clean Water Act Section 404 and Wyoming DEQ Section 401 water quality disclosure"
+      ]
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "county": "Big Horn County",
+      "fips": "56003",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Big Horn County Subdivision Regulations, Amendments and Associated Resolutions (version date December 1, 2026) and Flood Damage Prevention Regulation (Big Horn County Subdivision Regulations (version date December 1, 2026) (no adopted building codes and no zoning other than Airport Protection and Floodplain Protection Zones; no countywide adopted numeric stream, riparian or wetland setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Big Horn County Subdivision Regulations, Amendments and Associated Resolutions (version date December 1, 2026) and Flood Damage Prevention Regulation. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Big Horn County Subdivision Regulations, Amendments and Associated Resolutions (version date December 1, 2026) and Flood Damage Prevention Regulation. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Big Horn County Subdivision Regulations, Amendments and Associated Resolutions (version date December 1, 2026) and Flood Damage Prevention Regulation. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Big Horn County Subdivision Regulations, Amendments and Associated Resolutions (version date December 1, 2026) and Flood Damage Prevention Regulation)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Big Horn County Subdivision Regulations, Amendments and Associated Resolutions (version date December 1, 2026) and Flood Damage Prevention Regulation)"
+        },
+        {
+          "category": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Big Horn County Subdivision Regulations, Amendments and Associated Resolutions (version date December 1, 2026) and Flood Damage Prevention Regulation)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Big Horn County Subdivision Regulations, Amendments and Associated Resolutions (version date December 1, 2026) and Flood Damage Prevention Regulation)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Big Horn County, Wyoming: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Big Horn County Subdivision Regulations (version date December 1, 2026) (no adopted building codes and no zoning other than Airport Protection and Floodplain Protection Zones; no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Big Horn County Subdivision Regulations, Amendments and Associated Resolutions (version date December 1, 2026) and Flood Damage Prevention Regulation",
+          "url": "https://www.bighorncountywy.gov/images/2026/Subdivision_Regulations_2026-12.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/wy/big-horn",
+      "statewide_overlays_checked": [
+        "Wyoming State Engineer's Office water rights and points of diversion (not checked: no public statewide REST layer verified)",
+        "Conservation easements and public-land adjacency (WGFD easements; USFS/BLM/State of Wyoming surface management)",
+        "Wyoming Game and Fish Department wildlife overlays (Greater Sage-Grouse Core Areas Version 5 and mule deer, elk and pronghorn crucial range)",
+        "Wildland-urban interface, USFS Wildland-Urban Interface 2020 (interface and intermix)",
+        "Clean Water Act Section 404 and Wyoming DEQ Section 401 water quality disclosure"
+      ]
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "county": "Campbell County",
+      "fips": "56005",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Campbell County Chapter 7 Zoning Regulations and Chapter 6 Subdivision Regulations (Campbell County zoning and subdivision regulations (no countywide adopted numeric stream, riparian or wetland setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Campbell County Chapter 7 Zoning Regulations and Chapter 6 Subdivision Regulations. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Campbell County Chapter 7 Zoning Regulations and Chapter 6 Subdivision Regulations. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Campbell County Chapter 7 Zoning Regulations and Chapter 6 Subdivision Regulations. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Campbell County Chapter 7 Zoning Regulations and Chapter 6 Subdivision Regulations)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Campbell County Chapter 7 Zoning Regulations and Chapter 6 Subdivision Regulations)"
+        },
+        {
+          "category": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Campbell County Chapter 7 Zoning Regulations and Chapter 6 Subdivision Regulations)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Campbell County Chapter 7 Zoning Regulations and Chapter 6 Subdivision Regulations)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Campbell County, Wyoming: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Campbell County zoning and subdivision regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Campbell County Chapter 7 Zoning Regulations and Chapter 6 Subdivision Regulations",
+          "url": "https://www.campbellcountywy.gov/833/Zoning-Regulations",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/wy/campbell",
+      "statewide_overlays_checked": [
+        "Wyoming State Engineer's Office water rights and points of diversion (not checked: no public statewide REST layer verified)",
+        "Conservation easements and public-land adjacency (WGFD easements; USFS/BLM/State of Wyoming surface management)",
+        "Wyoming Game and Fish Department wildlife overlays (Greater Sage-Grouse Core Areas Version 5 and mule deer, elk and pronghorn crucial range)",
+        "Wildland-urban interface, USFS Wildland-Urban Interface 2020 (interface and intermix)",
+        "Clean Water Act Section 404 and Wyoming DEQ Section 401 water quality disclosure"
+      ]
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "county": "Carbon County",
+      "fips": "56007",
+      "fish_or_perennial_buffer": "30",
+      "nonfish_or_intermittent_buffer": "30",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Carbon County Zoning Resolution of 2015 (amended July 7, 2020), Stream Setback standard (Carbon County Zoning Resolution of 2015, amended July 7, 2020 (stream setback: a 30 ft strip measured horizontally from the identifiable high water mark on each side of any stream, protected in its natural state; does not apply to agricultural related activities))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (any stream)",
+          "distanceFt": "30",
+          "notes": "Source: Carbon County Zoning Resolution of 2015 (amended July 7, 2020), Stream Setback standard. Strip from the identifiable high water mark on each side of any stream"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "30",
+          "notes": "Source: Carbon County Zoning Resolution of 2015 (amended July 7, 2020), Stream Setback standard. From the identifiable high water mark"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "30",
+          "notes": "Source: Carbon County Zoning Resolution of 2015 (amended July 7, 2020), Stream Setback standard. From the identifiable high water mark"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Carbon County Zoning Resolution of 2015 (amended July 7, 2020), Stream Setback standard)"
+        },
+        {
+          "category": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Carbon County Zoning Resolution of 2015 (amended July 7, 2020), Stream Setback standard)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Carbon County Zoning Resolution of 2015 (amended July 7, 2020), Stream Setback standard)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Carbon County, Wyoming: stream / riparian buffer 30 ft (fish or perennial), 30 ft (intermittent or other); code basis Carbon County Zoning Resolution of 2015, amended July 7, 2020 (stream setback: a 30 ft strip measured horizontally from the identifiable high water mark on each side of any stream, protected in its natural state; does not apply to agricultural related activities).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Carbon County Zoning Resolution of 2015 (amended July 7, 2020), Stream Setback standard",
+          "url": "https://carboncountywy.gov/DocumentCenter/View/5578",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/wy/carbon",
+      "statewide_overlays_checked": [
+        "Wyoming State Engineer's Office water rights and points of diversion (not checked: no public statewide REST layer verified)",
+        "Conservation easements and public-land adjacency (WGFD easements; USFS/BLM/State of Wyoming surface management)",
+        "Wyoming Game and Fish Department wildlife overlays (Greater Sage-Grouse Core Areas Version 5 and mule deer, elk and pronghorn crucial range)",
+        "Wildland-urban interface, USFS Wildland-Urban Interface 2020 (interface and intermix)",
+        "Clean Water Act Section 404 and Wyoming DEQ Section 401 water quality disclosure"
+      ]
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "county": "Converse County",
+      "fips": "56009",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Converse County Subdivision Regulations (adopted as amended July 18, 2023) and Flood Damage Prevention Regulations; Converse County Resolution No. 05-26 (Converse County Subdivision Regulations (adopted as amended July 18, 2023) and Converse County Resolution No. 05-26 (Converse County does not have any zoning regulations; no countywide adopted numeric stream, riparian or wetland setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Converse County Subdivision Regulations (adopted as amended July 18, 2023) and Flood Damage Prevention Regulations; Converse County Resolution No. 05-26. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Converse County Subdivision Regulations (adopted as amended July 18, 2023) and Flood Damage Prevention Regulations; Converse County Resolution No. 05-26. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Converse County Subdivision Regulations (adopted as amended July 18, 2023) and Flood Damage Prevention Regulations; Converse County Resolution No. 05-26. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Converse County Subdivision Regulations (adopted as amended July 18, 2023) and Flood Damage Prevention Regulations; Converse County Resolution No. 05-26)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Converse County Subdivision Regulations (adopted as amended July 18, 2023) and Flood Damage Prevention Regulations; Converse County Resolution No. 05-26)"
+        },
+        {
+          "category": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Converse County Subdivision Regulations (adopted as amended July 18, 2023) and Flood Damage Prevention Regulations; Converse County Resolution No. 05-26)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Converse County Subdivision Regulations (adopted as amended July 18, 2023) and Flood Damage Prevention Regulations; Converse County Resolution No. 05-26)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Converse County, Wyoming: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Converse County Subdivision Regulations (adopted as amended July 18, 2023) and Converse County Resolution No. 05-26 (Converse County does not have any zoning regulations; no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Converse County Subdivision Regulations (adopted as amended July 18, 2023) and Flood Damage Prevention Regulations; Converse County Resolution No. 05-26",
+          "url": "https://www.conversecountywy.gov/DocumentCenter/View/5205/SUBDIVISION-REGULATIONS-2023",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/wy/converse",
+      "statewide_overlays_checked": [
+        "Wyoming State Engineer's Office water rights and points of diversion (not checked: no public statewide REST layer verified)",
+        "Conservation easements and public-land adjacency (WGFD easements; USFS/BLM/State of Wyoming surface management)",
+        "Wyoming Game and Fish Department wildlife overlays (Greater Sage-Grouse Core Areas Version 5 and mule deer, elk and pronghorn crucial range)",
+        "Wildland-urban interface, USFS Wildland-Urban Interface 2020 (interface and intermix)",
+        "Clean Water Act Section 404 and Wyoming DEQ Section 401 water quality disclosure"
+      ]
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "county": "Crook County",
+      "fips": "56011",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Crook County Major Subdivision Regulation (Resolution No. 2017-8, adopted April 5, 2017), Minor Subdivision Regulation (adopted August 3, 2009, amended December 5, 2023) and Large Acreage Subdivision Regulation (adopted September 14, 2022) (Crook County subdivision regulations: Major Subdivision Regulation (Resolution No. 2017-8, adopted April 5, 2017), Minor Subdivision Regulation (adopted August 3, 2009, amended December 5, 2023) and Large Acreage Subdivision Regulation (adopted September 14, 2022) (the Large Acreage regulation requires a minimum structure set back of 20 feet from any property line; the Major Subdivision Regulation refers to stream setbacks in its optional Conservation Design Subdivision chapter without stating a numeric width; no countywide adopted numeric stream, riparian or wetland setback verified). Crook County, Wyoming is a separate county from the Crook County of the same name in another state)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Crook County Major Subdivision Regulation (Resolution No. 2017-8, adopted April 5, 2017), Minor Subdivision Regulation (adopted August 3, 2009, amended December 5, 2023) and Large Acreage Subdivision Regulation (adopted September 14, 2022). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Crook County Major Subdivision Regulation (Resolution No. 2017-8, adopted April 5, 2017), Minor Subdivision Regulation (adopted August 3, 2009, amended December 5, 2023) and Large Acreage Subdivision Regulation (adopted September 14, 2022). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Crook County Major Subdivision Regulation (Resolution No. 2017-8, adopted April 5, 2017), Minor Subdivision Regulation (adopted August 3, 2009, amended December 5, 2023) and Large Acreage Subdivision Regulation (adopted September 14, 2022). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Crook County Major Subdivision Regulation (Resolution No. 2017-8, adopted April 5, 2017), Minor Subdivision Regulation (adopted August 3, 2009, amended December 5, 2023) and Large Acreage Subdivision Regulation (adopted September 14, 2022))"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Crook County Major Subdivision Regulation (Resolution No. 2017-8, adopted April 5, 2017), Minor Subdivision Regulation (adopted August 3, 2009, amended December 5, 2023) and Large Acreage Subdivision Regulation (adopted September 14, 2022))"
+        },
+        {
+          "category": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Crook County Major Subdivision Regulation (Resolution No. 2017-8, adopted April 5, 2017), Minor Subdivision Regulation (adopted August 3, 2009, amended December 5, 2023) and Large Acreage Subdivision Regulation (adopted September 14, 2022))"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Crook County Major Subdivision Regulation (Resolution No. 2017-8, adopted April 5, 2017), Minor Subdivision Regulation (adopted August 3, 2009, amended December 5, 2023) and Large Acreage Subdivision Regulation (adopted September 14, 2022))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Crook County, Wyoming: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Crook County subdivision regulations: Major Subdivision Regulation (Resolution No. 2017-8, adopted April 5, 2017), Minor Subdivision Regulation (adopted August 3, 2009, amended December 5, 2023) and Large Acreage Subdivision Regulation (adopted September 14, 2022) (the Large Acreage regulation requires a minimum structure set back of 20 feet from any property line; the Major Subdivision Regulation refers to stream setbacks in its optional Conservation Design Subdivision chapter without stating a numeric width; no countywide adopted numeric stream, riparian or wetland setback verified). Crook County, Wyoming is a separate county from the Crook County of the same name in another state.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Crook County Major Subdivision Regulation (Resolution No. 2017-8, adopted April 5, 2017), Minor Subdivision Regulation (adopted August 3, 2009, amended December 5, 2023) and Large Acreage Subdivision Regulation (adopted September 14, 2022)",
+          "url": "https://www.crookcounty.wy.gov/departments/growth_and_development/large_acreage_subdivision_information.php",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/wy/crook",
+      "statewide_overlays_checked": [
+        "Wyoming State Engineer's Office water rights and points of diversion (not checked: no public statewide REST layer verified)",
+        "Conservation easements and public-land adjacency (WGFD easements; USFS/BLM/State of Wyoming surface management)",
+        "Wyoming Game and Fish Department wildlife overlays (Greater Sage-Grouse Core Areas Version 5 and mule deer, elk and pronghorn crucial range)",
+        "Wildland-urban interface, USFS Wildland-Urban Interface 2020 (interface and intermix)",
+        "Clean Water Act Section 404 and Wyoming DEQ Section 401 water quality disclosure"
+      ]
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "county": "Fremont County",
+      "fips": "56013",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Fremont County Regular Subdivision Regulations (October 3, 2023) and Fremont County Floodplain Zoning Regulations (Fremont County subdivision and floodplain zoning regulations (no countywide adopted numeric stream, riparian or wetland setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Fremont County Regular Subdivision Regulations (October 3, 2023) and Fremont County Floodplain Zoning Regulations. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Fremont County Regular Subdivision Regulations (October 3, 2023) and Fremont County Floodplain Zoning Regulations. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Fremont County Regular Subdivision Regulations (October 3, 2023) and Fremont County Floodplain Zoning Regulations. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Fremont County Regular Subdivision Regulations (October 3, 2023) and Fremont County Floodplain Zoning Regulations)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Fremont County Regular Subdivision Regulations (October 3, 2023) and Fremont County Floodplain Zoning Regulations)"
+        },
+        {
+          "category": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Fremont County Regular Subdivision Regulations (October 3, 2023) and Fremont County Floodplain Zoning Regulations)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Fremont County Regular Subdivision Regulations (October 3, 2023) and Fremont County Floodplain Zoning Regulations)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Fremont County, Wyoming: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Fremont County subdivision and floodplain zoning regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Fremont County Regular Subdivision Regulations (October 3, 2023) and Fremont County Floodplain Zoning Regulations",
+          "url": "https://fremontcountywy.org/government/departments/planning_department/subdivisions.php",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/wy/fremont",
+      "statewide_overlays_checked": [
+        "Wyoming State Engineer's Office water rights and points of diversion (not checked: no public statewide REST layer verified)",
+        "Conservation easements and public-land adjacency (WGFD easements; USFS/BLM/State of Wyoming surface management)",
+        "Wyoming Game and Fish Department wildlife overlays (Greater Sage-Grouse Core Areas Version 5 and mule deer, elk and pronghorn crucial range)",
+        "Wildland-urban interface, USFS Wildland-Urban Interface 2020 (interface and intermix)",
+        "Clean Water Act Section 404 and Wyoming DEQ Section 401 water quality disclosure"
+      ]
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "county": "Goshen County",
+      "fips": "56015",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Goshen County Subdivision Regulations (adopted December 3, 2003) and Goshen County Confined Animal Feeding Operations Regulations (Appendix E, amended November 18, 2025) (Goshen County Subdivision Regulations (adopted December 3, 2003); Goshen County Confined Animal Feeding Operations Regulations (one-quarter mile from a perennial stream applies only to permitted confined animal facilities; no countywide numeric stream, riparian or wetland setback verified). Goshen County states it does not have zoning regulations)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Goshen County Subdivision Regulations (adopted December 3, 2003) and Goshen County Confined Animal Feeding Operations Regulations (Appendix E, amended November 18, 2025). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Goshen County Subdivision Regulations (adopted December 3, 2003) and Goshen County Confined Animal Feeding Operations Regulations (Appendix E, amended November 18, 2025). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Goshen County Subdivision Regulations (adopted December 3, 2003) and Goshen County Confined Animal Feeding Operations Regulations (Appendix E, amended November 18, 2025). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Goshen County Subdivision Regulations (adopted December 3, 2003) and Goshen County Confined Animal Feeding Operations Regulations (Appendix E, amended November 18, 2025))"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Goshen County Subdivision Regulations (adopted December 3, 2003) and Goshen County Confined Animal Feeding Operations Regulations (Appendix E, amended November 18, 2025))"
+        },
+        {
+          "category": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Goshen County Subdivision Regulations (adopted December 3, 2003) and Goshen County Confined Animal Feeding Operations Regulations (Appendix E, amended November 18, 2025))"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Goshen County Subdivision Regulations (adopted December 3, 2003) and Goshen County Confined Animal Feeding Operations Regulations (Appendix E, amended November 18, 2025))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Goshen County, Wyoming: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Goshen County Subdivision Regulations (adopted December 3, 2003); Goshen County Confined Animal Feeding Operations Regulations (one-quarter mile from a perennial stream applies only to permitted confined animal facilities; no countywide numeric stream, riparian or wetland setback verified). Goshen County states it does not have zoning regulations.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Goshen County Subdivision Regulations (adopted December 3, 2003) and Goshen County Confined Animal Feeding Operations Regulations (Appendix E, amended November 18, 2025)",
+          "url": "https://www.goshencounty.org/DocumentCenter/View/193/Subdivision-Regulationspdf-PDF",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/wy/goshen",
+      "statewide_overlays_checked": [
+        "Wyoming State Engineer's Office water rights and points of diversion (not checked: no public statewide REST layer verified)",
+        "Conservation easements and public-land adjacency (WGFD easements; USFS/BLM/State of Wyoming surface management)",
+        "Wyoming Game and Fish Department wildlife overlays (Greater Sage-Grouse Core Areas Version 5 and mule deer, elk and pronghorn crucial range)",
+        "Wildland-urban interface, USFS Wildland-Urban Interface 2020 (interface and intermix)",
+        "Clean Water Act Section 404 and Wyoming DEQ Section 401 water quality disclosure"
+      ]
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "county": "Hot Springs County",
+      "fips": "56017",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Hot Springs County 2020 Land Use Plan and Development Regulations (adopted November 3, 2020, amended July 19, 2022) and Sewage Disposal System Regulations (Hot Springs County 2020 Land Use Plan and Development Regulations (adopted November 3, 2020, amended July 19, 2022) (Policy A32: all new development must comply with any Hot Springs County Floodplain regulations in effect; no countywide adopted numeric stream, riparian or wetland setback verified); Hot Springs County Sewage Disposal System Regulations set a 50 ft separation from a stream or surface water body for septic tanks and absorption systems, which applies only to sewage disposal systems)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Hot Springs County 2020 Land Use Plan and Development Regulations (adopted November 3, 2020, amended July 19, 2022) and Sewage Disposal System Regulations. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Hot Springs County 2020 Land Use Plan and Development Regulations (adopted November 3, 2020, amended July 19, 2022) and Sewage Disposal System Regulations. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Hot Springs County 2020 Land Use Plan and Development Regulations (adopted November 3, 2020, amended July 19, 2022) and Sewage Disposal System Regulations. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Hot Springs County 2020 Land Use Plan and Development Regulations (adopted November 3, 2020, amended July 19, 2022) and Sewage Disposal System Regulations)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Hot Springs County 2020 Land Use Plan and Development Regulations (adopted November 3, 2020, amended July 19, 2022) and Sewage Disposal System Regulations)"
+        },
+        {
+          "category": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Hot Springs County 2020 Land Use Plan and Development Regulations (adopted November 3, 2020, amended July 19, 2022) and Sewage Disposal System Regulations)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Hot Springs County 2020 Land Use Plan and Development Regulations (adopted November 3, 2020, amended July 19, 2022) and Sewage Disposal System Regulations)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Hot Springs County, Wyoming: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Hot Springs County 2020 Land Use Plan and Development Regulations (adopted November 3, 2020, amended July 19, 2022) (Policy A32: all new development must comply with any Hot Springs County Floodplain regulations in effect; no countywide adopted numeric stream, riparian or wetland setback verified); Hot Springs County Sewage Disposal System Regulations set a 50 ft separation from a stream or surface water body for septic tanks and absorption systems, which applies only to sewage disposal systems.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Hot Springs County 2020 Land Use Plan and Development Regulations (adopted November 3, 2020, amended July 19, 2022) and Sewage Disposal System Regulations",
+          "url": "https://hscounty.com/component/edocman/2020-land-use-plan/viewdocument/485?Itemid=0",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/wy/hot-springs",
+      "statewide_overlays_checked": [
+        "Wyoming State Engineer's Office water rights and points of diversion (not checked: no public statewide REST layer verified)",
+        "Conservation easements and public-land adjacency (WGFD easements; USFS/BLM/State of Wyoming surface management)",
+        "Wyoming Game and Fish Department wildlife overlays (Greater Sage-Grouse Core Areas Version 5 and mule deer, elk and pronghorn crucial range)",
+        "Wildland-urban interface, USFS Wildland-Urban Interface 2020 (interface and intermix)",
+        "Clean Water Act Section 404 and Wyoming DEQ Section 401 water quality disclosure"
+      ]
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "county": "Johnson County",
+      "fips": "56019",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Johnson County Zoning Regulations (prepared March 11, 2014), Part II flood plain provisions, Section I Setbacks from Streams, Lakes, and Reservoirs (Johnson County Zoning Regulations, flood plain provisions, Section I (no encroachments, including fill material or structures, shall be placed within a specified distance of the stream bank; the Zoning Administrator determines the specified setback from available data for the safe discharge of flood waters; no numeric width is stated))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Johnson County Zoning Regulations (prepared March 11, 2014), Part II flood plain provisions, Section I Setbacks from Streams, Lakes, and Reservoirs. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Johnson County Zoning Regulations (prepared March 11, 2014), Part II flood plain provisions, Section I Setbacks from Streams, Lakes, and Reservoirs. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Johnson County Zoning Regulations (prepared March 11, 2014), Part II flood plain provisions, Section I Setbacks from Streams, Lakes, and Reservoirs. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Johnson County Zoning Regulations (prepared March 11, 2014), Part II flood plain provisions, Section I Setbacks from Streams, Lakes, and Reservoirs)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Johnson County Zoning Regulations (prepared March 11, 2014), Part II flood plain provisions, Section I Setbacks from Streams, Lakes, and Reservoirs)"
+        },
+        {
+          "category": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Johnson County Zoning Regulations (prepared March 11, 2014), Part II flood plain provisions, Section I Setbacks from Streams, Lakes, and Reservoirs)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Johnson County Zoning Regulations (prepared March 11, 2014), Part II flood plain provisions, Section I Setbacks from Streams, Lakes, and Reservoirs)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Johnson County, Wyoming: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Johnson County Zoning Regulations, flood plain provisions, Section I (no encroachments, including fill material or structures, shall be placed within a specified distance of the stream bank; the Zoning Administrator determines the specified setback from available data for the safe discharge of flood waters; no numeric width is stated).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Johnson County Zoning Regulations (prepared March 11, 2014), Part II flood plain provisions, Section I Setbacks from Streams, Lakes, and Reservoirs",
+          "url": "https://drive.google.com/file/d/1u8n4Y0sDCMSzgWmolywSf5hMmUivtBZN/view?usp=drive_link",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/wy/johnson",
+      "statewide_overlays_checked": [
+        "Wyoming State Engineer's Office water rights and points of diversion (not checked: no public statewide REST layer verified)",
+        "Conservation easements and public-land adjacency (WGFD easements; USFS/BLM/State of Wyoming surface management)",
+        "Wyoming Game and Fish Department wildlife overlays (Greater Sage-Grouse Core Areas Version 5 and mule deer, elk and pronghorn crucial range)",
+        "Wildland-urban interface, USFS Wildland-Urban Interface 2020 (interface and intermix)",
+        "Clean Water Act Section 404 and Wyoming DEQ Section 401 water quality disclosure"
+      ]
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "county": "Laramie County",
+      "fips": "56021",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Laramie County Land Use Regulations (adopted August 5, 2025) (Laramie County Land Use Regulations, adopted August 5, 2025 (no countywide adopted numeric stream, riparian or wetland setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Laramie County Land Use Regulations (adopted August 5, 2025). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Laramie County Land Use Regulations (adopted August 5, 2025). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Laramie County Land Use Regulations (adopted August 5, 2025). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Laramie County Land Use Regulations (adopted August 5, 2025))"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Laramie County Land Use Regulations (adopted August 5, 2025))"
+        },
+        {
+          "category": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Laramie County Land Use Regulations (adopted August 5, 2025))"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Laramie County Land Use Regulations (adopted August 5, 2025))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Laramie County, Wyoming: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Laramie County Land Use Regulations, adopted August 5, 2025 (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Laramie County Land Use Regulations (adopted August 5, 2025)",
+          "url": "https://www.laramiecountywy.gov/files/sharedassets/public/v/1/public-works/documents/laramie-county-land-use-regulations_08.13.2025.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/wy/laramie",
+      "statewide_overlays_checked": [
+        "Wyoming State Engineer's Office water rights and points of diversion (not checked: no public statewide REST layer verified)",
+        "Conservation easements and public-land adjacency (WGFD easements; USFS/BLM/State of Wyoming surface management)",
+        "Wyoming Game and Fish Department wildlife overlays (Greater Sage-Grouse Core Areas Version 5 and mule deer, elk and pronghorn crucial range)",
+        "Wildland-urban interface, USFS Wildland-Urban Interface 2020 (interface and intermix)",
+        "Clean Water Act Section 404 and Wyoming DEQ Section 401 water quality disclosure"
+      ]
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "county": "Lincoln County",
+      "fips": "56023",
+      "fish_or_perennial_buffer": "50",
+      "nonfish_or_intermittent_buffer": "50",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Lincoln County Land Use Regulations, Chapter 6 Development Standards, Section 6.21 Irrigation Facilities and Surface Water (updated August 6, 2025) (Lincoln County Land Use Regulations Section 6.21 (50 ft from the bank high-water line of streams and rivers; 150 ft from the bank high-water line of the Salt River in the 100 year floodplain; canals 50 ft down-slope and 20 ft up-slope; ditches 20 ft))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "50 ft from the bank high-water line; Salt River in the 100 year floodplain 150 ft (disclosed)",
+          "notes": "Source: Lincoln County Land Use Regulations, Chapter 6 Development Standards, Section 6.21 Irrigation Facilities and Surface Water (updated August 6, 2025). Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "50",
+          "notes": "Source: Lincoln County Land Use Regulations, Chapter 6 Development Standards, Section 6.21 Irrigation Facilities and Surface Water (updated August 6, 2025). From the bank high-water line"
+        },
+        {
+          "category": "Canals and ditches",
+          "distanceFt": "20",
+          "notes": "Source: Lincoln County Land Use Regulations, Chapter 6 Development Standards, Section 6.21 Irrigation Facilities and Surface Water (updated August 6, 2025). Rule: Canals 50 ft down-slope and 20 ft up-slope; ditches 20 ft on both sides"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Lincoln County Land Use Regulations, Chapter 6 Development Standards, Section 6.21 Irrigation Facilities and Surface Water (updated August 6, 2025))"
+        },
+        {
+          "category": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Lincoln County Land Use Regulations, Chapter 6 Development Standards, Section 6.21 Irrigation Facilities and Surface Water (updated August 6, 2025))"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Lincoln County Land Use Regulations, Chapter 6 Development Standards, Section 6.21 Irrigation Facilities and Surface Water (updated August 6, 2025))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Lincoln County, Wyoming: stream / riparian buffer 50 ft (fish or perennial), 50 ft (intermittent or other); code basis Lincoln County Land Use Regulations Section 6.21 (50 ft from the bank high-water line of streams and rivers; 150 ft from the bank high-water line of the Salt River in the 100 year floodplain; canals 50 ft down-slope and 20 ft up-slope; ditches 20 ft).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Lincoln County Land Use Regulations, Chapter 6 Development Standards, Section 6.21 Irrigation Facilities and Surface Water (updated August 6, 2025)",
+          "url": "https://cms5.revize.com/revize/lincolncountynew25/Documents/Government/Planning%20%20And%20Development/Documents%20And%20Forms/Land%20Use%20Regulations/Chapter%206%20Road%20Standards%20Updated%204-2026.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/wy/lincoln",
+      "statewide_overlays_checked": [
+        "Wyoming State Engineer's Office water rights and points of diversion (not checked: no public statewide REST layer verified)",
+        "Conservation easements and public-land adjacency (WGFD easements; USFS/BLM/State of Wyoming surface management)",
+        "Wyoming Game and Fish Department wildlife overlays (Greater Sage-Grouse Core Areas Version 5 and mule deer, elk and pronghorn crucial range)",
+        "Wildland-urban interface, USFS Wildland-Urban Interface 2020 (interface and intermix)",
+        "Clean Water Act Section 404 and Wyoming DEQ Section 401 water quality disclosure"
+      ]
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "county": "Natrona County",
+      "fips": "56025",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Natrona County 2022 Zoning Resolution (as amended through September 15, 2026) (Natrona County 2022 Zoning Resolution (no countywide adopted numeric stream, riparian or wetland setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Natrona County 2022 Zoning Resolution (as amended through September 15, 2026). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Natrona County 2022 Zoning Resolution (as amended through September 15, 2026). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Natrona County 2022 Zoning Resolution (as amended through September 15, 2026). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Natrona County 2022 Zoning Resolution (as amended through September 15, 2026))"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Natrona County 2022 Zoning Resolution (as amended through September 15, 2026))"
+        },
+        {
+          "category": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Natrona County 2022 Zoning Resolution (as amended through September 15, 2026))"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Natrona County 2022 Zoning Resolution (as amended through September 15, 2026))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Natrona County, Wyoming: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Natrona County 2022 Zoning Resolution (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Natrona County 2022 Zoning Resolution (as amended through September 15, 2026)",
+          "url": "https://my.casperwy.gov/Zoning/CountyZoningClassInfo.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/wy/natrona",
+      "statewide_overlays_checked": [
+        "Wyoming State Engineer's Office water rights and points of diversion (not checked: no public statewide REST layer verified)",
+        "Conservation easements and public-land adjacency (WGFD easements; USFS/BLM/State of Wyoming surface management)",
+        "Wyoming Game and Fish Department wildlife overlays (Greater Sage-Grouse Core Areas Version 5 and mule deer, elk and pronghorn crucial range)",
+        "Wildland-urban interface, USFS Wildland-Urban Interface 2020 (interface and intermix)",
+        "Clean Water Act Section 404 and Wyoming DEQ Section 401 water quality disclosure"
+      ]
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "county": "Niobrara County",
+      "fips": "56027",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Niobrara County Planning and Zoning Manual (Planning and Zoning Final 04 23 19), including the Niobrara County Zoning Resolution (March 22, 2004) and class development regulations (Niobrara County Zoning Resolution (March 22, 2004) and class development regulations in the Niobrara County Planning and Zoning Manual (building setbacks are yard setbacks from lot lines and road rights-of-way; no countywide adopted numeric stream, riparian or wetland setback verified). The proposed Niobrara County Planning and Zoning Regulations dated November 13, 2026 are posted for public review, with a Planning and Zoning Commission hearing on January 5, 2027, and are not treated as adopted)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Niobrara County Planning and Zoning Manual (Planning and Zoning Final 04 23 19), including the Niobrara County Zoning Resolution (March 22, 2004) and class development regulations. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Niobrara County Planning and Zoning Manual (Planning and Zoning Final 04 23 19), including the Niobrara County Zoning Resolution (March 22, 2004) and class development regulations. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Niobrara County Planning and Zoning Manual (Planning and Zoning Final 04 23 19), including the Niobrara County Zoning Resolution (March 22, 2004) and class development regulations. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Niobrara County Planning and Zoning Manual (Planning and Zoning Final 04 23 19), including the Niobrara County Zoning Resolution (March 22, 2004) and class development regulations)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Niobrara County Planning and Zoning Manual (Planning and Zoning Final 04 23 19), including the Niobrara County Zoning Resolution (March 22, 2004) and class development regulations)"
+        },
+        {
+          "category": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Niobrara County Planning and Zoning Manual (Planning and Zoning Final 04 23 19), including the Niobrara County Zoning Resolution (March 22, 2004) and class development regulations)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Niobrara County Planning and Zoning Manual (Planning and Zoning Final 04 23 19), including the Niobrara County Zoning Resolution (March 22, 2004) and class development regulations)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Niobrara County, Wyoming: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Niobrara County Zoning Resolution (March 22, 2004) and class development regulations in the Niobrara County Planning and Zoning Manual (building setbacks are yard setbacks from lot lines and road rights-of-way; no countywide adopted numeric stream, riparian or wetland setback verified). The proposed Niobrara County Planning and Zoning Regulations dated November 13, 2026 are posted for public review, with a Planning and Zoning Commission hearing on January 5, 2027, and are not treated as adopted.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Niobrara County Planning and Zoning Manual (Planning and Zoning Final 04 23 19), including the Niobrara County Zoning Resolution (March 22, 2004) and class development regulations",
+          "url": "https://niobraracounty.org/_departments/_planning_and_zoning/_pdfs/Planning%20%26%20Zoning%20Final%2004%2023%2019.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/wy/niobrara",
+      "statewide_overlays_checked": [
+        "Wyoming State Engineer's Office water rights and points of diversion (not checked: no public statewide REST layer verified)",
+        "Conservation easements and public-land adjacency (WGFD easements; USFS/BLM/State of Wyoming surface management)",
+        "Wyoming Game and Fish Department wildlife overlays (Greater Sage-Grouse Core Areas Version 5 and mule deer, elk and pronghorn crucial range)",
+        "Wildland-urban interface, USFS Wildland-Urban Interface 2020 (interface and intermix)",
+        "Clean Water Act Section 404 and Wyoming DEQ Section 401 water quality disclosure"
+      ]
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "county": "Park County",
+      "fips": "56029",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Park County 2025 Development Standards and Regulations (effective October 1, 2025) (Park County 2025 Development Standards and Regulations (100 ft from perennial streams and lakes is a special site plan standard only in listed local planning areas, to the fullest practical extent; no countywide numeric stream setback))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Park County 2025 Development Standards and Regulations (effective October 1, 2025). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams and lakes (listed local planning areas, site plans)",
+          "distanceFt": "100",
+          "notes": "Source: Park County 2025 Development Standards and Regulations (effective October 1, 2025). Maintained to the fullest practical extent. Drawn on report maps: 0 ft (planning-area standard disclosed)"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Park County 2025 Development Standards and Regulations (effective October 1, 2025). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Park County 2025 Development Standards and Regulations (effective October 1, 2025))"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Park County 2025 Development Standards and Regulations (effective October 1, 2025))"
+        },
+        {
+          "category": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Park County 2025 Development Standards and Regulations (effective October 1, 2025))"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Park County 2025 Development Standards and Regulations (effective October 1, 2025))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Park County, Wyoming: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Park County 2025 Development Standards and Regulations (100 ft from perennial streams and lakes is a special site plan standard only in listed local planning areas, to the fullest practical extent; no countywide numeric stream setback).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Park County 2025 Development Standards and Regulations (effective October 1, 2025)",
+          "url": "https://publicinput.com/Customer/File/Full/ccba9fbf-150b-474a-96e7-18e553ce741f",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/wy/park",
+      "statewide_overlays_checked": [
+        "Wyoming State Engineer's Office water rights and points of diversion (not checked: no public statewide REST layer verified)",
+        "Conservation easements and public-land adjacency (WGFD easements; USFS/BLM/State of Wyoming surface management)",
+        "Wyoming Game and Fish Department wildlife overlays (Greater Sage-Grouse Core Areas Version 5 and mule deer, elk and pronghorn crucial range)",
+        "Wildland-urban interface, USFS Wildland-Urban Interface 2020 (interface and intermix)",
+        "Clean Water Act Section 404 and Wyoming DEQ Section 401 water quality disclosure"
+      ]
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "county": "Platte County",
+      "fips": "56031",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Platte County Land Use Rules and Regulations (approved by the Platte County Commissioners on October 7, 2026) (Platte County Land Use Rules and Regulations (approved October 7, 2026) (building setbacks are yard setbacks from public rights-of-way and lot lines; no countywide adopted numeric stream, riparian or wetland setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Platte County Land Use Rules and Regulations (approved by the Platte County Commissioners on October 7, 2026). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Platte County Land Use Rules and Regulations (approved by the Platte County Commissioners on October 7, 2026). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Platte County Land Use Rules and Regulations (approved by the Platte County Commissioners on October 7, 2026). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Platte County Land Use Rules and Regulations (approved by the Platte County Commissioners on October 7, 2026))"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Platte County Land Use Rules and Regulations (approved by the Platte County Commissioners on October 7, 2026))"
+        },
+        {
+          "category": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Platte County Land Use Rules and Regulations (approved by the Platte County Commissioners on October 7, 2026))"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Platte County Land Use Rules and Regulations (approved by the Platte County Commissioners on October 7, 2026))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Platte County, Wyoming: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Platte County Land Use Rules and Regulations (approved October 7, 2026) (building setbacks are yard setbacks from public rights-of-way and lot lines; no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Platte County Land Use Rules and Regulations (approved by the Platte County Commissioners on October 7, 2026)",
+          "url": "https://www.plattecountywyoming.com/media/Planning%20%26%20Zoning/Updated%20Rules%20and%20Regulations%2010072026.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/wy/platte",
+      "statewide_overlays_checked": [
+        "Wyoming State Engineer's Office water rights and points of diversion (not checked: no public statewide REST layer verified)",
+        "Conservation easements and public-land adjacency (WGFD easements; USFS/BLM/State of Wyoming surface management)",
+        "Wyoming Game and Fish Department wildlife overlays (Greater Sage-Grouse Core Areas Version 5 and mule deer, elk and pronghorn crucial range)",
+        "Wildland-urban interface, USFS Wildland-Urban Interface 2020 (interface and intermix)",
+        "Clean Water Act Section 404 and Wyoming DEQ Section 401 water quality disclosure"
+      ]
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "county": "Sheridan County",
+      "fips": "56033",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Sheridan County Rules and Regulations Governing Zoning (recorded as approved October 19, 2021), Section 23 Development Standards, Stream Protection (Sheridan County Rules and Regulations Governing Zoning, Section 23.B Stream Protection (Class 1 waters 200 ft; Class 2 waters 100 ft; Class 3 waters 50 ft, measured from the ordinary high water mark or defined stream bank; applies to buildable lots legally established after November 5, 2010; width depends on the Wyoming DEQ surface water classification, so no single width is drawn))",
+      "buffer_details": [
+        {
+          "category": "Class 1 waters (Wyoming DEQ Surface Water Classification List)",
+          "distanceFt": "200",
+          "notes": "Source: Sheridan County Rules and Regulations Governing Zoning (recorded as approved October 19, 2021), Section 23 Development Standards, Stream Protection. Setback. Drawn on report maps: 0 ft (class not mapped)"
+        },
+        {
+          "category": "Class 2 waters (Wyoming DEQ Surface Water Classification List)",
+          "distanceFt": "100",
+          "notes": "Source: Sheridan County Rules and Regulations Governing Zoning (recorded as approved October 19, 2021), Section 23 Development Standards, Stream Protection. Setback. Drawn on report maps: 0 ft (class not mapped)"
+        },
+        {
+          "category": "Class 3 waters (Wyoming DEQ Surface Water Classification List)",
+          "distanceFt": "50",
+          "notes": "Source: Sheridan County Rules and Regulations Governing Zoning (recorded as approved October 19, 2021), Section 23 Development Standards, Stream Protection. Setback. Drawn on report maps: 0 ft (class not mapped)"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Sheridan County Rules and Regulations Governing Zoning (recorded as approved October 19, 2021), Section 23 Development Standards, Stream Protection)"
+        },
+        {
+          "category": "Class 1 waters 200 ft; Class 2 waters 100 ft; Class 3 waters 50 ft (class not mapped; drawn at 0 ft)",
+          "distanceFt": "Class 1 waters 200 ft; Class 2 waters 100 ft; Class 3 waters 50 ft (class not mapped; drawn at 0 ft)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Sheridan County Rules and Regulations Governing Zoning (recorded as approved October 19, 2021), Section 23 Development Standards, Stream Protection)"
+        },
+        {
+          "category": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Sheridan County Rules and Regulations Governing Zoning (recorded as approved October 19, 2021), Section 23 Development Standards, Stream Protection)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Sheridan County Rules and Regulations Governing Zoning (recorded as approved October 19, 2021), Section 23 Development Standards, Stream Protection)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Sheridan County, Wyoming: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Sheridan County Rules and Regulations Governing Zoning, Section 23.B Stream Protection (Class 1 waters 200 ft; Class 2 waters 100 ft; Class 3 waters 50 ft, measured from the ordinary high water mark or defined stream bank; applies to buildable lots legally established after November 5, 2010; width depends on the Wyoming DEQ surface water classification, so no single width is drawn).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Sheridan County Rules and Regulations Governing Zoning (recorded as approved October 19, 2021), Section 23 Development Standards, Stream Protection",
+          "url": "https://cms2.revize.com/revize/sheridan/Document%20Center/Departments/Public%20Works%27/Building%20In%20the%20County/Excerpt%20of%20092222%20R&Rs%20for%20Conservation%20Design%20Subdivisions.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/wy/sheridan",
+      "statewide_overlays_checked": [
+        "Wyoming State Engineer's Office water rights and points of diversion (not checked: no public statewide REST layer verified)",
+        "Conservation easements and public-land adjacency (WGFD easements; USFS/BLM/State of Wyoming surface management)",
+        "Wyoming Game and Fish Department wildlife overlays (Greater Sage-Grouse Core Areas Version 5 and mule deer, elk and pronghorn crucial range)",
+        "Wildland-urban interface, USFS Wildland-Urban Interface 2020 (interface and intermix)",
+        "Clean Water Act Section 404 and Wyoming DEQ Section 401 water quality disclosure"
+      ]
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "county": "Sublette County",
+      "fips": "56035",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Sublette County Zoning and Development Regulations (adopted December 18, 1978, last amended July 6, 2021, Resolution No. 21-100417B) (Sublette County Zoning and Development Regulations (last amended July 6, 2021), Section 4 Setback Requirements (zoning district setbacks are measured from lot boundary lines and road easements; the 300 ft setback from streams and water bodies applies only to special event sites; no countywide numeric stream, riparian or wetland setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Sublette County Zoning and Development Regulations (adopted December 18, 1978, last amended July 6, 2021, Resolution No. 21-100417B). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Sublette County Zoning and Development Regulations (adopted December 18, 1978, last amended July 6, 2021, Resolution No. 21-100417B). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Sublette County Zoning and Development Regulations (adopted December 18, 1978, last amended July 6, 2021, Resolution No. 21-100417B). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Sublette County Zoning and Development Regulations (adopted December 18, 1978, last amended July 6, 2021, Resolution No. 21-100417B))"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Sublette County Zoning and Development Regulations (adopted December 18, 1978, last amended July 6, 2021, Resolution No. 21-100417B))"
+        },
+        {
+          "category": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Sublette County Zoning and Development Regulations (adopted December 18, 1978, last amended July 6, 2021, Resolution No. 21-100417B))"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Sublette County Zoning and Development Regulations (adopted December 18, 1978, last amended July 6, 2021, Resolution No. 21-100417B))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Sublette County, Wyoming: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Sublette County Zoning and Development Regulations (last amended July 6, 2021), Section 4 Setback Requirements (zoning district setbacks are measured from lot boundary lines and road easements; the 300 ft setback from streams and water bodies applies only to special event sites; no countywide numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Sublette County Zoning and Development Regulations (adopted December 18, 1978, last amended July 6, 2021, Resolution No. 21-100417B)",
+          "url": "https://sublettecountywy.gov/DocumentCenter/View/4839/Current-Zoning-and-Development-Regulations-2021",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/wy/sublette",
+      "statewide_overlays_checked": [
+        "Wyoming State Engineer's Office water rights and points of diversion (not checked: no public statewide REST layer verified)",
+        "Conservation easements and public-land adjacency (WGFD easements; USFS/BLM/State of Wyoming surface management)",
+        "Wyoming Game and Fish Department wildlife overlays (Greater Sage-Grouse Core Areas Version 5 and mule deer, elk and pronghorn crucial range)",
+        "Wildland-urban interface, USFS Wildland-Urban Interface 2020 (interface and intermix)",
+        "Clean Water Act Section 404 and Wyoming DEQ Section 401 water quality disclosure"
+      ]
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "county": "Sweetwater County",
+      "fips": "56037",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Sweetwater County 2015 Zoning Resolution (amended as of December 15, 2026) and Subdivision Regulations (Sweetwater County 2015 Zoning Resolution (no countywide adopted numeric stream or riparian setback for general development verified; a one-half mile separation applies only to commercial water treatment and disposal facilities))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Sweetwater County 2015 Zoning Resolution (amended as of December 15, 2026) and Subdivision Regulations. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Sweetwater County 2015 Zoning Resolution (amended as of December 15, 2026) and Subdivision Regulations. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Sweetwater County 2015 Zoning Resolution (amended as of December 15, 2026) and Subdivision Regulations. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Sweetwater County 2015 Zoning Resolution (amended as of December 15, 2026) and Subdivision Regulations)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Sweetwater County 2015 Zoning Resolution (amended as of December 15, 2026) and Subdivision Regulations)"
+        },
+        {
+          "category": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Sweetwater County 2015 Zoning Resolution (amended as of December 15, 2026) and Subdivision Regulations)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Sweetwater County 2015 Zoning Resolution (amended as of December 15, 2026) and Subdivision Regulations)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Sweetwater County, Wyoming: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Sweetwater County 2015 Zoning Resolution (no countywide adopted numeric stream or riparian setback for general development verified; a one-half mile separation applies only to commercial water treatment and disposal facilities).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Sweetwater County 2015 Zoning Resolution (amended as of December 15, 2026) and Subdivision Regulations",
+          "url": "https://www.sweetwatercountywy.gov/departments/land_use/development_codes.php",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/wy/sweetwater",
+      "statewide_overlays_checked": [
+        "Wyoming State Engineer's Office water rights and points of diversion (not checked: no public statewide REST layer verified)",
+        "Conservation easements and public-land adjacency (WGFD easements; USFS/BLM/State of Wyoming surface management)",
+        "Wyoming Game and Fish Department wildlife overlays (Greater Sage-Grouse Core Areas Version 5 and mule deer, elk and pronghorn crucial range)",
+        "Wildland-urban interface, USFS Wildland-Urban Interface 2020 (interface and intermix)",
+        "Clean Water Act Section 404 and Wyoming DEQ Section 401 water quality disclosure"
+      ]
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "county": "Teton County",
+      "fips": "56039",
+      "fish_or_perennial_buffer": "100 to 150",
+      "nonfish_or_intermittent_buffer": "100",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Teton County Land Development Regulations Section 5.1.1, Waterbody and Wetland Protection Standards (5/1/25) (Teton County Land Development Regulations Section 5.1.1 (rivers 150 ft; perennial streams 100 ft; intermittent streams 100 ft; ephemeral streams 30 ft; wetlands 50 ft; natural lakes and ponds 100 ft; irrigation ditches 15 ft))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "150",
+          "notes": "Source: Teton County Land Development Regulations Section 5.1.1, Waterbody and Wetland Protection Standards (5/1/25). From the Snake, Gros Ventre, Hoback and Buffalo Fork rivers"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "100",
+          "notes": "Source: Teton County Land Development Regulations Section 5.1.1, Waterbody and Wetland Protection Standards (5/1/25). From perennial streams"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "100 ft from intermittent streams; ephemeral streams 30 ft (drawn at 100 ft where grouped)",
+          "notes": "Source: Teton County Land Development Regulations Section 5.1.1, Waterbody and Wetland Protection Standards (5/1/25). Drawn on report maps: 100 ft"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Teton County Land Development Regulations Section 5.1.1, Waterbody and Wetland Protection Standards (5/1/25))"
+        },
+        {
+          "category": "150 ft rivers; 100 ft perennial and intermittent streams; 30 ft ephemeral streams",
+          "distanceFt": "150 ft rivers; 100 ft perennial and intermittent streams; 30 ft ephemeral streams",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Teton County Land Development Regulations Section 5.1.1, Waterbody and Wetland Protection Standards (5/1/25))"
+        },
+        {
+          "category": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Teton County Land Development Regulations Section 5.1.1, Waterbody and Wetland Protection Standards (5/1/25))"
+        },
+        {
+          "category": "50 ft wetland setback (drawn)",
+          "distanceFt": "50",
+          "notes": "Wetland setback (drawn. Source: Stream, Riparian & Wetland Screening Widths (Teton County Land Development Regulations Section 5.1.1, Waterbody and Wetland Protection Standards (5/1/25))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Teton County, Wyoming: stream / riparian buffer 100 to 150 ft (fish or perennial), 100 ft (intermittent or other); code basis Teton County Land Development Regulations Section 5.1.1 (rivers 150 ft; perennial streams 100 ft; intermittent streams 100 ft; ephemeral streams 30 ft; wetlands 50 ft; natural lakes and ponds 100 ft; irrigation ditches 15 ft).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Teton County Land Development Regulations Section 5.1.1, Waterbody and Wetland Protection Standards (5/1/25)",
+          "url": "https://www.tetoncountywy.gov/DocumentCenter/View/39569/LDR-Section-511-Waterbody-and-Wetland-Buffers-5125",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/wy/teton",
+      "statewide_overlays_checked": [
+        "Wyoming State Engineer's Office water rights and points of diversion (not checked: no public statewide REST layer verified)",
+        "Conservation easements and public-land adjacency (WGFD easements; USFS/BLM/State of Wyoming surface management)",
+        "Wyoming Game and Fish Department wildlife overlays (Greater Sage-Grouse Core Areas Version 5 and mule deer, elk and pronghorn crucial range)",
+        "Wildland-urban interface, USFS Wildland-Urban Interface 2020 (interface and intermix)",
+        "Clean Water Act Section 404 and Wyoming DEQ Section 401 water quality disclosure"
+      ]
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "county": "Uinta County",
+      "fips": "56041",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Uinta County Land Use Plan (2023, Resolution 23-02) and Resolution for Subdivision of Land (Uinta County Land Use Plan, 2023 (flood hazard overlay along major streams; no countywide adopted numeric stream, riparian or wetland setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Uinta County Land Use Plan (2023, Resolution 23-02) and Resolution for Subdivision of Land. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Uinta County Land Use Plan (2023, Resolution 23-02) and Resolution for Subdivision of Land. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Uinta County Land Use Plan (2023, Resolution 23-02) and Resolution for Subdivision of Land. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Uinta County Land Use Plan (2023, Resolution 23-02) and Resolution for Subdivision of Land)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Uinta County Land Use Plan (2023, Resolution 23-02) and Resolution for Subdivision of Land)"
+        },
+        {
+          "category": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Uinta County Land Use Plan (2023, Resolution 23-02) and Resolution for Subdivision of Land)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Uinta County Land Use Plan (2023, Resolution 23-02) and Resolution for Subdivision of Land)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Uinta County, Wyoming: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Uinta County Land Use Plan, 2023 (flood hazard overlay along major streams; no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Uinta County Land Use Plan (2023, Resolution 23-02) and Resolution for Subdivision of Land",
+          "url": "https://www.uintacountywy.gov/DocumentCenter/View/608/Uinta-County-Land-Use-Resolution-2023",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/wy/uinta",
+      "statewide_overlays_checked": [
+        "Wyoming State Engineer's Office water rights and points of diversion (not checked: no public statewide REST layer verified)",
+        "Conservation easements and public-land adjacency (WGFD easements; USFS/BLM/State of Wyoming surface management)",
+        "Wyoming Game and Fish Department wildlife overlays (Greater Sage-Grouse Core Areas Version 5 and mule deer, elk and pronghorn crucial range)",
+        "Wildland-urban interface, USFS Wildland-Urban Interface 2020 (interface and intermix)",
+        "Clean Water Act Section 404 and Wyoming DEQ Section 401 water quality disclosure"
+      ]
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "county": "Washakie County",
+      "fips": "56043",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Washakie County Subdivision and Development Regulations (effective January 1, 2024) (Washakie County Subdivision and Development Regulations (effective January 1, 2024) (subdivision design standard: perennial streams and wetlands shall be left in their natural state protected by placement in lots where development is prohibited; no numeric width is stated and no countywide adopted numeric stream, riparian or wetland setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Washakie County Subdivision and Development Regulations (effective January 1, 2024). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Washakie County Subdivision and Development Regulations (effective January 1, 2024). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Washakie County Subdivision and Development Regulations (effective January 1, 2024). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Washakie County Subdivision and Development Regulations (effective January 1, 2024))"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Washakie County Subdivision and Development Regulations (effective January 1, 2024))"
+        },
+        {
+          "category": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Washakie County Subdivision and Development Regulations (effective January 1, 2024))"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Washakie County Subdivision and Development Regulations (effective January 1, 2024))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Washakie County, Wyoming: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Washakie County Subdivision and Development Regulations (effective January 1, 2024) (subdivision design standard: perennial streams and wetlands shall be left in their natural state protected by placement in lots where development is prohibited; no numeric width is stated and no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Washakie County Subdivision and Development Regulations (effective January 1, 2024)",
+          "url": "https://www.washakiecountywy.gov/DocumentCenter/View/301/Washakie-County-Subdivision-and-Development-Regulations",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/wy/washakie",
+      "statewide_overlays_checked": [
+        "Wyoming State Engineer's Office water rights and points of diversion (not checked: no public statewide REST layer verified)",
+        "Conservation easements and public-land adjacency (WGFD easements; USFS/BLM/State of Wyoming surface management)",
+        "Wyoming Game and Fish Department wildlife overlays (Greater Sage-Grouse Core Areas Version 5 and mule deer, elk and pronghorn crucial range)",
+        "Wildland-urban interface, USFS Wildland-Urban Interface 2020 (interface and intermix)",
+        "Clean Water Act Section 404 and Wyoming DEQ Section 401 water quality disclosure"
+      ]
+    },
+    {
+      "state": "WY",
+      "state_name": "Wyoming",
+      "county": "Weston County",
+      "fips": "56045",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Weston County Subdivision Rules and Regulations (adopted July 17, 2012, Resolution #12-09) (Weston County Subdivision Rules and Regulations (adopted July 17, 2012, Resolution #12-09) (planned unit development open space provisions list perennial streams and rivers among primary open space areas; storm water plans may show proposed stream buffer limits; no countywide adopted numeric stream, riparian or wetland setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Weston County Subdivision Rules and Regulations (adopted July 17, 2012, Resolution #12-09). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Weston County Subdivision Rules and Regulations (adopted July 17, 2012, Resolution #12-09). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Weston County Subdivision Rules and Regulations (adopted July 17, 2012, Resolution #12-09). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Weston County Subdivision Rules and Regulations (adopted July 17, 2012, Resolution #12-09))"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Weston County Subdivision Rules and Regulations (adopted July 17, 2012, Resolution #12-09))"
+        },
+        {
+          "category": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "distanceFt": "Section 404, Wyoming DEQ Section 401 and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Weston County Subdivision Rules and Regulations (adopted July 17, 2012, Resolution #12-09))"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Weston County Subdivision Rules and Regulations (adopted July 17, 2012, Resolution #12-09))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Weston County, Wyoming: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Weston County Subdivision Rules and Regulations (adopted July 17, 2012, Resolution #12-09) (planned unit development open space provisions list perennial streams and rivers among primary open space areas; storm water plans may show proposed stream buffer limits; no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Weston County Subdivision Rules and Regulations (adopted July 17, 2012, Resolution #12-09)",
+          "url": "https://www.westongov.com/wp-content/uploads/2019/05/Subdivision_Rules_Regs_7-17-12.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/wy/weston",
+      "statewide_overlays_checked": [
+        "Wyoming State Engineer's Office water rights and points of diversion (not checked: no public statewide REST layer verified)",
+        "Conservation easements and public-land adjacency (WGFD easements; USFS/BLM/State of Wyoming surface management)",
+        "Wyoming Game and Fish Department wildlife overlays (Greater Sage-Grouse Core Areas Version 5 and mule deer, elk and pronghorn crucial range)",
+        "Wildland-urban interface, USFS Wildland-Urban Interface 2020 (interface and intermix)",
+        "Clean Water Act Section 404 and Wyoming DEQ Section 401 water quality disclosure"
+      ]
     }
   ]
 }

@@ -9,7 +9,7 @@ meta, recs = d["metadata"], d["counties"]
 SITE = "https://thirdharvest.farm"
 
 src = {}
-for f in ["washington_counties.csv", "oregon_counties.csv", "california_counties.csv", "idaho_counties.csv", "montana_counties.csv", "utah_counties.csv"]:
+for f in ["washington_counties.csv", "oregon_counties.csv", "california_counties.csv", "idaho_counties.csv", "montana_counties.csv", "utah_counties.csv", "wyoming_counties.csv"]:
     for r in csv.DictReader(open(os.path.join(OUT, "data", f))):
         src[(r["state"], r["county"])] = r["primary_code_source"]
 
@@ -37,18 +37,18 @@ def citation(c):
         return cell(s)
     return cell(c.get("code_basis"))
 
-STATES = [("WA", "Washington", 39), ("OR", "Oregon", 36), ("CA", "California", 58), ("ID", "Idaho", 44), ("MT", "Montana", 56), ("UT", "Utah", 29)]
+STATES = [("WA", "Washington", 39), ("OR", "Oregon", 36), ("CA", "California", 58), ("ID", "Idaho", 44), ("MT", "Montana", 56), ("UT", "Utah", 29), ("WY", "Wyoming", 23)]
 L = []
 L.append("# 2027 West Coast Stream Buffer Index")
 L.append("")
-L.append("Adopted stream buffer and riparian setback widths for **all 262 counties of Washington, Oregon, California, Idaho, Montana and Utah** (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29), with the county code each width comes from. Published by [Third Harvest Inc.](" + SITE + ") as part of the [West Coast Critical Areas and Stream Buffer Index](README.md) open dataset (CC BY 4.0).")
+L.append("Adopted stream buffer and riparian setback widths for **all 285 counties of Washington, Oregon, California, Idaho, Montana, Utah and Wyoming** (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23), with the county code each width comes from. Published by [Third Harvest Inc.](" + SITE + ") as part of the [West Coast Critical Areas and Stream Buffer Index](README.md) open dataset (CC BY 4.0).")
 L.append("")
 L.append("Dataset generated " + meta["generated"] + ". County records were last reviewed between " + min(c["last_reviewed"] for c in recs) + " and " + max(c["last_reviewed"] for c in recs) + ".")
 L.append("")
 L.append("## How to read this index")
 L.append("")
-L.append("- **Fish or perennial stream**: Washington Type F streams; Oregon, California, Idaho, Montana and Utah fish-bearing or perennial streams.")
-L.append("- **Non-fish or intermittent stream**: Washington Type N streams; Oregon, California, Idaho, Montana and Utah intermittent or other streams.")
+L.append("- **Fish or perennial stream**: Washington Type F streams; Oregon, California, Idaho, Montana, Utah and Wyoming fish-bearing or perennial streams.")
+L.append("- **Non-fish or intermittent stream**: Washington Type N streams; Oregon, California, Idaho, Montana, Utah and Wyoming intermittent or other streams.")
 L.append("- Widths are in feet unless the value says otherwise (for example, Kittitas County, Washington uses one site-potential tree height, SPTH, with a minimum).")
 L.append("- **Site-specific** means the county sets the buffer case by case. **No adopted numeric width** means the county code reviewed does not set one countywide number; narrower or area-specific rules may still apply and are listed in each county's buffer details in the JSON file and on its county page.")
 L.append("- Ranges such as \"50 to 150\" are the range recorded in the adopted code, which can vary by stream size, zoning, land use intensity or shoreline designation.")
@@ -79,6 +79,7 @@ notes = {
  "CA": "California has no single statewide county stream buffer standard, so county rules vary widely and many county codes set no countywide numeric width. California reports also check four statewide overlay layers: Alquist-Priolo Earthquake Fault Zones, the California Coastal Zone, CAL FIRE Fire Hazard Severity Zones, and Seismic Hazard Zones.",
  "MT": "Montana has no statewide critical areas statute. Each Montana county entry is read from that county's adopted subdivision, zoning or development rules. Where no countywide numeric stream or riparian setback was verified, the county code band is drawn at 0 ft and the record says so. The Montana Natural Streambed and Land Preservation Act (310 Law), the Streamside Management Zone Law, the Lakeshore Protection Act and floodplain rules may also apply. Montana reports also check four statewide overlay layers: Montana DNRC Water Rights and Points of Diversion, Conservation Easements and Public-Land Adjacency (USFS/BLM/State Trust), Montana FWP Wildlife/Habitat Overlays (Sage-Grouse core areas and big-game winter range), and Montana DNRC Wildfire Risk / WUI.",
  "UT": "Utah has no single statewide county stream setback. Each Utah county entry is read from that county's adopted sensitive lands, zoning, land use or development rules. Where no countywide numeric stream or riparian setback was verified, the county code band is drawn at 0 ft and the record says so; overlay, district, shoreline or use-specific setbacks are disclosed in each county's buffer details. The Utah stream channel alteration permit requirement (Utah Code 73-3-29 and Utah Administrative Code R655-13) and FEMA NFIP floodplain rules may also apply. Utah reports also check statewide overlay layers for Utah Division of Water Rights water rights and points of diversion, conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust), Utah Division of Wildlife Resources sage-grouse and big-game habitat, and Utah Division of Forestry, Fire and State Lands wildfire risk / WUI.",
+ "WY": "Wyoming has no statewide county stream setback requirement. Each Wyoming county entry is read from that county's adopted subdivision, zoning, land use or development rules. Where no countywide numeric stream or riparian setback was verified, the county code band is drawn at 0 ft and the record says so; use-specific, district or case-by-case setbacks are disclosed in each county's buffer details. Clean Water Act Section 404 authorization, Wyoming Department of Environmental Quality Section 401 water quality certification, Wyoming State Engineer's Office water rights administration and FEMA NFIP floodplain rules may also apply. Wyoming reports also check statewide overlay layers for Wyoming State Engineer's Office water rights disclosure, conservation easements and public-land adjacency, Wyoming Game and Fish Department sage-grouse core areas and crucial big-game range, and wildland-urban interface.",
  "ID": "Idaho has no single statewide county stream setback. Each Idaho county entry is read from that county's adopted code. Where no countywide numeric stream or riparian setback was verified, the county code band is drawn at 0 ft and the record says so. Idaho Stream Channel Protection Act and Idaho Forest Practices Act stream protection zones may also apply.",
 }
 
@@ -109,14 +110,14 @@ for st, name, total in STATES:
 
 L.append("## Data files")
 L.append("")
-L.append("- [data/west_coast_critical_areas_index.json](data/west_coast_critical_areas_index.json): all 262 counties with buffer details, sources and dates")
+L.append("- [data/west_coast_critical_areas_index.json](data/west_coast_critical_areas_index.json): all 285 counties with buffer details, sources and dates")
 L.append("- [data/west_coast_critical_areas_index.csv](data/west_coast_critical_areas_index.csv): one row per county")
-L.append("- State files: [Washington](data/washington_counties.csv), [Oregon](data/oregon_counties.csv), [California](data/california_counties.csv), [Idaho](data/idaho_counties.csv), [Montana](data/montana_counties.csv), [Utah](data/utah_counties.csv)")
+L.append("- State files: [Washington](data/washington_counties.csv), [Oregon](data/oregon_counties.csv), [California](data/california_counties.csv), [Idaho](data/idaho_counties.csv), [Montana](data/montana_counties.csv), [Utah](data/utah_counties.csv), [Wyoming](data/wyoming_counties.csv)")
 L.append("- Free county pages and state guides: [" + SITE + "/criticalareas/explorer](" + SITE + "/criticalareas/explorer)")
 L.append("")
 L.append("## How to cite")
 L.append("")
-L.append("Third Harvest Inc. (2026). *2027 West Coast Stream Buffer Index: adopted stream buffer and riparian setback widths for 262 counties in Washington, Oregon, California, Idaho, Montana and Utah.* West Coast Critical Areas and Stream Buffer Index. " + SITE)
+L.append("Third Harvest Inc. (2026). *2027 West Coast Stream Buffer Index: adopted stream buffer and riparian setback widths for 285 counties in Washington, Oregon, California, Idaho, Montana, Utah and Wyoming.* West Coast Critical Areas and Stream Buffer Index. " + SITE)
 L.append("")
 L.append("## Notes")
 L.append("")
