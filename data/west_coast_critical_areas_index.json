@@ -17,10 +17,11 @@
       "Hawaii": 5,
       "Alaska": 30,
       "New Mexico": 33,
-      "Delaware": 3
+      "Delaware": 3,
+      "Rhode Island": 5
     },
-    "total_counties": 388,
-    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 388 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5, Alaska 30 of 30, New Mexico 33 of 33, Delaware 3 of 3).",
+    "total_counties": 393,
+    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 393 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5, Alaska 30 of 30, New Mexico 33 of 33, Delaware 3 of 3, Rhode Island 5 of 5).",
     "slogan": "Good land. Real value. Shared future.",
     "license": "CC BY 4.0",
     "note": "Advisory only. Buffer widths summarize each county's adopted code as reviewed on the date shown. Proposed changes are labeled in buffer_details. Not a legal determination."
@@ -17927,6 +17928,371 @@
         }
       ],
       "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/or/yamhill"
+    },
+    {
+      "state": "RI",
+      "state_name": "Rhode Island",
+      "county": "Bristol County",
+      "fips": "44001",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "RIDEM Freshwater Wetlands Rules, 250-RICR-150-15-3, and RI CRMC Coastal Resources Management Program, 650-RICR-20-00-1 (RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and freshwater wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RIDEM Freshwater Wetlands Rules, 250-RICR-150-15-3, and RI CRMC Coastal Resources Management Program, 650-RICR-20-00-1. Rule: RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RIDEM Freshwater Wetlands Rules, 250-RICR-150-15-3, and RI CRMC Coastal Resources Management Program, 650-RICR-20-00-1. Rule: RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RIDEM Freshwater Wetlands Rules, 250-RICR-150-15-3, and RI CRMC Coastal Resources Management Program, 650-RICR-20-00-1. Rule: RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line"
+        },
+        {
+          "category": "Statewide rules",
+          "distanceFt": "Freshwater wetland, stream and coastal rules",
+          "notes": "Source: Freshwater Wetland, Stream and Coastal Buffer Screening Widths (RIDEM 250-RICR-150-15-3 and CRMC 650-RICR-20-00-1)"
+        },
+        {
+          "category": "RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line",
+          "distanceFt": "RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line",
+          "notes": "Source: Freshwater Wetland, Stream and Coastal Buffer Screening Widths (RIDEM 250-RICR-150-15-3 and CRMC 650-RICR-20-00-1)"
+        },
+        {
+          "category": "RIDEM freshwater wetlands permits, CRMC assent, municipal zoning and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "RIDEM freshwater wetlands permits, CRMC assent, municipal zoning and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Freshwater Wetland, Stream and Coastal Buffer Screening Widths (RIDEM 250-RICR-150-15-3 and CRMC 650-RICR-20-00-1)"
+        },
+        {
+          "category": "No single statewide numeric width drawn (not drawn)",
+          "distanceFt": "Buffer widths depend on the RIDEM buffer region and resource type, and on CRMC lot size and water type; those widths are disclosed and no wetland band is drawn.",
+          "notes": "Source: Freshwater Wetland, Stream and Coastal Buffer Screening Widths (RIDEM 250-RICR-150-15-3 and CRMC 650-RICR-20-00-1)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Bristol County, Rhode Island: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "RIDEM Freshwater Wetlands Rules, 250-RICR-150-15-3",
+          "url": "https://rules.sos.ri.gov/regulations/part/250-150-15-3",
+          "kind": "code"
+        },
+        {
+          "label": "RI CRMC Coastal Resources Management Program, 650-RICR-20-00-1",
+          "url": "https://rules.sos.ri.gov/regulations/part/650-20-00-1",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ri/bristol",
+      "statewide_overlays_checked": [
+        "RIGIS statewide Tax Parcels (RIDEM Tax Parcels)",
+        "RIGIS wetlands and RIGIS National Wetlands Inventory 2014",
+        "RIGIS rivers and streams and RIGIS statewide flood hazard areas (DFIRM 2022)",
+        "RIGIS CRMC water use categories (coastal water types)",
+        "RIGIS state and local conservation lands, RIGIS Natural Heritage Areas, and USFWS critical habitat"
+      ]
+    },
+    {
+      "state": "RI",
+      "state_name": "Rhode Island",
+      "county": "Kent County",
+      "fips": "44003",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "RIDEM Freshwater Wetlands Rules, 250-RICR-150-15-3, and RI CRMC Coastal Resources Management Program, 650-RICR-20-00-1 (RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and freshwater wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RIDEM Freshwater Wetlands Rules, 250-RICR-150-15-3, and RI CRMC Coastal Resources Management Program, 650-RICR-20-00-1. Rule: RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RIDEM Freshwater Wetlands Rules, 250-RICR-150-15-3, and RI CRMC Coastal Resources Management Program, 650-RICR-20-00-1. Rule: RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RIDEM Freshwater Wetlands Rules, 250-RICR-150-15-3, and RI CRMC Coastal Resources Management Program, 650-RICR-20-00-1. Rule: RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line"
+        },
+        {
+          "category": "Statewide rules",
+          "distanceFt": "Freshwater wetland, stream and coastal rules",
+          "notes": "Source: Freshwater Wetland, Stream and Coastal Buffer Screening Widths (RIDEM 250-RICR-150-15-3 and CRMC 650-RICR-20-00-1)"
+        },
+        {
+          "category": "RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line",
+          "distanceFt": "RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line",
+          "notes": "Source: Freshwater Wetland, Stream and Coastal Buffer Screening Widths (RIDEM 250-RICR-150-15-3 and CRMC 650-RICR-20-00-1)"
+        },
+        {
+          "category": "RIDEM freshwater wetlands permits, CRMC assent, municipal zoning and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "RIDEM freshwater wetlands permits, CRMC assent, municipal zoning and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Freshwater Wetland, Stream and Coastal Buffer Screening Widths (RIDEM 250-RICR-150-15-3 and CRMC 650-RICR-20-00-1)"
+        },
+        {
+          "category": "No single statewide numeric width drawn (not drawn)",
+          "distanceFt": "Buffer widths depend on the RIDEM buffer region and resource type, and on CRMC lot size and water type; those widths are disclosed and no wetland band is drawn.",
+          "notes": "Source: Freshwater Wetland, Stream and Coastal Buffer Screening Widths (RIDEM 250-RICR-150-15-3 and CRMC 650-RICR-20-00-1)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Kent County, Rhode Island: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "RIDEM Freshwater Wetlands Rules, 250-RICR-150-15-3",
+          "url": "https://rules.sos.ri.gov/regulations/part/250-150-15-3",
+          "kind": "code"
+        },
+        {
+          "label": "RI CRMC Coastal Resources Management Program, 650-RICR-20-00-1",
+          "url": "https://rules.sos.ri.gov/regulations/part/650-20-00-1",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ri/kent",
+      "statewide_overlays_checked": [
+        "RIGIS statewide Tax Parcels (RIDEM Tax Parcels)",
+        "RIGIS wetlands and RIGIS National Wetlands Inventory 2014",
+        "RIGIS rivers and streams and RIGIS statewide flood hazard areas (DFIRM 2022)",
+        "RIGIS CRMC water use categories (coastal water types)",
+        "RIGIS state and local conservation lands, RIGIS Natural Heritage Areas, and USFWS critical habitat"
+      ]
+    },
+    {
+      "state": "RI",
+      "state_name": "Rhode Island",
+      "county": "Newport County",
+      "fips": "44005",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "RIDEM Freshwater Wetlands Rules, 250-RICR-150-15-3, and RI CRMC Coastal Resources Management Program, 650-RICR-20-00-1 (RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and freshwater wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RIDEM Freshwater Wetlands Rules, 250-RICR-150-15-3, and RI CRMC Coastal Resources Management Program, 650-RICR-20-00-1. Rule: RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RIDEM Freshwater Wetlands Rules, 250-RICR-150-15-3, and RI CRMC Coastal Resources Management Program, 650-RICR-20-00-1. Rule: RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RIDEM Freshwater Wetlands Rules, 250-RICR-150-15-3, and RI CRMC Coastal Resources Management Program, 650-RICR-20-00-1. Rule: RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line"
+        },
+        {
+          "category": "Statewide rules",
+          "distanceFt": "Freshwater wetland, stream and coastal rules",
+          "notes": "Source: Freshwater Wetland, Stream and Coastal Buffer Screening Widths (RIDEM 250-RICR-150-15-3 and CRMC 650-RICR-20-00-1)"
+        },
+        {
+          "category": "RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line",
+          "distanceFt": "RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line",
+          "notes": "Source: Freshwater Wetland, Stream and Coastal Buffer Screening Widths (RIDEM 250-RICR-150-15-3 and CRMC 650-RICR-20-00-1)"
+        },
+        {
+          "category": "RIDEM freshwater wetlands permits, CRMC assent, municipal zoning and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "RIDEM freshwater wetlands permits, CRMC assent, municipal zoning and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Freshwater Wetland, Stream and Coastal Buffer Screening Widths (RIDEM 250-RICR-150-15-3 and CRMC 650-RICR-20-00-1)"
+        },
+        {
+          "category": "No single statewide numeric width drawn (not drawn)",
+          "distanceFt": "Buffer widths depend on the RIDEM buffer region and resource type, and on CRMC lot size and water type; those widths are disclosed and no wetland band is drawn.",
+          "notes": "Source: Freshwater Wetland, Stream and Coastal Buffer Screening Widths (RIDEM 250-RICR-150-15-3 and CRMC 650-RICR-20-00-1)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Newport County, Rhode Island: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "RIDEM Freshwater Wetlands Rules, 250-RICR-150-15-3",
+          "url": "https://rules.sos.ri.gov/regulations/part/250-150-15-3",
+          "kind": "code"
+        },
+        {
+          "label": "RI CRMC Coastal Resources Management Program, 650-RICR-20-00-1",
+          "url": "https://rules.sos.ri.gov/regulations/part/650-20-00-1",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ri/newport",
+      "statewide_overlays_checked": [
+        "RIGIS statewide Tax Parcels (RIDEM Tax Parcels)",
+        "RIGIS wetlands and RIGIS National Wetlands Inventory 2014",
+        "RIGIS rivers and streams and RIGIS statewide flood hazard areas (DFIRM 2022)",
+        "RIGIS CRMC water use categories (coastal water types)",
+        "RIGIS state and local conservation lands, RIGIS Natural Heritage Areas, and USFWS critical habitat"
+      ]
+    },
+    {
+      "state": "RI",
+      "state_name": "Rhode Island",
+      "county": "Providence County",
+      "fips": "44007",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "RIDEM Freshwater Wetlands Rules, 250-RICR-150-15-3, and RI CRMC Coastal Resources Management Program, 650-RICR-20-00-1 (RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and freshwater wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RIDEM Freshwater Wetlands Rules, 250-RICR-150-15-3, and RI CRMC Coastal Resources Management Program, 650-RICR-20-00-1. Rule: RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RIDEM Freshwater Wetlands Rules, 250-RICR-150-15-3, and RI CRMC Coastal Resources Management Program, 650-RICR-20-00-1. Rule: RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RIDEM Freshwater Wetlands Rules, 250-RICR-150-15-3, and RI CRMC Coastal Resources Management Program, 650-RICR-20-00-1. Rule: RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line"
+        },
+        {
+          "category": "Statewide rules",
+          "distanceFt": "Freshwater wetland, stream and coastal rules",
+          "notes": "Source: Freshwater Wetland, Stream and Coastal Buffer Screening Widths (RIDEM 250-RICR-150-15-3 and CRMC 650-RICR-20-00-1)"
+        },
+        {
+          "category": "RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line",
+          "distanceFt": "RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line",
+          "notes": "Source: Freshwater Wetland, Stream and Coastal Buffer Screening Widths (RIDEM 250-RICR-150-15-3 and CRMC 650-RICR-20-00-1)"
+        },
+        {
+          "category": "RIDEM freshwater wetlands permits, CRMC assent, municipal zoning and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "RIDEM freshwater wetlands permits, CRMC assent, municipal zoning and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Freshwater Wetland, Stream and Coastal Buffer Screening Widths (RIDEM 250-RICR-150-15-3 and CRMC 650-RICR-20-00-1)"
+        },
+        {
+          "category": "No single statewide numeric width drawn (not drawn)",
+          "distanceFt": "Buffer widths depend on the RIDEM buffer region and resource type, and on CRMC lot size and water type; those widths are disclosed and no wetland band is drawn.",
+          "notes": "Source: Freshwater Wetland, Stream and Coastal Buffer Screening Widths (RIDEM 250-RICR-150-15-3 and CRMC 650-RICR-20-00-1)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Providence County, Rhode Island: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "RIDEM Freshwater Wetlands Rules, 250-RICR-150-15-3",
+          "url": "https://rules.sos.ri.gov/regulations/part/250-150-15-3",
+          "kind": "code"
+        },
+        {
+          "label": "RI CRMC Coastal Resources Management Program, 650-RICR-20-00-1",
+          "url": "https://rules.sos.ri.gov/regulations/part/650-20-00-1",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ri/providence",
+      "statewide_overlays_checked": [
+        "RIGIS statewide Tax Parcels (RIDEM Tax Parcels)",
+        "RIGIS wetlands and RIGIS National Wetlands Inventory 2014",
+        "RIGIS rivers and streams and RIGIS statewide flood hazard areas (DFIRM 2022)",
+        "RIGIS CRMC water use categories (coastal water types)",
+        "RIGIS state and local conservation lands, RIGIS Natural Heritage Areas, and USFWS critical habitat"
+      ]
+    },
+    {
+      "state": "RI",
+      "state_name": "Rhode Island",
+      "county": "Washington County",
+      "fips": "44009",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "RIDEM Freshwater Wetlands Rules, 250-RICR-150-15-3, and RI CRMC Coastal Resources Management Program, 650-RICR-20-00-1 (RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and freshwater wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RIDEM Freshwater Wetlands Rules, 250-RICR-150-15-3, and RI CRMC Coastal Resources Management Program, 650-RICR-20-00-1. Rule: RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RIDEM Freshwater Wetlands Rules, 250-RICR-150-15-3, and RI CRMC Coastal Resources Management Program, 650-RICR-20-00-1. Rule: RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RIDEM Freshwater Wetlands Rules, 250-RICR-150-15-3, and RI CRMC Coastal Resources Management Program, 650-RICR-20-00-1. Rule: RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line"
+        },
+        {
+          "category": "Statewide rules",
+          "distanceFt": "Freshwater wetland, stream and coastal rules",
+          "notes": "Source: Freshwater Wetland, Stream and Coastal Buffer Screening Widths (RIDEM 250-RICR-150-15-3 and CRMC 650-RICR-20-00-1)"
+        },
+        {
+          "category": "RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line",
+          "distanceFt": "RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line",
+          "notes": "Source: Freshwater Wetland, Stream and Coastal Buffer Screening Widths (RIDEM 250-RICR-150-15-3 and CRMC 650-RICR-20-00-1)"
+        },
+        {
+          "category": "RIDEM freshwater wetlands permits, CRMC assent, municipal zoning and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "RIDEM freshwater wetlands permits, CRMC assent, municipal zoning and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Freshwater Wetland, Stream and Coastal Buffer Screening Widths (RIDEM 250-RICR-150-15-3 and CRMC 650-RICR-20-00-1)"
+        },
+        {
+          "category": "No single statewide numeric width drawn (not drawn)",
+          "distanceFt": "Buffer widths depend on the RIDEM buffer region and resource type, and on CRMC lot size and water type; those widths are disclosed and no wetland band is drawn.",
+          "notes": "Source: Freshwater Wetland, Stream and Coastal Buffer Screening Widths (RIDEM 250-RICR-150-15-3 and CRMC 650-RICR-20-00-1)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Washington County, Rhode Island: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis RIDEM 250-RICR-150-15-3 section 3.23: streams in River Protection Regions 1 and 2 have a 100 ft buffer zone, and streams in the urban region have a 50 ft buffer zone. Other river, pond and wetland buffers range from 25 ft to 200 ft by region and resource type. CRMC 650-RICR-20-00-1 Table 4 coastal buffers range from 15 ft to 200 ft by lot size and water type. Those widths are disclosed and are not drawn as one band on every mapped USGS NHD line.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "RIDEM Freshwater Wetlands Rules, 250-RICR-150-15-3",
+          "url": "https://rules.sos.ri.gov/regulations/part/250-150-15-3",
+          "kind": "code"
+        },
+        {
+          "label": "RI CRMC Coastal Resources Management Program, 650-RICR-20-00-1",
+          "url": "https://rules.sos.ri.gov/regulations/part/650-20-00-1",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ri/washington",
+      "statewide_overlays_checked": [
+        "RIGIS statewide Tax Parcels (RIDEM Tax Parcels)",
+        "RIGIS wetlands and RIGIS National Wetlands Inventory 2014",
+        "RIGIS rivers and streams and RIGIS statewide flood hazard areas (DFIRM 2022)",
+        "RIGIS CRMC water use categories (coastal water types)",
+        "RIGIS state and local conservation lands, RIGIS Natural Heritage Areas, and USFWS critical habitat"
+      ]
     },
     {
       "state": "UT",
