@@ -9,10 +9,11 @@
       "Oregon": 36,
       "California": 58,
       "Idaho": 44,
-      "Montana": 56
+      "Montana": 56,
+      "Utah": 29
     },
-    "total_counties": 233,
-    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 233 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56).",
+    "total_counties": 262,
+    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 262 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29).",
     "slogan": "Good land. Real value. Shared future.",
     "license": "CC BY 4.0",
     "note": "Advisory only. Buffer widths summarize each county's adopted code as reviewed on the date shown. Proposed changes are labeled in buffer_details. Not a legal determination."
@@ -10950,6 +10951,1978 @@
         }
       ],
       "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/or/yamhill"
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "Beaver County",
+      "fips": "49001",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Beaver County Code Title 9, including the Sensitive Area District (SA) overlay and definitions (Beaver County, Utah (Sensitive Area District overlay requires conditional use review; 25 ft from creek applies only to manufacturing and business park conditional uses; no countywide numeric stream setback))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Beaver County Code Title 9, including the Sensitive Area District (SA) overlay and definitions. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Beaver County Code Title 9, including the Sensitive Area District (SA) overlay and definitions. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Beaver County Code Title 9, including the Sensitive Area District (SA) overlay and definitions. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Beaver County Code Title 9, including the Sensitive Area District (SA) overlay and definitions)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Beaver County Code Title 9, including the Sensitive Area District (SA) overlay and definitions)"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Beaver County Code Title 9, including the Sensitive Area District (SA) overlay and definitions)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Beaver County Code Title 9, including the Sensitive Area District (SA) overlay and definitions)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Beaver County, Utah: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Beaver County, Utah (Sensitive Area District overlay requires conditional use review; 25 ft from creek applies only to manufacturing and business park conditional uses; no countywide numeric stream setback).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Beaver County Code Title 9, including the Sensitive Area District (SA) overlay and definitions",
+          "url": "https://www.zoneomics.com/code/beaver-county-unincorporated-UT",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/beaver",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "Box Elder County",
+      "fips": "49003",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Box Elder County Land Use Development and Management Code Chapter 4-2, Sensitive Area Overlay (SA) (Box Elder County, Utah (Sensitive Area Overlay requires conditional use review; no countywide adopted numeric stream or riparian setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Box Elder County Land Use Development and Management Code Chapter 4-2, Sensitive Area Overlay (SA). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Box Elder County Land Use Development and Management Code Chapter 4-2, Sensitive Area Overlay (SA). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Box Elder County Land Use Development and Management Code Chapter 4-2, Sensitive Area Overlay (SA). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Box Elder County Land Use Development and Management Code Chapter 4-2, Sensitive Area Overlay (SA))"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Box Elder County Land Use Development and Management Code Chapter 4-2, Sensitive Area Overlay (SA))"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Box Elder County Land Use Development and Management Code Chapter 4-2, Sensitive Area Overlay (SA))"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Box Elder County Land Use Development and Management Code Chapter 4-2, Sensitive Area Overlay (SA))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Box Elder County, Utah: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Box Elder County, Utah (Sensitive Area Overlay requires conditional use review; no countywide adopted numeric stream or riparian setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Box Elder County Land Use Development and Management Code Chapter 4-2, Sensitive Area Overlay (SA)",
+          "url": "https://www.boxeldercountyut.gov/DocumentCenter/View/413/Chapter-4-2-Sensitive-Land-Overlay-PDF",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/box-elder",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "Cache County",
+      "fips": "49005",
+      "fish_or_perennial_buffer": "50",
+      "nonfish_or_intermittent_buffer": "50",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Cache County Code Chapter 17.18 Sensitive Areas (Cache County Code 17.18 (natural waterways and open water: minimum setback of 50 ft for all structures and 100 ft for all on site septic systems, measured from the ordinary high water mark))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "50",
+          "notes": "Source: Cache County Code Chapter 17.18 Sensitive Areas. Drawn county code band"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "50",
+          "notes": "Source: Cache County Code Chapter 17.18 Sensitive Areas. Drawn county code band"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "50",
+          "notes": "Source: Cache County Code Chapter 17.18 Sensitive Areas. Drawn county code band"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Cache County Code Chapter 17.18 Sensitive Areas)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Cache County Code Chapter 17.18 Sensitive Areas)"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Cache County Code Chapter 17.18 Sensitive Areas)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Cache County Code Chapter 17.18 Sensitive Areas)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Cache County, Utah: stream / riparian buffer 50 ft (fish or perennial), 50 ft (intermittent or other); code basis Cache County Code 17.18 (natural waterways and open water: minimum setback of 50 ft for all structures and 100 ft for all on site septic systems, measured from the ordinary high water mark).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Cache County Code Chapter 17.18 Sensitive Areas",
+          "url": "https://www.zoneomics.com/code/cache-county-unincorporated-UT/chapter_18",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/cache",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "Carbon County",
+      "fips": "49007",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Carbon County zoning and subdivision ordinances (unincorporated Carbon County), including the definitions and large development standards (Carbon County, Utah (no countywide adopted numeric stream or riparian setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Carbon County zoning and subdivision ordinances (unincorporated Carbon County), including the definitions and large development standards. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Carbon County zoning and subdivision ordinances (unincorporated Carbon County), including the definitions and large development standards. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Carbon County zoning and subdivision ordinances (unincorporated Carbon County), including the definitions and large development standards. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Carbon County zoning and subdivision ordinances (unincorporated Carbon County), including the definitions and large development standards)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Carbon County zoning and subdivision ordinances (unincorporated Carbon County), including the definitions and large development standards)"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Carbon County zoning and subdivision ordinances (unincorporated Carbon County), including the definitions and large development standards)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Carbon County zoning and subdivision ordinances (unincorporated Carbon County), including the definitions and large development standards)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Carbon County, Utah: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Carbon County, Utah (no countywide adopted numeric stream or riparian setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Carbon County zoning and subdivision ordinances (unincorporated Carbon County), including the definitions and large development standards",
+          "url": "https://www.zoneomics.com/code/carbon-county-unincorporated-UT",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/carbon",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "Daggett County",
+      "fips": "49009",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Daggett County Code, land use and subdivision provisions, including subdivision natural feature identification and conditional use environmental conditions (Daggett County, Utah (no countywide adopted numeric stream or riparian setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Daggett County Code, land use and subdivision provisions, including subdivision natural feature identification and conditional use environmental conditions. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Daggett County Code, land use and subdivision provisions, including subdivision natural feature identification and conditional use environmental conditions. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Daggett County Code, land use and subdivision provisions, including subdivision natural feature identification and conditional use environmental conditions. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Daggett County Code, land use and subdivision provisions, including subdivision natural feature identification and conditional use environmental conditions)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Daggett County Code, land use and subdivision provisions, including subdivision natural feature identification and conditional use environmental conditions)"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Daggett County Code, land use and subdivision provisions, including subdivision natural feature identification and conditional use environmental conditions)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Daggett County Code, land use and subdivision provisions, including subdivision natural feature identification and conditional use environmental conditions)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Daggett County, Utah: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Daggett County, Utah (no countywide adopted numeric stream or riparian setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Daggett County Code, land use and subdivision provisions, including subdivision natural feature identification and conditional use environmental conditions",
+          "url": "https://www.zoneomics.com/code/daggett-county-unincorporated-UT",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/daggett",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "Davis County",
+      "fips": "49011",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Davis County unincorporated zoning ordinance (Title 15, Chapter 15.20) as published for unincorporated Davis County (Davis County, Utah (no countywide adopted numeric stream or riparian setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Davis County unincorporated zoning ordinance (Title 15, Chapter 15.20) as published for unincorporated Davis County. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Davis County unincorporated zoning ordinance (Title 15, Chapter 15.20) as published for unincorporated Davis County. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Davis County unincorporated zoning ordinance (Title 15, Chapter 15.20) as published for unincorporated Davis County. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Davis County unincorporated zoning ordinance (Title 15, Chapter 15.20) as published for unincorporated Davis County)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Davis County unincorporated zoning ordinance (Title 15, Chapter 15.20) as published for unincorporated Davis County)"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Davis County unincorporated zoning ordinance (Title 15, Chapter 15.20) as published for unincorporated Davis County)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Davis County unincorporated zoning ordinance (Title 15, Chapter 15.20) as published for unincorporated Davis County)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Davis County, Utah: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Davis County, Utah (no countywide adopted numeric stream or riparian setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Davis County unincorporated zoning ordinance (Title 15, Chapter 15.20) as published for unincorporated Davis County",
+          "url": "https://www.daviscountyutah.gov/ced/planning",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/davis",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "Duchesne County",
+      "fips": "49013",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Duchesne County Code Title 8, Zoning Regulations, including Chapter 7 Flood Damage Prevention (Duchesne County, Utah (no countywide adopted numeric stream or riparian setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Duchesne County Code Title 8, Zoning Regulations, including Chapter 7 Flood Damage Prevention. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Duchesne County Code Title 8, Zoning Regulations, including Chapter 7 Flood Damage Prevention. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Duchesne County Code Title 8, Zoning Regulations, including Chapter 7 Flood Damage Prevention. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Duchesne County Code Title 8, Zoning Regulations, including Chapter 7 Flood Damage Prevention)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Duchesne County Code Title 8, Zoning Regulations, including Chapter 7 Flood Damage Prevention)"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Duchesne County Code Title 8, Zoning Regulations, including Chapter 7 Flood Damage Prevention)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Duchesne County Code Title 8, Zoning Regulations, including Chapter 7 Flood Damage Prevention)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Duchesne County, Utah: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Duchesne County, Utah (no countywide adopted numeric stream or riparian setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Duchesne County Code Title 8, Zoning Regulations, including Chapter 7 Flood Damage Prevention",
+          "url": "https://www.zoneomics.com/code/duchesne-county-unincorporated-UT",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/duchesne",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "Emery County",
+      "fips": "49015",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Emery County Zoning Ordinance (2026 Revised Zoning Ordinance), including Section 6-20 Wetlands and subdivision design standards (Emery County, Utah (no countywide adopted numeric stream or riparian setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Emery County Zoning Ordinance (2026 Revised Zoning Ordinance), including Section 6-20 Wetlands and subdivision design standards. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Emery County Zoning Ordinance (2026 Revised Zoning Ordinance), including Section 6-20 Wetlands and subdivision design standards. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Emery County Zoning Ordinance (2026 Revised Zoning Ordinance), including Section 6-20 Wetlands and subdivision design standards. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Emery County Zoning Ordinance (2026 Revised Zoning Ordinance), including Section 6-20 Wetlands and subdivision design standards)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Emery County Zoning Ordinance (2026 Revised Zoning Ordinance), including Section 6-20 Wetlands and subdivision design standards)"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Emery County Zoning Ordinance (2026 Revised Zoning Ordinance), including Section 6-20 Wetlands and subdivision design standards)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Emery County Zoning Ordinance (2026 Revised Zoning Ordinance), including Section 6-20 Wetlands and subdivision design standards)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Emery County, Utah: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Emery County, Utah (no countywide adopted numeric stream or riparian setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Emery County Zoning Ordinance (2026 Revised Zoning Ordinance), including Section 6-20 Wetlands and subdivision design standards",
+          "url": "https://emery.utah.gov/wp-content/uploads/2026/08/2026-Zoning-Ordinance.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/emery",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "Garfield County",
+      "fips": "49017",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Garfield County Code Chapter 155 Zoning, definitions, and Chapter 154 Flood Damage Prevention (Garfield County, Utah (no countywide adopted numeric stream or riparian setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Garfield County Code Chapter 155 Zoning, definitions, and Chapter 154 Flood Damage Prevention. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Garfield County Code Chapter 155 Zoning, definitions, and Chapter 154 Flood Damage Prevention. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Garfield County Code Chapter 155 Zoning, definitions, and Chapter 154 Flood Damage Prevention. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Garfield County Code Chapter 155 Zoning, definitions, and Chapter 154 Flood Damage Prevention)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Garfield County Code Chapter 155 Zoning, definitions, and Chapter 154 Flood Damage Prevention)"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Garfield County Code Chapter 155 Zoning, definitions, and Chapter 154 Flood Damage Prevention)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Garfield County Code Chapter 155 Zoning, definitions, and Chapter 154 Flood Damage Prevention)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Garfield County, Utah: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Garfield County, Utah (no countywide adopted numeric stream or riparian setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Garfield County Code Chapter 155 Zoning, definitions, and Chapter 154 Flood Damage Prevention",
+          "url": "https://www.zoneomics.com/code/garfield-county-unincorporated-UT",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/garfield",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "Grand County",
+      "fips": "49019",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Grand County Land Use Code, including Article 4 Special Purpose and Overlay Districts and Section 3.2 use-specific standards (Grand County, Utah (100 ft from the normal high water line of springs, streams and major drainage ways applies only in the Water Source Protection Overlay; excavation activities 100 ft from watercourses; barn and stable structures 20 ft from any open waterway; no single countywide numeric stream setback))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Grand County Land Use Code, including Article 4 Special Purpose and Overlay Districts and Section 3.2 use-specific standards. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Grand County Land Use Code, including Article 4 Special Purpose and Overlay Districts and Section 3.2 use-specific standards. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Grand County Land Use Code, including Article 4 Special Purpose and Overlay Districts and Section 3.2 use-specific standards. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Grand County Land Use Code, including Article 4 Special Purpose and Overlay Districts and Section 3.2 use-specific standards)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Grand County Land Use Code, including Article 4 Special Purpose and Overlay Districts and Section 3.2 use-specific standards)"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Grand County Land Use Code, including Article 4 Special Purpose and Overlay Districts and Section 3.2 use-specific standards)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Grand County Land Use Code, including Article 4 Special Purpose and Overlay Districts and Section 3.2 use-specific standards)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Grand County, Utah: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Grand County, Utah (100 ft from the normal high water line of springs, streams and major drainage ways applies only in the Water Source Protection Overlay; excavation activities 100 ft from watercourses; barn and stable structures 20 ft from any open waterway; no single countywide numeric stream setback).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Grand County Land Use Code, including Article 4 Special Purpose and Overlay Districts and Section 3.2 use-specific standards",
+          "url": "https://www.zoneomics.com/code/grand-county-unincorporated-UT",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/grand",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "Iron County",
+      "fips": "49021",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Iron County Code Title 17, Zoning (including Section 17.36 construction in critical areas and the Title 17 definitions) (Iron County, Utah (no countywide adopted numeric stream or riparian building setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Iron County Code Title 17, Zoning (including Section 17.36 construction in critical areas and the Title 17 definitions). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Iron County Code Title 17, Zoning (including Section 17.36 construction in critical areas and the Title 17 definitions). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Iron County Code Title 17, Zoning (including Section 17.36 construction in critical areas and the Title 17 definitions). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Iron County Code Title 17, Zoning (including Section 17.36 construction in critical areas and the Title 17 definitions))"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Iron County Code Title 17, Zoning (including Section 17.36 construction in critical areas and the Title 17 definitions))"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Iron County Code Title 17, Zoning (including Section 17.36 construction in critical areas and the Title 17 definitions))"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Iron County Code Title 17, Zoning (including Section 17.36 construction in critical areas and the Title 17 definitions))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Iron County, Utah: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Iron County, Utah (no countywide adopted numeric stream or riparian building setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Iron County Code Title 17, Zoning (including Section 17.36 construction in critical areas and the Title 17 definitions)",
+          "url": "https://www.zoneomics.com/code/iron-county-unincorporated-UT/chapter_14",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/iron",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "Juab County",
+      "fips": "49023",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Juab County Land Use Code (June 17, 2019), Title 12 district regulations and definitions (Juab County, Utah (no countywide adopted numeric stream or riparian setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Juab County Land Use Code (June 17, 2019), Title 12 district regulations and definitions. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Juab County Land Use Code (June 17, 2019), Title 12 district regulations and definitions. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Juab County Land Use Code (June 17, 2019), Title 12 district regulations and definitions. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Juab County Land Use Code (June 17, 2019), Title 12 district regulations and definitions)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Juab County Land Use Code (June 17, 2019), Title 12 district regulations and definitions)"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Juab County Land Use Code (June 17, 2019), Title 12 district regulations and definitions)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Juab County Land Use Code (June 17, 2019), Title 12 district regulations and definitions)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Juab County, Utah: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Juab County, Utah (no countywide adopted numeric stream or riparian setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Juab County Land Use Code (June 17, 2019), Title 12 district regulations and definitions",
+          "url": "https://juabcounty.gov/government/codes-ordinances/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/juab",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "Kane County",
+      "fips": "49025",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Kane County Land Use Ordinance, definitions and construction subject to geologic, flood, or other natural hazards (Kane County, Utah (no countywide adopted numeric stream or riparian setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Kane County Land Use Ordinance, definitions and construction subject to geologic, flood, or other natural hazards. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Kane County Land Use Ordinance, definitions and construction subject to geologic, flood, or other natural hazards. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Kane County Land Use Ordinance, definitions and construction subject to geologic, flood, or other natural hazards. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Kane County Land Use Ordinance, definitions and construction subject to geologic, flood, or other natural hazards)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Kane County Land Use Ordinance, definitions and construction subject to geologic, flood, or other natural hazards)"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Kane County Land Use Ordinance, definitions and construction subject to geologic, flood, or other natural hazards)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Kane County Land Use Ordinance, definitions and construction subject to geologic, flood, or other natural hazards)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Kane County, Utah: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Kane County, Utah (no countywide adopted numeric stream or riparian setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Kane County Land Use Ordinance, definitions and construction subject to geologic, flood, or other natural hazards",
+          "url": "https://www.zoneomics.com/code/kane-county-unincorporated-UT",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/kane",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "Millard County",
+      "fips": "49027",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Millard County Code Chapter 10-20, Sensitive Lands Overlay District (SL) (Millard County Code 10-20-7 (setbacks within or adjacent to a stream corridor comply with the more restrictive setback of the zoning district or the Utah Department of Natural Resources; no numeric width))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Millard County Code Chapter 10-20, Sensitive Lands Overlay District (SL). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Millard County Code Chapter 10-20, Sensitive Lands Overlay District (SL). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Millard County Code Chapter 10-20, Sensitive Lands Overlay District (SL). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Millard County Code Chapter 10-20, Sensitive Lands Overlay District (SL))"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Millard County Code Chapter 10-20, Sensitive Lands Overlay District (SL))"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Millard County Code Chapter 10-20, Sensitive Lands Overlay District (SL))"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Millard County Code Chapter 10-20, Sensitive Lands Overlay District (SL))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Millard County, Utah: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Millard County Code 10-20-7 (setbacks within or adjacent to a stream corridor comply with the more restrictive setback of the zoning district or the Utah Department of Natural Resources; no numeric width).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Millard County Code Chapter 10-20, Sensitive Lands Overlay District (SL)",
+          "url": "https://www.zoneomics.com/code/millard-county-unincorporated-UT",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/millard",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "Morgan County",
+      "fips": "49029",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Morgan County Code Chapter 155, Land Use, including the Sensitive Area (SA) District and conditional use environmental standards (Morgan County, Utah (Sensitive Area District requires conditional use review; undisturbed vegetation buffer from the top of the bank required for land disturbing activity with no numeric width stated))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Morgan County Code Chapter 155, Land Use, including the Sensitive Area (SA) District and conditional use environmental standards. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Morgan County Code Chapter 155, Land Use, including the Sensitive Area (SA) District and conditional use environmental standards. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Morgan County Code Chapter 155, Land Use, including the Sensitive Area (SA) District and conditional use environmental standards. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Morgan County Code Chapter 155, Land Use, including the Sensitive Area (SA) District and conditional use environmental standards)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Morgan County Code Chapter 155, Land Use, including the Sensitive Area (SA) District and conditional use environmental standards)"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Morgan County Code Chapter 155, Land Use, including the Sensitive Area (SA) District and conditional use environmental standards)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Morgan County Code Chapter 155, Land Use, including the Sensitive Area (SA) District and conditional use environmental standards)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Morgan County, Utah: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Morgan County, Utah (Sensitive Area District requires conditional use review; undisturbed vegetation buffer from the top of the bank required for land disturbing activity with no numeric width stated).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Morgan County Code Chapter 155, Land Use, including the Sensitive Area (SA) District and conditional use environmental standards",
+          "url": "https://www.zoneomics.com/code/morgan-county-unincorporated-UT",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/morgan",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "Piute County",
+      "fips": "49031",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Piute County Zoning Ordinance and Piute County Subdivision Ordinance, including Section 4-6 Flood Plains (Piute County, Utah (no countywide adopted numeric stream or riparian setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Piute County Zoning Ordinance and Piute County Subdivision Ordinance, including Section 4-6 Flood Plains. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Piute County Zoning Ordinance and Piute County Subdivision Ordinance, including Section 4-6 Flood Plains. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Piute County Zoning Ordinance and Piute County Subdivision Ordinance, including Section 4-6 Flood Plains. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Piute County Zoning Ordinance and Piute County Subdivision Ordinance, including Section 4-6 Flood Plains)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Piute County Zoning Ordinance and Piute County Subdivision Ordinance, including Section 4-6 Flood Plains)"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Piute County Zoning Ordinance and Piute County Subdivision Ordinance, including Section 4-6 Flood Plains)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Piute County Zoning Ordinance and Piute County Subdivision Ordinance, including Section 4-6 Flood Plains)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Piute County, Utah: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Piute County, Utah (no countywide adopted numeric stream or riparian setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Piute County Zoning Ordinance and Piute County Subdivision Ordinance, including Section 4-6 Flood Plains",
+          "url": "https://piute.gov/wp-content/uploads/2025/03/Piute-County-Zoning-Ordinance.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/piute",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "Rich County",
+      "fips": "49033",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Rich County Development Code (2020), including zoning setback notes and subdivision design standards (Rich County, Utah (subdivision buffer zones along rivers, creeks and streams set case by case by the Planning Commission; 100 ft Bear Lake shoreline setback applies only along Bear Lake; no single countywide numeric stream setback))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Rich County Development Code (2020), including zoning setback notes and subdivision design standards. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Rich County Development Code (2020), including zoning setback notes and subdivision design standards. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Rich County Development Code (2020), including zoning setback notes and subdivision design standards. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Rich County Development Code (2020), including zoning setback notes and subdivision design standards)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Rich County Development Code (2020), including zoning setback notes and subdivision design standards)"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Rich County Development Code (2020), including zoning setback notes and subdivision design standards)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Rich County Development Code (2020), including zoning setback notes and subdivision design standards)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Rich County, Utah: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Rich County, Utah (subdivision buffer zones along rivers, creeks and streams set case by case by the Planning Commission; 100 ft Bear Lake shoreline setback applies only along Bear Lake; no single countywide numeric stream setback).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Rich County Development Code (2020), including zoning setback notes and subdivision design standards",
+          "url": "https://www.richcounty.gov/wp-content/uploads/rich-county-developmentcode-2020.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/rich",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "Salt Lake County",
+      "fips": "49035",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Salt Lake County Code of Ordinances Chapter 19.72, Foothills and Canyons Overlay Zone (FCOZ), Section 19.72.130 Stream Corridor and Wetlands Protection (Salt Lake County Code 19.72.130 (Foothills and Canyons Overlay Zone only: 100 ft from the ordinary high-water mark of perennial stream corridors; buildings 50 ft from wetlands and from ephemeral stream channels; not a countywide width))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Salt Lake County Code of Ordinances Chapter 19.72, Foothills and Canyons Overlay Zone (FCOZ), Section 19.72.130 Stream Corridor and Wetlands Protection. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Salt Lake County Code of Ordinances Chapter 19.72, Foothills and Canyons Overlay Zone (FCOZ), Section 19.72.130 Stream Corridor and Wetlands Protection. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Salt Lake County Code of Ordinances Chapter 19.72, Foothills and Canyons Overlay Zone (FCOZ), Section 19.72.130 Stream Corridor and Wetlands Protection. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Salt Lake County Code of Ordinances Chapter 19.72, Foothills and Canyons Overlay Zone (FCOZ), Section 19.72.130 Stream Corridor and Wetlands Protection)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Salt Lake County Code of Ordinances Chapter 19.72, Foothills and Canyons Overlay Zone (FCOZ), Section 19.72.130 Stream Corridor and Wetlands Protection)"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Salt Lake County Code of Ordinances Chapter 19.72, Foothills and Canyons Overlay Zone (FCOZ), Section 19.72.130 Stream Corridor and Wetlands Protection)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Salt Lake County Code of Ordinances Chapter 19.72, Foothills and Canyons Overlay Zone (FCOZ), Section 19.72.130 Stream Corridor and Wetlands Protection)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Salt Lake County, Utah: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Salt Lake County Code 19.72.130 (Foothills and Canyons Overlay Zone only: 100 ft from the ordinary high-water mark of perennial stream corridors; buildings 50 ft from wetlands and from ephemeral stream channels; not a countywide width).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Salt Lake County Code of Ordinances Chapter 19.72, Foothills and Canyons Overlay Zone (FCOZ), Section 19.72.130 Stream Corridor and Wetlands Protection",
+          "url": "https://www.zoneomics.com/code/salt-lake-county-unincorporated-UT/chapter_33",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/salt-lake",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "San Juan County",
+      "fips": "49037",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "San Juan County Zoning Ordinance (amended September 2011), definitions and Chapter 9 Construction Subject to Geologic, Flood, or Other Natural Hazards (San Juan County, Utah (no countywide adopted numeric stream or riparian setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: San Juan County Zoning Ordinance (amended September 2011), definitions and Chapter 9 Construction Subject to Geologic, Flood, or Other Natural Hazards. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: San Juan County Zoning Ordinance (amended September 2011), definitions and Chapter 9 Construction Subject to Geologic, Flood, or Other Natural Hazards. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: San Juan County Zoning Ordinance (amended September 2011), definitions and Chapter 9 Construction Subject to Geologic, Flood, or Other Natural Hazards. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (San Juan County Zoning Ordinance (amended September 2011), definitions and Chapter 9 Construction Subject to Geologic, Flood, or Other Natural Hazards)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (San Juan County Zoning Ordinance (amended September 2011), definitions and Chapter 9 Construction Subject to Geologic, Flood, or Other Natural Hazards)"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (San Juan County Zoning Ordinance (amended September 2011), definitions and Chapter 9 Construction Subject to Geologic, Flood, or Other Natural Hazards)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (San Juan County Zoning Ordinance (amended September 2011), definitions and Chapter 9 Construction Subject to Geologic, Flood, or Other Natural Hazards)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "San Juan County, Utah: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis San Juan County, Utah (no countywide adopted numeric stream or riparian setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "San Juan County Zoning Ordinance (amended September 2011), definitions and Chapter 9 Construction Subject to Geologic, Flood, or Other Natural Hazards",
+          "url": "https://sanjuancountyut.gov/DocumentCenter/View/398/CURRENT-2011-Zoning-Ordinance",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/san-juan",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "Sanpete County",
+      "fips": "49039",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Sanpete County Land Use Ordinance (adopted June 6, 2023, revised July 18, 2023), including Chapter 14.44 Sensitive Lands Zone (SL), and Sanpete County Subdivision Ordinance (Sanpete County, Utah (no countywide adopted numeric stream or riparian setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Sanpete County Land Use Ordinance (adopted June 6, 2023, revised July 18, 2023), including Chapter 14.44 Sensitive Lands Zone (SL), and Sanpete County Subdivision Ordinance. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Sanpete County Land Use Ordinance (adopted June 6, 2023, revised July 18, 2023), including Chapter 14.44 Sensitive Lands Zone (SL), and Sanpete County Subdivision Ordinance. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Sanpete County Land Use Ordinance (adopted June 6, 2023, revised July 18, 2023), including Chapter 14.44 Sensitive Lands Zone (SL), and Sanpete County Subdivision Ordinance. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Sanpete County Land Use Ordinance (adopted June 6, 2023, revised July 18, 2023), including Chapter 14.44 Sensitive Lands Zone (SL), and Sanpete County Subdivision Ordinance)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Sanpete County Land Use Ordinance (adopted June 6, 2023, revised July 18, 2023), including Chapter 14.44 Sensitive Lands Zone (SL), and Sanpete County Subdivision Ordinance)"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Sanpete County Land Use Ordinance (adopted June 6, 2023, revised July 18, 2023), including Chapter 14.44 Sensitive Lands Zone (SL), and Sanpete County Subdivision Ordinance)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Sanpete County Land Use Ordinance (adopted June 6, 2023, revised July 18, 2023), including Chapter 14.44 Sensitive Lands Zone (SL), and Sanpete County Subdivision Ordinance)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Sanpete County, Utah: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Sanpete County, Utah (no countywide adopted numeric stream or riparian setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Sanpete County Land Use Ordinance (adopted June 6, 2023, revised July 18, 2023), including Chapter 14.44 Sensitive Lands Zone (SL), and Sanpete County Subdivision Ordinance",
+          "url": "https://ut-sanpetecounty.civicplus.com/DocumentCenter/View/362/Land-Use-Ordinance-PDF",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/sanpete",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "Sevier County",
+      "fips": "49041",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Sevier County zoning ordinance (unincorporated Sevier County), general provisions and definitions (Sevier County, Utah (no countywide adopted numeric stream or riparian setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Sevier County zoning ordinance (unincorporated Sevier County), general provisions and definitions. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Sevier County zoning ordinance (unincorporated Sevier County), general provisions and definitions. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Sevier County zoning ordinance (unincorporated Sevier County), general provisions and definitions. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Sevier County zoning ordinance (unincorporated Sevier County), general provisions and definitions)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Sevier County zoning ordinance (unincorporated Sevier County), general provisions and definitions)"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Sevier County zoning ordinance (unincorporated Sevier County), general provisions and definitions)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Sevier County zoning ordinance (unincorporated Sevier County), general provisions and definitions)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Sevier County, Utah: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Sevier County, Utah (no countywide adopted numeric stream or riparian setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Sevier County zoning ordinance (unincorporated Sevier County), general provisions and definitions",
+          "url": "https://www.zoneomics.com/code/sevier-county-unincorporated-UT/chapter_1",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/sevier",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "Summit County",
+      "fips": "49043",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Summit County development codes: Snyderville Basin Development Code (Title 10) and Eastern Summit County Development Code (Title 11) (Summit County, Utah (district codes: Snyderville Basin 100 ft from a perennial river, stream or creek; Eastern Summit County 100 ft from a naturally occurring year-round stream; no single countywide width drawn))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Summit County development codes: Snyderville Basin Development Code (Title 10) and Eastern Summit County Development Code (Title 11). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Summit County development codes: Snyderville Basin Development Code (Title 10) and Eastern Summit County Development Code (Title 11). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Summit County development codes: Snyderville Basin Development Code (Title 10) and Eastern Summit County Development Code (Title 11). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Summit County development codes: Snyderville Basin Development Code (Title 10) and Eastern Summit County Development Code (Title 11))"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Summit County development codes: Snyderville Basin Development Code (Title 10) and Eastern Summit County Development Code (Title 11))"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Summit County development codes: Snyderville Basin Development Code (Title 10) and Eastern Summit County Development Code (Title 11))"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Summit County development codes: Snyderville Basin Development Code (Title 10) and Eastern Summit County Development Code (Title 11))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Summit County, Utah: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Summit County, Utah (district codes: Snyderville Basin 100 ft from a perennial river, stream or creek; Eastern Summit County 100 ft from a naturally occurring year-round stream; no single countywide width drawn).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Summit County development codes: Snyderville Basin Development Code (Title 10) and Eastern Summit County Development Code (Title 11)",
+          "url": "https://www.summitcountyutah.gov/828/Development-Codes",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/summit",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "Tooele County",
+      "fips": "49045",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Tooele County Land Use Ordinance (chapters published by Tooele County Community Development, including Chapter 13 natural hazards and Chapter 35 Subdivisions) (Tooele County, Utah (no countywide adopted numeric stream or riparian setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Tooele County Land Use Ordinance (chapters published by Tooele County Community Development, including Chapter 13 natural hazards and Chapter 35 Subdivisions). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Tooele County Land Use Ordinance (chapters published by Tooele County Community Development, including Chapter 13 natural hazards and Chapter 35 Subdivisions). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Tooele County Land Use Ordinance (chapters published by Tooele County Community Development, including Chapter 13 natural hazards and Chapter 35 Subdivisions). Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Tooele County Land Use Ordinance (chapters published by Tooele County Community Development, including Chapter 13 natural hazards and Chapter 35 Subdivisions))"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Tooele County Land Use Ordinance (chapters published by Tooele County Community Development, including Chapter 13 natural hazards and Chapter 35 Subdivisions))"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Tooele County Land Use Ordinance (chapters published by Tooele County Community Development, including Chapter 13 natural hazards and Chapter 35 Subdivisions))"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Tooele County Land Use Ordinance (chapters published by Tooele County Community Development, including Chapter 13 natural hazards and Chapter 35 Subdivisions))"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Tooele County, Utah: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Tooele County, Utah (no countywide adopted numeric stream or riparian setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Tooele County Land Use Ordinance (chapters published by Tooele County Community Development, including Chapter 13 natural hazards and Chapter 35 Subdivisions)",
+          "url": "https://tooeleco.gov/departments/development/land_use_ordinance.php",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/tooele",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "Uintah County",
+      "fips": "49047",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Uintah County Land Use Ordinance Chapter 17.19, Sensitive Lands (Uintah County Land Use Ordinance 17.19.070 (setbacks within or adjacent to a stream corridor comply with the more restrictive setback of the zoning district or the Utah Department of Natural Resources; no numeric width))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Uintah County Land Use Ordinance Chapter 17.19, Sensitive Lands. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Uintah County Land Use Ordinance Chapter 17.19, Sensitive Lands. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Uintah County Land Use Ordinance Chapter 17.19, Sensitive Lands. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Uintah County Land Use Ordinance Chapter 17.19, Sensitive Lands)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Uintah County Land Use Ordinance Chapter 17.19, Sensitive Lands)"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Uintah County Land Use Ordinance Chapter 17.19, Sensitive Lands)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Uintah County Land Use Ordinance Chapter 17.19, Sensitive Lands)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Uintah County, Utah: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Uintah County Land Use Ordinance 17.19.070 (setbacks within or adjacent to a stream corridor comply with the more restrictive setback of the zoning district or the Utah Department of Natural Resources; no numeric width).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Uintah County Land Use Ordinance Chapter 17.19, Sensitive Lands",
+          "url": "https://www.zoneomics.com/code/uintah-county-unincorporated-UT/chapter_16",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/uintah",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "Utah County",
+      "fips": "49049",
+      "fish_or_perennial_buffer": "100",
+      "nonfish_or_intermittent_buffer": "100",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Utah County Land Use Ordinance Section 3-22 Flood Protection (Utah County Land Use Ordinance Section 3-22.A (no dwelling or building used for human habitation within 100 ft from the banks of a stream, gully, or other flood channel, in all zones other than the Flood Plain Overlay Zone; exception by Zoning Administrator))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "100",
+          "notes": "Source: Utah County Land Use Ordinance Section 3-22 Flood Protection. Drawn county code band"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "100",
+          "notes": "Source: Utah County Land Use Ordinance Section 3-22 Flood Protection. Drawn county code band"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "100",
+          "notes": "Source: Utah County Land Use Ordinance Section 3-22 Flood Protection. Drawn county code band"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Utah County Land Use Ordinance Section 3-22 Flood Protection)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Utah County Land Use Ordinance Section 3-22 Flood Protection)"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Utah County Land Use Ordinance Section 3-22 Flood Protection)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Utah County Land Use Ordinance Section 3-22 Flood Protection)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Utah County, Utah: stream / riparian buffer 100 ft (fish or perennial), 100 ft (intermittent or other); code basis Utah County Land Use Ordinance Section 3-22.A (no dwelling or building used for human habitation within 100 ft from the banks of a stream, gully, or other flood channel, in all zones other than the Flood Plain Overlay Zone; exception by Zoning Administrator).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Utah County Land Use Ordinance Section 3-22 Flood Protection",
+          "url": "https://www.utahcounty.gov/apps/WebLink/Dept/COMDEV/LandUseOrdinance_3.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/utah",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "Wasatch County",
+      "fips": "49051",
+      "fish_or_perennial_buffer": "50",
+      "nonfish_or_intermittent_buffer": "50",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Wasatch County Code Chapter 16.28, Environmental Regulations, Section 16.28.04 Stream Corridor/Wetland Development Standards (Wasatch County Code 16.28.04 (no dwelling, addition or other building used for human habitation within 50 ft of the high water mark of a stream corridor except by conditional use permit; buildings, accessory structures and parking areas at least 50 ft from the delineated edge of a wetland unless approved as a conditional use))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "50",
+          "notes": "Source: Wasatch County Code Chapter 16.28, Environmental Regulations, Section 16.28.04 Stream Corridor/Wetland Development Standards. Drawn county code band"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "50",
+          "notes": "Source: Wasatch County Code Chapter 16.28, Environmental Regulations, Section 16.28.04 Stream Corridor/Wetland Development Standards. Drawn county code band"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "50",
+          "notes": "Source: Wasatch County Code Chapter 16.28, Environmental Regulations, Section 16.28.04 Stream Corridor/Wetland Development Standards. Drawn county code band"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Wasatch County Code Chapter 16.28, Environmental Regulations, Section 16.28.04 Stream Corridor/Wetland Development Standards)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Wasatch County Code Chapter 16.28, Environmental Regulations, Section 16.28.04 Stream Corridor/Wetland Development Standards)"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Wasatch County Code Chapter 16.28, Environmental Regulations, Section 16.28.04 Stream Corridor/Wetland Development Standards)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Wasatch County Code Chapter 16.28, Environmental Regulations, Section 16.28.04 Stream Corridor/Wetland Development Standards)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Wasatch County, Utah: stream / riparian buffer 50 ft (fish or perennial), 50 ft (intermittent or other); code basis Wasatch County Code 16.28.04 (no dwelling, addition or other building used for human habitation within 50 ft of the high water mark of a stream corridor except by conditional use permit; buildings, accessory structures and parking areas at least 50 ft from the delineated edge of a wetland unless approved as a conditional use).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Wasatch County Code Chapter 16.28, Environmental Regulations, Section 16.28.04 Stream Corridor/Wetland Development Standards",
+          "url": "https://www.zoneomics.com/code/wasatch-county-unincorporated-UT/chapter_28",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/wasatch",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "Washington County",
+      "fips": "49053",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Washington County, Utah zoning ordinance (Title 10) as published for unincorporated Washington County (Washington County, Utah (no countywide adopted numeric stream, wash or riparian setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Washington County, Utah zoning ordinance (Title 10) as published for unincorporated Washington County. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Washington County, Utah zoning ordinance (Title 10) as published for unincorporated Washington County. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Washington County, Utah zoning ordinance (Title 10) as published for unincorporated Washington County. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Washington County, Utah zoning ordinance (Title 10) as published for unincorporated Washington County)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Washington County, Utah zoning ordinance (Title 10) as published for unincorporated Washington County)"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Washington County, Utah zoning ordinance (Title 10) as published for unincorporated Washington County)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Washington County, Utah zoning ordinance (Title 10) as published for unincorporated Washington County)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Washington County, Utah: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Washington County, Utah (no countywide adopted numeric stream, wash or riparian setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Washington County, Utah zoning ordinance (Title 10) as published for unincorporated Washington County",
+          "url": "https://www.washco.utah.gov/departments/community-development/zoning-info/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/washington",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "Wayne County",
+      "fips": "49055",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Wayne County Land Use Ordinances and Land Use Resolutions (effective January 1, 2011), definitions (Wayne County, Utah (no countywide adopted numeric stream or riparian setback verified))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Wayne County Land Use Ordinances and Land Use Resolutions (effective January 1, 2011), definitions. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Wayne County Land Use Ordinances and Land Use Resolutions (effective January 1, 2011), definitions. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Wayne County Land Use Ordinances and Land Use Resolutions (effective January 1, 2011), definitions. Rule: No countywide numeric stream or riparian setback drawn"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Wayne County Land Use Ordinances and Land Use Resolutions (effective January 1, 2011), definitions)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Wayne County Land Use Ordinances and Land Use Resolutions (effective January 1, 2011), definitions)"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Wayne County Land Use Ordinances and Land Use Resolutions (effective January 1, 2011), definitions)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Wayne County Land Use Ordinances and Land Use Resolutions (effective January 1, 2011), definitions)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Wayne County, Utah: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Wayne County, Utah (no countywide adopted numeric stream or riparian setback verified).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Wayne County Land Use Ordinances and Land Use Resolutions (effective January 1, 2011), definitions",
+          "url": "https://waynecountyutah.gov/uploads/wayne-county-land-use-ordinances-resolutions-1_1_2011.pdf",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/wayne",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
+    },
+    {
+      "state": "UT",
+      "state_name": "Utah",
+      "county": "Weber County",
+      "fips": "49057",
+      "fish_or_perennial_buffer": "75",
+      "nonfish_or_intermittent_buffer": "50 to 75",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Weber County Land Use Code Section 108-7-23 River and Stream Corridor Setback (Weber County Land Use Code Section 108-7-23 (75 ft from the high water mark of year round streams; 50 ft from the high water mark of natural ephemeral streams; 300 ft on both sides of the Weber River or any branch of the Ogden River; Ogden River below Pineview Reservoir excepted))",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers (general development)",
+          "distanceFt": "75",
+          "notes": "Source: Weber County Land Use Code Section 108-7-23 River and Stream Corridor Setback. Drawn county code band"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "75",
+          "notes": "Source: Weber County Land Use Code Section 108-7-23 River and Stream Corridor Setback. Drawn county code band"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "50",
+          "notes": "Source: Weber County Land Use Code Section 108-7-23 River and Stream Corridor Setback. Drawn county code band"
+        },
+        {
+          "category": "General development",
+          "distanceFt": "Stream and riparian rules",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Weber County Land Use Code Section 108-7-23 River and Stream Corridor Setback)"
+        },
+        {
+          "category": "No countywide numeric stream or riparian setback drawn",
+          "distanceFt": "No countywide numeric stream or riparian setback drawn",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Weber County Land Use Code Section 108-7-23 River and Stream Corridor Setback)"
+        },
+        {
+          "category": "Utah stream channel alteration and floodplain rules may still apply",
+          "distanceFt": "Utah stream channel alteration and floodplain rules may still apply",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Weber County Land Use Code Section 108-7-23 River and Stream Corridor Setback)"
+        },
+        {
+          "category": "No countywide numeric wetland width drawn (not drawn)",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "Source: Stream, Riparian & Wetland Screening Widths (Weber County Land Use Code Section 108-7-23 River and Stream Corridor Setback)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Weber County, Utah: stream / riparian buffer 75 ft (fish or perennial), 50 to 75 ft (intermittent or other); code basis Weber County Land Use Code Section 108-7-23 (75 ft from the high water mark of year round streams; 50 ft from the high water mark of natural ephemeral streams; 300 ft on both sides of the Weber River or any branch of the Ogden River; Ogden River below Pineview Reservoir excepted).",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 24, 2026",
+      "sources": [
+        {
+          "label": "Weber County Land Use Code Section 108-7-23 River and Stream Corridor Setback",
+          "url": "https://weber.municipalcodeonline.com/book?type=ordinances#",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ut/weber",
+      "statewide_overlays_checked": [
+        "Utah Division of Water Rights water rights and points of diversion",
+        "Conservation easements and public-land adjacency (USFS/BLM/SITLA State Trust)",
+        "Utah Division of Wildlife Resources sage-grouse and big-game habitat",
+        "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
+        "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
+      ]
     },
     {
       "state": "WA",
