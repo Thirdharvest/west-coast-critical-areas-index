@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: West Coast Critical Areas and Stream Buffer Index
-abstract: "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 393 verified jurisdictions (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5, Alaska 30 of 30, New Mexico 33 of 33, Delaware 3 of 3). Good land. Real value. Shared future."
+abstract: "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 402 verified jurisdictions (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5, Alaska 30 of 30, New Mexico 33 of 33, Delaware 3 of 3). Good land. Real value. Shared future."
 message: Please cite this dataset as below and link to https://thirdharvest.farm.
 type: dataset
 authors:

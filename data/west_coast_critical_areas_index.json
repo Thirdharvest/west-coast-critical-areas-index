@@ -18,10 +18,11 @@
       "Alaska": 30,
       "New Mexico": 33,
       "Delaware": 3,
-      "Rhode Island": 5
+      "Rhode Island": 5,
+      "Connecticut": 9
     },
-    "total_counties": 393,
-    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 393 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5, Alaska 30 of 30, New Mexico 33 of 33, Delaware 3 of 3, Rhode Island 5 of 5).",
+    "total_counties": 402,
+    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 402 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5, Alaska 30 of 30, New Mexico 33 of 33, Delaware 3 of 3, Rhode Island 5 of 5, Connecticut 9 of 9).",
     "slogan": "Good land. Real value. Shared future.",
     "license": "CC BY 4.0",
     "note": "Advisory only. Buffer widths summarize each county's adopted code as reviewed on the date shown. Proposed changes are labeled in buffer_details. Not a legal determination."
@@ -6792,6 +6793,600 @@
         "CAL FIRE Fire Hazard Severity Zones",
         "CGS Seismic Hazard Zones (liquefaction and earthquake-induced landslides)"
       ]
+    },
+    {
+      "state": "CT",
+      "state_name": "Connecticut",
+      "county": "Capitol Planning Region",
+      "fips": "09110",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45, Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111, and tidal wetlands, CGS sections 22a-28 to 22a-35 (Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and inland wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inland Wetlands and Watercourses Act, Connecticut Coastal Management Act, and tidal wetlands statutes. Rule: Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inland Wetlands and Watercourses Act, Connecticut Coastal Management Act, and tidal wetlands statutes. Rule: Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inland Wetlands and Watercourses Act, Connecticut Coastal Management Act, and tidal wetlands statutes. Rule: Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Inland wetland, tidal wetland and coastal rules",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        },
+        {
+          "category": "Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        },
+        {
+          "category": "Town inland wetlands permits, coastal site plan review, tidal wetlands permits, municipal zoning and floodplain regulations, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "Town inland wetlands permits, coastal site plan review, tidal wetlands permits, municipal zoning and floodplain regulations, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        },
+        {
+          "category": "No single statewide numeric width drawn (not drawn)",
+          "distanceFt": "Municipal upland review areas vary by town; those rules are disclosed and no wetland band is drawn.",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Capitol Planning Region, Connecticut: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Inland Wetlands and Watercourses Act and tidal wetlands, CGS chapter 440",
+          "url": "https://www.cga.ct.gov/current/pub/chap_440.htm",
+          "kind": "code"
+        },
+        {
+          "label": "Connecticut Coastal Management Act, CGS chapter 444",
+          "url": "https://www.cga.ct.gov/current/pub/chap_444.htm",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ct/capitol"
+    },
+    {
+      "state": "CT",
+      "state_name": "Connecticut",
+      "county": "Greater Bridgeport Planning Region",
+      "fips": "09120",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45, Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111, and tidal wetlands, CGS sections 22a-28 to 22a-35 (Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and inland wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inland Wetlands and Watercourses Act, Connecticut Coastal Management Act, and tidal wetlands statutes. Rule: Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inland Wetlands and Watercourses Act, Connecticut Coastal Management Act, and tidal wetlands statutes. Rule: Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inland Wetlands and Watercourses Act, Connecticut Coastal Management Act, and tidal wetlands statutes. Rule: Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Inland wetland, tidal wetland and coastal rules",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        },
+        {
+          "category": "Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        },
+        {
+          "category": "Town inland wetlands permits, coastal site plan review, tidal wetlands permits, municipal zoning and floodplain regulations, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "Town inland wetlands permits, coastal site plan review, tidal wetlands permits, municipal zoning and floodplain regulations, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        },
+        {
+          "category": "No single statewide numeric width drawn (not drawn)",
+          "distanceFt": "Municipal upland review areas vary by town; those rules are disclosed and no wetland band is drawn.",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Greater Bridgeport Planning Region, Connecticut: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Inland Wetlands and Watercourses Act and tidal wetlands, CGS chapter 440",
+          "url": "https://www.cga.ct.gov/current/pub/chap_440.htm",
+          "kind": "code"
+        },
+        {
+          "label": "Connecticut Coastal Management Act, CGS chapter 444",
+          "url": "https://www.cga.ct.gov/current/pub/chap_444.htm",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ct/greater-bridgeport"
+    },
+    {
+      "state": "CT",
+      "state_name": "Connecticut",
+      "county": "Lower Connecticut River Valley Planning Region",
+      "fips": "09130",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45, Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111, and tidal wetlands, CGS sections 22a-28 to 22a-35 (Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and inland wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inland Wetlands and Watercourses Act, Connecticut Coastal Management Act, and tidal wetlands statutes. Rule: Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inland Wetlands and Watercourses Act, Connecticut Coastal Management Act, and tidal wetlands statutes. Rule: Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inland Wetlands and Watercourses Act, Connecticut Coastal Management Act, and tidal wetlands statutes. Rule: Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Inland wetland, tidal wetland and coastal rules",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        },
+        {
+          "category": "Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        },
+        {
+          "category": "Town inland wetlands permits, coastal site plan review, tidal wetlands permits, municipal zoning and floodplain regulations, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "Town inland wetlands permits, coastal site plan review, tidal wetlands permits, municipal zoning and floodplain regulations, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        },
+        {
+          "category": "No single statewide numeric width drawn (not drawn)",
+          "distanceFt": "Municipal upland review areas vary by town; those rules are disclosed and no wetland band is drawn.",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Lower Connecticut River Valley Planning Region, Connecticut: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Inland Wetlands and Watercourses Act and tidal wetlands, CGS chapter 440",
+          "url": "https://www.cga.ct.gov/current/pub/chap_440.htm",
+          "kind": "code"
+        },
+        {
+          "label": "Connecticut Coastal Management Act, CGS chapter 444",
+          "url": "https://www.cga.ct.gov/current/pub/chap_444.htm",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ct/lower-connecticut-river-valley"
+    },
+    {
+      "state": "CT",
+      "state_name": "Connecticut",
+      "county": "Naugatuck Valley Planning Region",
+      "fips": "09140",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45, Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111, and tidal wetlands, CGS sections 22a-28 to 22a-35 (Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and inland wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inland Wetlands and Watercourses Act, Connecticut Coastal Management Act, and tidal wetlands statutes. Rule: Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inland Wetlands and Watercourses Act, Connecticut Coastal Management Act, and tidal wetlands statutes. Rule: Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inland Wetlands and Watercourses Act, Connecticut Coastal Management Act, and tidal wetlands statutes. Rule: Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Inland wetland, tidal wetland and coastal rules",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        },
+        {
+          "category": "Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        },
+        {
+          "category": "Town inland wetlands permits, coastal site plan review, tidal wetlands permits, municipal zoning and floodplain regulations, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "Town inland wetlands permits, coastal site plan review, tidal wetlands permits, municipal zoning and floodplain regulations, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        },
+        {
+          "category": "No single statewide numeric width drawn (not drawn)",
+          "distanceFt": "Municipal upland review areas vary by town; those rules are disclosed and no wetland band is drawn.",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Naugatuck Valley Planning Region, Connecticut: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Inland Wetlands and Watercourses Act and tidal wetlands, CGS chapter 440",
+          "url": "https://www.cga.ct.gov/current/pub/chap_440.htm",
+          "kind": "code"
+        },
+        {
+          "label": "Connecticut Coastal Management Act, CGS chapter 444",
+          "url": "https://www.cga.ct.gov/current/pub/chap_444.htm",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ct/naugatuck-valley"
+    },
+    {
+      "state": "CT",
+      "state_name": "Connecticut",
+      "county": "Northeastern Connecticut Planning Region",
+      "fips": "09150",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45, Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111, and tidal wetlands, CGS sections 22a-28 to 22a-35 (Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and inland wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inland Wetlands and Watercourses Act, Connecticut Coastal Management Act, and tidal wetlands statutes. Rule: Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inland Wetlands and Watercourses Act, Connecticut Coastal Management Act, and tidal wetlands statutes. Rule: Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inland Wetlands and Watercourses Act, Connecticut Coastal Management Act, and tidal wetlands statutes. Rule: Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Inland wetland, tidal wetland and coastal rules",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        },
+        {
+          "category": "Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        },
+        {
+          "category": "Town inland wetlands permits, coastal site plan review, tidal wetlands permits, municipal zoning and floodplain regulations, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "Town inland wetlands permits, coastal site plan review, tidal wetlands permits, municipal zoning and floodplain regulations, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        },
+        {
+          "category": "No single statewide numeric width drawn (not drawn)",
+          "distanceFt": "Municipal upland review areas vary by town; those rules are disclosed and no wetland band is drawn.",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Northeastern Connecticut Planning Region, Connecticut: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Inland Wetlands and Watercourses Act and tidal wetlands, CGS chapter 440",
+          "url": "https://www.cga.ct.gov/current/pub/chap_440.htm",
+          "kind": "code"
+        },
+        {
+          "label": "Connecticut Coastal Management Act, CGS chapter 444",
+          "url": "https://www.cga.ct.gov/current/pub/chap_444.htm",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ct/northeastern-connecticut"
+    },
+    {
+      "state": "CT",
+      "state_name": "Connecticut",
+      "county": "Northwest Hills Planning Region",
+      "fips": "09160",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45, Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111, and tidal wetlands, CGS sections 22a-28 to 22a-35 (Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and inland wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inland Wetlands and Watercourses Act, Connecticut Coastal Management Act, and tidal wetlands statutes. Rule: Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inland Wetlands and Watercourses Act, Connecticut Coastal Management Act, and tidal wetlands statutes. Rule: Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inland Wetlands and Watercourses Act, Connecticut Coastal Management Act, and tidal wetlands statutes. Rule: Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Inland wetland, tidal wetland and coastal rules",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        },
+        {
+          "category": "Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        },
+        {
+          "category": "Town inland wetlands permits, coastal site plan review, tidal wetlands permits, municipal zoning and floodplain regulations, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "Town inland wetlands permits, coastal site plan review, tidal wetlands permits, municipal zoning and floodplain regulations, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        },
+        {
+          "category": "No single statewide numeric width drawn (not drawn)",
+          "distanceFt": "Municipal upland review areas vary by town; those rules are disclosed and no wetland band is drawn.",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Northwest Hills Planning Region, Connecticut: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Inland Wetlands and Watercourses Act and tidal wetlands, CGS chapter 440",
+          "url": "https://www.cga.ct.gov/current/pub/chap_440.htm",
+          "kind": "code"
+        },
+        {
+          "label": "Connecticut Coastal Management Act, CGS chapter 444",
+          "url": "https://www.cga.ct.gov/current/pub/chap_444.htm",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ct/northwest-hills"
+    },
+    {
+      "state": "CT",
+      "state_name": "Connecticut",
+      "county": "South Central Connecticut Planning Region",
+      "fips": "09170",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45, Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111, and tidal wetlands, CGS sections 22a-28 to 22a-35 (Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and inland wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inland Wetlands and Watercourses Act, Connecticut Coastal Management Act, and tidal wetlands statutes. Rule: Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inland Wetlands and Watercourses Act, Connecticut Coastal Management Act, and tidal wetlands statutes. Rule: Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inland Wetlands and Watercourses Act, Connecticut Coastal Management Act, and tidal wetlands statutes. Rule: Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Inland wetland, tidal wetland and coastal rules",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        },
+        {
+          "category": "Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        },
+        {
+          "category": "Town inland wetlands permits, coastal site plan review, tidal wetlands permits, municipal zoning and floodplain regulations, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "Town inland wetlands permits, coastal site plan review, tidal wetlands permits, municipal zoning and floodplain regulations, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        },
+        {
+          "category": "No single statewide numeric width drawn (not drawn)",
+          "distanceFt": "Municipal upland review areas vary by town; those rules are disclosed and no wetland band is drawn.",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "South Central Connecticut Planning Region, Connecticut: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Inland Wetlands and Watercourses Act and tidal wetlands, CGS chapter 440",
+          "url": "https://www.cga.ct.gov/current/pub/chap_440.htm",
+          "kind": "code"
+        },
+        {
+          "label": "Connecticut Coastal Management Act, CGS chapter 444",
+          "url": "https://www.cga.ct.gov/current/pub/chap_444.htm",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ct/south-central-connecticut"
+    },
+    {
+      "state": "CT",
+      "state_name": "Connecticut",
+      "county": "Southeastern Connecticut Planning Region",
+      "fips": "09180",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45, Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111, and tidal wetlands, CGS sections 22a-28 to 22a-35 (Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and inland wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inland Wetlands and Watercourses Act, Connecticut Coastal Management Act, and tidal wetlands statutes. Rule: Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inland Wetlands and Watercourses Act, Connecticut Coastal Management Act, and tidal wetlands statutes. Rule: Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inland Wetlands and Watercourses Act, Connecticut Coastal Management Act, and tidal wetlands statutes. Rule: Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Inland wetland, tidal wetland and coastal rules",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        },
+        {
+          "category": "Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        },
+        {
+          "category": "Town inland wetlands permits, coastal site plan review, tidal wetlands permits, municipal zoning and floodplain regulations, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "Town inland wetlands permits, coastal site plan review, tidal wetlands permits, municipal zoning and floodplain regulations, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        },
+        {
+          "category": "No single statewide numeric width drawn (not drawn)",
+          "distanceFt": "Municipal upland review areas vary by town; those rules are disclosed and no wetland band is drawn.",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Southeastern Connecticut Planning Region, Connecticut: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Inland Wetlands and Watercourses Act and tidal wetlands, CGS chapter 440",
+          "url": "https://www.cga.ct.gov/current/pub/chap_440.htm",
+          "kind": "code"
+        },
+        {
+          "label": "Connecticut Coastal Management Act, CGS chapter 444",
+          "url": "https://www.cga.ct.gov/current/pub/chap_444.htm",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ct/southeastern-connecticut"
+    },
+    {
+      "state": "CT",
+      "state_name": "Connecticut",
+      "county": "Western Connecticut Planning Region",
+      "fips": "09190",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45, Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111, and tidal wetlands, CGS sections 22a-28 to 22a-35 (Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and inland wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inland Wetlands and Watercourses Act, Connecticut Coastal Management Act, and tidal wetlands statutes. Rule: Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inland Wetlands and Watercourses Act, Connecticut Coastal Management Act, and tidal wetlands statutes. Rule: Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Inland Wetlands and Watercourses Act, Connecticut Coastal Management Act, and tidal wetlands statutes. Rule: Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Inland wetland, tidal wetland and coastal rules",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        },
+        {
+          "category": "Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        },
+        {
+          "category": "Town inland wetlands permits, coastal site plan review, tidal wetlands permits, municipal zoning and floodplain regulations, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "Town inland wetlands permits, coastal site plan review, tidal wetlands permits, municipal zoning and floodplain regulations, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        },
+        {
+          "category": "No single statewide numeric width drawn (not drawn)",
+          "distanceFt": "Municipal upland review areas vary by town; those rules are disclosed and no wetland band is drawn.",
+          "notes": "Source: Inland Wetland, Tidal Wetland and Coastal Screening (CGS sections 22a-36 to 22a-45, 22a-28 to 22a-35 and 22a-90 to 22a-111)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Western Connecticut Planning Region, Connecticut: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Connecticut has no county-level land-use government. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111. Tidal wetlands are under CGS sections 22a-28 to 22a-35. Those rules do not set one numeric buffer that applies to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "Inland Wetlands and Watercourses Act and tidal wetlands, CGS chapter 440",
+          "url": "https://www.cga.ct.gov/current/pub/chap_440.htm",
+          "kind": "code"
+        },
+        {
+          "label": "Connecticut Coastal Management Act, CGS chapter 444",
+          "url": "https://www.cga.ct.gov/current/pub/chap_444.htm",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ct/western-connecticut"
     },
     {
       "state": "DE",
