@@ -19,10 +19,11 @@
       "New Mexico": 33,
       "Delaware": 3,
       "Rhode Island": 5,
-      "Connecticut": 9
+      "Connecticut": 9,
+      "New Hampshire": 10
     },
-    "total_counties": 402,
-    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 402 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5, Alaska 30 of 30, New Mexico 33 of 33, Delaware 3 of 3, Rhode Island 5 of 5, Connecticut 9 of 9).",
+    "total_counties": 412,
+    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 412 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5, Alaska 30 of 30, New Mexico 33 of 33, Delaware 3 of 3, Rhode Island 5 of 5, Connecticut 9 of 9, New Hampshire 10 of 10).",
     "slogan": "Good land. Real value. Shared future.",
     "license": "CC BY 4.0",
     "note": "Advisory only. Buffer widths summarize each county's adopted code as reviewed on the date shown. Proposed changes are labeled in buffer_details. Not a legal determination."
@@ -13292,6 +13293,666 @@
         "Montana FWP Wildlife/Habitat Overlays (Sage-Grouse core areas and big-game winter range)",
         "Montana DNRC Wildfire Risk / WUI"
       ]
+    },
+    {
+      "state": "NH",
+      "state_name": "New Hampshire",
+      "county": "Belknap County",
+      "fips": "33001",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "RSA 482-A (Fill and Dredge in Wetlands) and RSA 483-B (Shoreland Water Quality Protection Act) (New Hampshire counties do not enact countywide land-use zoning, except in unincorporated places. Wetlands are regulated statewide by NHDES under RSA 482-A (Fill and Dredge in Wetlands). Shorelands are regulated statewide by NHDES under RSA 483-B (Shoreland Water Quality Protection Act): protected shoreland within 250 feet of the reference line, waterfront buffer within 50 feet, woodland buffer within 150 feet, and a primary building line 50 feet from the reference line. Municipal wetland and floodplain ordinances also apply. Those shoreland widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Wetland and shoreland rules",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "NHDES wetland permits, shoreland permits, municipal wetland and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "NHDES wetland permits, shoreland permits, municipal wetland and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "No single numeric width drawn on every mapped line (not drawn)",
+          "distanceFt": "Shoreland widths apply inside the protected shoreland of public waters; no wetland band is drawn.",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Belknap County, New Hampshire: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis New Hampshire counties do not enact countywide land-use zoning, except in unincorporated places. Wetlands are regulated statewide by NHDES under RSA 482-A (Fill and Dredge in Wetlands). Shorelands are regulated statewide by NHDES under RSA 483-B (Shoreland Water Quality Protection Act): protected shoreland within 250 feet of the reference line, waterfront buffer within 50 feet, woodland buffer within 150 feet, and a primary building line 50 feet from the reference line. Municipal wetland and floodplain ordinances also apply. Those shoreland widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "RSA 482-A, Fill and Dredge in Wetlands",
+          "url": "https://gc.nh.gov/rsa/html/L/482-A/482-A-3.htm",
+          "kind": "code"
+        },
+        {
+          "label": "RSA 483-B, Shoreland Water Quality Protection Act",
+          "url": "https://gc.nh.gov/rsa/html/L/483-B/483-B-9.htm",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nh/belknap"
+    },
+    {
+      "state": "NH",
+      "state_name": "New Hampshire",
+      "county": "Carroll County",
+      "fips": "33003",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "RSA 482-A (Fill and Dredge in Wetlands) and RSA 483-B (Shoreland Water Quality Protection Act) (New Hampshire counties do not enact countywide land-use zoning, except in unincorporated places. Wetlands are regulated statewide by NHDES under RSA 482-A (Fill and Dredge in Wetlands). Shorelands are regulated statewide by NHDES under RSA 483-B (Shoreland Water Quality Protection Act): protected shoreland within 250 feet of the reference line, waterfront buffer within 50 feet, woodland buffer within 150 feet, and a primary building line 50 feet from the reference line. Municipal wetland and floodplain ordinances also apply. Those shoreland widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Wetland and shoreland rules",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "NHDES wetland permits, shoreland permits, municipal wetland and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "NHDES wetland permits, shoreland permits, municipal wetland and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "No single numeric width drawn on every mapped line (not drawn)",
+          "distanceFt": "Shoreland widths apply inside the protected shoreland of public waters; no wetland band is drawn.",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Carroll County, New Hampshire: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis New Hampshire counties do not enact countywide land-use zoning, except in unincorporated places. Wetlands are regulated statewide by NHDES under RSA 482-A (Fill and Dredge in Wetlands). Shorelands are regulated statewide by NHDES under RSA 483-B (Shoreland Water Quality Protection Act): protected shoreland within 250 feet of the reference line, waterfront buffer within 50 feet, woodland buffer within 150 feet, and a primary building line 50 feet from the reference line. Municipal wetland and floodplain ordinances also apply. Those shoreland widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "RSA 482-A, Fill and Dredge in Wetlands",
+          "url": "https://gc.nh.gov/rsa/html/L/482-A/482-A-3.htm",
+          "kind": "code"
+        },
+        {
+          "label": "RSA 483-B, Shoreland Water Quality Protection Act",
+          "url": "https://gc.nh.gov/rsa/html/L/483-B/483-B-9.htm",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nh/carroll"
+    },
+    {
+      "state": "NH",
+      "state_name": "New Hampshire",
+      "county": "Cheshire County",
+      "fips": "33005",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "RSA 482-A (Fill and Dredge in Wetlands) and RSA 483-B (Shoreland Water Quality Protection Act) (New Hampshire counties do not enact countywide land-use zoning, except in unincorporated places. Wetlands are regulated statewide by NHDES under RSA 482-A (Fill and Dredge in Wetlands). Shorelands are regulated statewide by NHDES under RSA 483-B (Shoreland Water Quality Protection Act): protected shoreland within 250 feet of the reference line, waterfront buffer within 50 feet, woodland buffer within 150 feet, and a primary building line 50 feet from the reference line. Municipal wetland and floodplain ordinances also apply. Those shoreland widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Wetland and shoreland rules",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "NHDES wetland permits, shoreland permits, municipal wetland and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "NHDES wetland permits, shoreland permits, municipal wetland and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "No single numeric width drawn on every mapped line (not drawn)",
+          "distanceFt": "Shoreland widths apply inside the protected shoreland of public waters; no wetland band is drawn.",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Cheshire County, New Hampshire: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis New Hampshire counties do not enact countywide land-use zoning, except in unincorporated places. Wetlands are regulated statewide by NHDES under RSA 482-A (Fill and Dredge in Wetlands). Shorelands are regulated statewide by NHDES under RSA 483-B (Shoreland Water Quality Protection Act): protected shoreland within 250 feet of the reference line, waterfront buffer within 50 feet, woodland buffer within 150 feet, and a primary building line 50 feet from the reference line. Municipal wetland and floodplain ordinances also apply. Those shoreland widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "RSA 482-A, Fill and Dredge in Wetlands",
+          "url": "https://gc.nh.gov/rsa/html/L/482-A/482-A-3.htm",
+          "kind": "code"
+        },
+        {
+          "label": "RSA 483-B, Shoreland Water Quality Protection Act",
+          "url": "https://gc.nh.gov/rsa/html/L/483-B/483-B-9.htm",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nh/cheshire"
+    },
+    {
+      "state": "NH",
+      "state_name": "New Hampshire",
+      "county": "Coos County",
+      "fips": "33007",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "RSA 482-A (Fill and Dredge in Wetlands) and RSA 483-B (Shoreland Water Quality Protection Act) (New Hampshire counties do not enact countywide land-use zoning, except in unincorporated places. Wetlands are regulated statewide by NHDES under RSA 482-A (Fill and Dredge in Wetlands). Shorelands are regulated statewide by NHDES under RSA 483-B (Shoreland Water Quality Protection Act): protected shoreland within 250 feet of the reference line, waterfront buffer within 50 feet, woodland buffer within 150 feet, and a primary building line 50 feet from the reference line. Municipal wetland and floodplain ordinances also apply. Those shoreland widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Wetland and shoreland rules",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "NHDES wetland permits, shoreland permits, municipal wetland and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "NHDES wetland permits, shoreland permits, municipal wetland and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "No single numeric width drawn on every mapped line (not drawn)",
+          "distanceFt": "Shoreland widths apply inside the protected shoreland of public waters; no wetland band is drawn.",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Coos County, New Hampshire: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis New Hampshire counties do not enact countywide land-use zoning, except in unincorporated places. Wetlands are regulated statewide by NHDES under RSA 482-A (Fill and Dredge in Wetlands). Shorelands are regulated statewide by NHDES under RSA 483-B (Shoreland Water Quality Protection Act): protected shoreland within 250 feet of the reference line, waterfront buffer within 50 feet, woodland buffer within 150 feet, and a primary building line 50 feet from the reference line. Municipal wetland and floodplain ordinances also apply. Those shoreland widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "RSA 482-A, Fill and Dredge in Wetlands",
+          "url": "https://gc.nh.gov/rsa/html/L/482-A/482-A-3.htm",
+          "kind": "code"
+        },
+        {
+          "label": "RSA 483-B, Shoreland Water Quality Protection Act",
+          "url": "https://gc.nh.gov/rsa/html/L/483-B/483-B-9.htm",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nh/coos"
+    },
+    {
+      "state": "NH",
+      "state_name": "New Hampshire",
+      "county": "Grafton County",
+      "fips": "33009",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "RSA 482-A (Fill and Dredge in Wetlands) and RSA 483-B (Shoreland Water Quality Protection Act) (New Hampshire counties do not enact countywide land-use zoning, except in unincorporated places. Wetlands are regulated statewide by NHDES under RSA 482-A (Fill and Dredge in Wetlands). Shorelands are regulated statewide by NHDES under RSA 483-B (Shoreland Water Quality Protection Act): protected shoreland within 250 feet of the reference line, waterfront buffer within 50 feet, woodland buffer within 150 feet, and a primary building line 50 feet from the reference line. Municipal wetland and floodplain ordinances also apply. Those shoreland widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Wetland and shoreland rules",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "NHDES wetland permits, shoreland permits, municipal wetland and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "NHDES wetland permits, shoreland permits, municipal wetland and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "No single numeric width drawn on every mapped line (not drawn)",
+          "distanceFt": "Shoreland widths apply inside the protected shoreland of public waters; no wetland band is drawn.",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Grafton County, New Hampshire: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis New Hampshire counties do not enact countywide land-use zoning, except in unincorporated places. Wetlands are regulated statewide by NHDES under RSA 482-A (Fill and Dredge in Wetlands). Shorelands are regulated statewide by NHDES under RSA 483-B (Shoreland Water Quality Protection Act): protected shoreland within 250 feet of the reference line, waterfront buffer within 50 feet, woodland buffer within 150 feet, and a primary building line 50 feet from the reference line. Municipal wetland and floodplain ordinances also apply. Those shoreland widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "RSA 482-A, Fill and Dredge in Wetlands",
+          "url": "https://gc.nh.gov/rsa/html/L/482-A/482-A-3.htm",
+          "kind": "code"
+        },
+        {
+          "label": "RSA 483-B, Shoreland Water Quality Protection Act",
+          "url": "https://gc.nh.gov/rsa/html/L/483-B/483-B-9.htm",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nh/grafton"
+    },
+    {
+      "state": "NH",
+      "state_name": "New Hampshire",
+      "county": "Hillsborough County",
+      "fips": "33011",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "RSA 482-A (Fill and Dredge in Wetlands) and RSA 483-B (Shoreland Water Quality Protection Act) (New Hampshire counties do not enact countywide land-use zoning, except in unincorporated places. Wetlands are regulated statewide by NHDES under RSA 482-A (Fill and Dredge in Wetlands). Shorelands are regulated statewide by NHDES under RSA 483-B (Shoreland Water Quality Protection Act): protected shoreland within 250 feet of the reference line, waterfront buffer within 50 feet, woodland buffer within 150 feet, and a primary building line 50 feet from the reference line. Municipal wetland and floodplain ordinances also apply. Those shoreland widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Wetland and shoreland rules",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "NHDES wetland permits, shoreland permits, municipal wetland and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "NHDES wetland permits, shoreland permits, municipal wetland and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "No single numeric width drawn on every mapped line (not drawn)",
+          "distanceFt": "Shoreland widths apply inside the protected shoreland of public waters; no wetland band is drawn.",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Hillsborough County, New Hampshire: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis New Hampshire counties do not enact countywide land-use zoning, except in unincorporated places. Wetlands are regulated statewide by NHDES under RSA 482-A (Fill and Dredge in Wetlands). Shorelands are regulated statewide by NHDES under RSA 483-B (Shoreland Water Quality Protection Act): protected shoreland within 250 feet of the reference line, waterfront buffer within 50 feet, woodland buffer within 150 feet, and a primary building line 50 feet from the reference line. Municipal wetland and floodplain ordinances also apply. Those shoreland widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "RSA 482-A, Fill and Dredge in Wetlands",
+          "url": "https://gc.nh.gov/rsa/html/L/482-A/482-A-3.htm",
+          "kind": "code"
+        },
+        {
+          "label": "RSA 483-B, Shoreland Water Quality Protection Act",
+          "url": "https://gc.nh.gov/rsa/html/L/483-B/483-B-9.htm",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nh/hillsborough"
+    },
+    {
+      "state": "NH",
+      "state_name": "New Hampshire",
+      "county": "Merrimack County",
+      "fips": "33013",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "RSA 482-A (Fill and Dredge in Wetlands) and RSA 483-B (Shoreland Water Quality Protection Act) (New Hampshire counties do not enact countywide land-use zoning, except in unincorporated places. Wetlands are regulated statewide by NHDES under RSA 482-A (Fill and Dredge in Wetlands). Shorelands are regulated statewide by NHDES under RSA 483-B (Shoreland Water Quality Protection Act): protected shoreland within 250 feet of the reference line, waterfront buffer within 50 feet, woodland buffer within 150 feet, and a primary building line 50 feet from the reference line. Municipal wetland and floodplain ordinances also apply. Those shoreland widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Wetland and shoreland rules",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "NHDES wetland permits, shoreland permits, municipal wetland and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "NHDES wetland permits, shoreland permits, municipal wetland and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "No single numeric width drawn on every mapped line (not drawn)",
+          "distanceFt": "Shoreland widths apply inside the protected shoreland of public waters; no wetland band is drawn.",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Merrimack County, New Hampshire: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis New Hampshire counties do not enact countywide land-use zoning, except in unincorporated places. Wetlands are regulated statewide by NHDES under RSA 482-A (Fill and Dredge in Wetlands). Shorelands are regulated statewide by NHDES under RSA 483-B (Shoreland Water Quality Protection Act): protected shoreland within 250 feet of the reference line, waterfront buffer within 50 feet, woodland buffer within 150 feet, and a primary building line 50 feet from the reference line. Municipal wetland and floodplain ordinances also apply. Those shoreland widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "RSA 482-A, Fill and Dredge in Wetlands",
+          "url": "https://gc.nh.gov/rsa/html/L/482-A/482-A-3.htm",
+          "kind": "code"
+        },
+        {
+          "label": "RSA 483-B, Shoreland Water Quality Protection Act",
+          "url": "https://gc.nh.gov/rsa/html/L/483-B/483-B-9.htm",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nh/merrimack"
+    },
+    {
+      "state": "NH",
+      "state_name": "New Hampshire",
+      "county": "Rockingham County",
+      "fips": "33015",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "RSA 482-A (Fill and Dredge in Wetlands) and RSA 483-B (Shoreland Water Quality Protection Act) (New Hampshire counties do not enact countywide land-use zoning, except in unincorporated places. Wetlands are regulated statewide by NHDES under RSA 482-A (Fill and Dredge in Wetlands). Shorelands are regulated statewide by NHDES under RSA 483-B (Shoreland Water Quality Protection Act): protected shoreland within 250 feet of the reference line, waterfront buffer within 50 feet, woodland buffer within 150 feet, and a primary building line 50 feet from the reference line. Municipal wetland and floodplain ordinances also apply. Those shoreland widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Wetland and shoreland rules",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "NHDES wetland permits, shoreland permits, municipal wetland and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "NHDES wetland permits, shoreland permits, municipal wetland and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "No single numeric width drawn on every mapped line (not drawn)",
+          "distanceFt": "Shoreland widths apply inside the protected shoreland of public waters; no wetland band is drawn.",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Rockingham County, New Hampshire: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis New Hampshire counties do not enact countywide land-use zoning, except in unincorporated places. Wetlands are regulated statewide by NHDES under RSA 482-A (Fill and Dredge in Wetlands). Shorelands are regulated statewide by NHDES under RSA 483-B (Shoreland Water Quality Protection Act): protected shoreland within 250 feet of the reference line, waterfront buffer within 50 feet, woodland buffer within 150 feet, and a primary building line 50 feet from the reference line. Municipal wetland and floodplain ordinances also apply. Those shoreland widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "RSA 482-A, Fill and Dredge in Wetlands",
+          "url": "https://gc.nh.gov/rsa/html/L/482-A/482-A-3.htm",
+          "kind": "code"
+        },
+        {
+          "label": "RSA 483-B, Shoreland Water Quality Protection Act",
+          "url": "https://gc.nh.gov/rsa/html/L/483-B/483-B-9.htm",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nh/rockingham"
+    },
+    {
+      "state": "NH",
+      "state_name": "New Hampshire",
+      "county": "Strafford County",
+      "fips": "33017",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "RSA 482-A (Fill and Dredge in Wetlands) and RSA 483-B (Shoreland Water Quality Protection Act) (New Hampshire counties do not enact countywide land-use zoning, except in unincorporated places. Wetlands are regulated statewide by NHDES under RSA 482-A (Fill and Dredge in Wetlands). Shorelands are regulated statewide by NHDES under RSA 483-B (Shoreland Water Quality Protection Act): protected shoreland within 250 feet of the reference line, waterfront buffer within 50 feet, woodland buffer within 150 feet, and a primary building line 50 feet from the reference line. Municipal wetland and floodplain ordinances also apply. Those shoreland widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Wetland and shoreland rules",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "NHDES wetland permits, shoreland permits, municipal wetland and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "NHDES wetland permits, shoreland permits, municipal wetland and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "No single numeric width drawn on every mapped line (not drawn)",
+          "distanceFt": "Shoreland widths apply inside the protected shoreland of public waters; no wetland band is drawn.",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Strafford County, New Hampshire: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis New Hampshire counties do not enact countywide land-use zoning, except in unincorporated places. Wetlands are regulated statewide by NHDES under RSA 482-A (Fill and Dredge in Wetlands). Shorelands are regulated statewide by NHDES under RSA 483-B (Shoreland Water Quality Protection Act): protected shoreland within 250 feet of the reference line, waterfront buffer within 50 feet, woodland buffer within 150 feet, and a primary building line 50 feet from the reference line. Municipal wetland and floodplain ordinances also apply. Those shoreland widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "RSA 482-A, Fill and Dredge in Wetlands",
+          "url": "https://gc.nh.gov/rsa/html/L/482-A/482-A-3.htm",
+          "kind": "code"
+        },
+        {
+          "label": "RSA 483-B, Shoreland Water Quality Protection Act",
+          "url": "https://gc.nh.gov/rsa/html/L/483-B/483-B-9.htm",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nh/strafford"
+    },
+    {
+      "state": "NH",
+      "state_name": "New Hampshire",
+      "county": "Sullivan County",
+      "fips": "33019",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "RSA 482-A (Fill and Dredge in Wetlands) and RSA 483-B (Shoreland Water Quality Protection Act) (New Hampshire counties do not enact countywide land-use zoning, except in unincorporated places. Wetlands are regulated statewide by NHDES under RSA 482-A (Fill and Dredge in Wetlands). Shorelands are regulated statewide by NHDES under RSA 483-B (Shoreland Water Quality Protection Act): protected shoreland within 250 feet of the reference line, waterfront buffer within 50 feet, woodland buffer within 150 feet, and a primary building line 50 feet from the reference line. Municipal wetland and floodplain ordinances also apply. Those shoreland widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: RSA 482-A and RSA 483-B. Rule: NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Wetland and shoreland rules",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "NHDES regulates wetlands statewide under RSA 482-A and shorelands under RSA 483-B: protected shoreland within 250 ft of the reference line, a 50 ft waterfront buffer, a 150 ft woodland buffer, and a 50 ft primary building line. Those widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "NHDES wetland permits, shoreland permits, municipal wetland and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "NHDES wetland permits, shoreland permits, municipal wetland and floodplain ordinances, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        },
+        {
+          "category": "No single numeric width drawn on every mapped line (not drawn)",
+          "distanceFt": "Shoreland widths apply inside the protected shoreland of public waters; no wetland band is drawn.",
+          "notes": "Source: Wetland and Shoreland Screening (RSA 482-A and RSA 483-B)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Sullivan County, New Hampshire: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis New Hampshire counties do not enact countywide land-use zoning, except in unincorporated places. Wetlands are regulated statewide by NHDES under RSA 482-A (Fill and Dredge in Wetlands). Shorelands are regulated statewide by NHDES under RSA 483-B (Shoreland Water Quality Protection Act): protected shoreland within 250 feet of the reference line, waterfront buffer within 50 feet, woodland buffer within 150 feet, and a primary building line 50 feet from the reference line. Municipal wetland and floodplain ordinances also apply. Those shoreland widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 25, 2026",
+      "sources": [
+        {
+          "label": "RSA 482-A, Fill and Dredge in Wetlands",
+          "url": "https://gc.nh.gov/rsa/html/L/482-A/482-A-3.htm",
+          "kind": "code"
+        },
+        {
+          "label": "RSA 483-B, Shoreland Water Quality Protection Act",
+          "url": "https://gc.nh.gov/rsa/html/L/483-B/483-B-9.htm",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nh/sullivan"
     },
     {
       "state": "NM",
