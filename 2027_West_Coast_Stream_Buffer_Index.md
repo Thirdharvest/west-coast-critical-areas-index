@@ -1,8 +1,8 @@
 # 2027 West Coast Stream Buffer Index
 
-Adopted stream buffer and riparian setback widths for **all 440 jurisdictions of Washington, Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada, Hawaii, Alaska, New Mexico, Delaware, Rhode Island, Connecticut and New Hampshire** (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5), with the county code each width comes from. Published by [Third Harvest Inc.](https://thirdharvest.farm) as part of the [West Coast Critical Areas and Stream Buffer Index](README.md) open dataset (CC BY 4.0).
+Adopted stream buffer and riparian setback widths for **all 412 counties of Washington, Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada, Hawaii, Alaska, New Mexico, Delaware, Rhode Island, Connecticut and New Hampshire** (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5), with the county code each width comes from. Published by [Third Harvest Inc.](https://thirdharvest.farm) as part of the [West Coast Critical Areas and Stream Buffer Index](README.md) open dataset (CC BY 4.0).
 
-Dataset generated 2026-12-28. County records were last reviewed between 2026-12-17 and 2026-12-23.
+Dataset generated 2026-12-28. County records were last reviewed between 2026-12-17 and 2026-12-28.
 
 ## How to read this index
 
@@ -34,6 +34,7 @@ Dataset generated 2026-12-28. County records were last reviewed between 2026-12-
 | [New Hampshire](https://thirdharvest.farm/criticalareas/explorer/nh) | 10 of 10 | 0 of 10 | None recorded | None recorded | None recorded |
 | [Vermont](https://thirdharvest.farm/criticalareas/explorer/vt) | 14 of 14 | 0 of 14 | None recorded | None recorded | None recorded |
 | [Massachusetts](https://thirdharvest.farm/criticalareas/explorer/ma) | 14 of 14 | 0 of 14 | None recorded | None recorded | None recorded |
+| [Colorado](https://thirdharvest.farm/criticalareas/explorer/co) | 64 of 64 | 9 of 64 | 25 to 100 | 50 | 30 to 100 |
 
 The median is taken across counties that record a numeric width, using the midpoint of each county's recorded range.
 
@@ -463,7 +464,7 @@ Counties without one adopted numeric fish or perennial width: 5 no adopted numer
 
 ## Alaska (30 of 30 counties)
 
-Alaska has no single statewide numeric stream setback for every borough or census area. Borough ordinances and statewide statutes both apply. The Alaska Department of Fish and Game keeps the Catalog of Waters Important for the Spawning, Rearing or Migration of Anadromous Fishes under AS 16.05.871. The Alaska Forest Resources and Practices Act, AS 41.17 and 11 AAC 95, sets riparian standards by region. Where a borough or census area has no public tax parcel roll, Best Available Guidance applies: best available science is the data; Best Available Guidance is what we do about it. Where no single boroughwide numeric stream width applies to every mapped USGS NHD line, the code band is drawn at 0 ft and the adopted rules are disclosed.
+Alaska has no single statewide numeric stream setback for every borough or census area. Borough ordinances and statewide statutes both apply. The Alaska Department of Fish and Game keeps the Catalog of Waters Important for the Spawning, Rearing or Migration of Anadromous Fishes under AS 16.05.871. The Alaska Forest Resources and Practices Act, AS 41.17 and 11 AAC 95, sets riparian standards by region. Where a borough or census area has no public tax parcel roll, Best Available Guidance applies: best available science is the data; Best Available Guidance is what we do with that data. Where no single boroughwide numeric stream width applies to every mapped USGS NHD line, the code band is drawn at 0 ft and the adopted rules are disclosed.
 
 Counties without one adopted numeric fish or perennial width: 30 no adopted numeric width.
 
@@ -502,7 +503,7 @@ Counties without one adopted numeric fish or perennial width: 30 no adopted nume
 
 ## New Mexico (33 of 33 counties)
 
-New Mexico has no single statewide county stream or arroyo setback. County ordinances and formalized county processes come first, chiefly county flood damage prevention ordinances. Where no countywide numeric stream or arroyo setback was verified, the county code band is drawn at 0 ft and the record says so. Where a county has no formalized local process or no public county parcel service, parcel lookups use Best Available Guidance. Best available science is the data; Best Available Guidance is what we do about it.
+New Mexico has no single statewide county stream or arroyo setback. County ordinances and formalized county processes come first, chiefly county flood damage prevention ordinances. Where no countywide numeric stream or arroyo setback was verified, the county code band is drawn at 0 ft and the record says so. Where a county has no formalized local process or no public county parcel service, parcel lookups use Best Available Guidance. Best available science is the data; Best Available Guidance is what we do with that data.
 
 Counties without one adopted numeric fish or perennial width: 33 no adopted numeric width.
 
@@ -544,7 +545,7 @@ Counties without one adopted numeric fish or perennial width: 33 no adopted nume
 
 ## Delaware (3 of 3 counties)
 
-Delaware has no single statewide numeric stream or wetland buffer for every county. County ordinances and formalized county processes come first: New Castle County Unified Development Code Article 10 riparian buffer areas, Kent County Code Chapter 187 wetland and riparian buffers, and Sussex County Code Section 115-193 resource buffers. Where no single countywide numeric width applies to every mapped USGS NHD line, the county code band is drawn at 0 ft and the adopted widths are disclosed. Best available science is the data; Best Available Guidance is what we do about it.
+Delaware has no single statewide numeric stream or wetland buffer for every county. County ordinances and formalized county processes come first: New Castle County Unified Development Code Article 10 riparian buffer areas, Kent County Code Chapter 187 wetland and riparian buffers, and Sussex County Code Section 115-193 resource buffers. Where no single countywide numeric width applies to every mapped USGS NHD line, the county code band is drawn at 0 ft and the adopted widths are disclosed. Best available science is the data; Best Available Guidance is what we do with that data.
 
 Counties without one adopted numeric fish or perennial width: 3 no adopted numeric width.
 
@@ -556,7 +557,7 @@ Counties without one adopted numeric fish or perennial width: 3 no adopted numer
 
 ## Rhode Island (5 of 5 counties)
 
-Rhode Island has no county-level land-use government. Counties are geographic subdivisions. Freshwater wetland buffers and jurisdictional setbacks are statewide under RIDEM Freshwater Wetlands Rules, 250-RICR-150-15-3, and coastal buffers and features are under the RI CRMC Coastal Resources Management Program, 650-RICR-20-00-1, plus municipal zoning and floodplain ordinances. Where no single numeric width applies to every mapped USGS NHD line, the statewide rule band is drawn at 0 ft and the adopted widths are disclosed. Best available science is the data; Best Available Guidance is what we do about it.
+Rhode Island has no county-level land-use government. Counties are geographic subdivisions. Freshwater wetland buffers and jurisdictional setbacks are statewide under RIDEM Freshwater Wetlands Rules, 250-RICR-150-15-3, and coastal buffers and features are under the RI CRMC Coastal Resources Management Program, 650-RICR-20-00-1, plus municipal zoning and floodplain ordinances. Where no single numeric width applies to every mapped USGS NHD line, the statewide rule band is drawn at 0 ft and the adopted widths are disclosed. Best available science is the data; Best Available Guidance is what we do with that data.
 
 Counties without one adopted numeric fish or perennial width: 5 no adopted numeric width.
 
@@ -570,7 +571,7 @@ Counties without one adopted numeric fish or perennial width: 5 no adopted numer
 
 ## Connecticut (9 of 9 counties)
 
-Connecticut has no county-level land-use government. The nine planning regions are county equivalents. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111, and tidal wetlands are under CGS sections 22a-28 to 22a-35, plus municipal zoning and floodplain regulations. Where no single numeric width applies to every mapped USGS NHD line, the rule band is drawn at 0 ft and the adopted rules are disclosed. Best available science is the data; Best Available Guidance is what we do about it.
+Connecticut has no county-level land-use government. The nine planning regions are county equivalents. Inland wetlands and watercourses are regulated by each town's inland wetlands agency under the Inland Wetlands and Watercourses Act, CGS sections 22a-36 to 22a-45. Coastal resources are under the Connecticut Coastal Management Act, CGS sections 22a-90 to 22a-111, and tidal wetlands are under CGS sections 22a-28 to 22a-35, plus municipal zoning and floodplain regulations. Where no single numeric width applies to every mapped USGS NHD line, the rule band is drawn at 0 ft and the adopted rules are disclosed. Best available science is the data; Best Available Guidance is what we do with that data.
 
 Counties without one adopted numeric fish or perennial width: 9 no adopted numeric width.
 
@@ -588,7 +589,7 @@ Counties without one adopted numeric fish or perennial width: 9 no adopted numer
 
 ## New Hampshire (10 of 10 counties)
 
-New Hampshire counties do not enact countywide land-use zoning, except in unincorporated places. Wetlands are regulated statewide by NHDES under RSA 482-A (Fill and Dredge in Wetlands). Shorelands are regulated statewide by NHDES under RSA 483-B (Shoreland Water Quality Protection Act). Those shoreland widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft. Best available science is the data; Best Available Guidance is what we do about it.
+New Hampshire counties do not enact countywide land-use zoning, except in unincorporated places. Wetlands are regulated statewide by NHDES under RSA 482-A (Fill and Dredge in Wetlands). Shorelands are regulated statewide by NHDES under RSA 483-B (Shoreland Water Quality Protection Act). Those shoreland widths apply inside the protected shoreland of public waters, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft. Best available science is the data; Best Available Guidance is what we do with that data.
 
 Counties without one adopted numeric fish or perennial width: 10 no adopted numeric width.
 
@@ -607,7 +608,7 @@ Counties without one adopted numeric fish or perennial width: 10 no adopted nume
 
 ## Vermont (14 of 14 counties)
 
-Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules: a 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft. Best available science is the data; Best Available Guidance is what we do about it.
+Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules: a 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft. Best available science is the data; Best Available Guidance is what we do with that data.
 
 Counties without one adopted numeric fish or perennial width: 14 no adopted numeric width.
 
@@ -630,7 +631,7 @@ Counties without one adopted numeric fish or perennial width: 14 no adopted nume
 
 ## Massachusetts (14 of 14 counties)
 
-Massachusetts land-use authority sits with cities and towns, not counties. Local Conservation Commissions administer the Wetlands Protection Act, M.G.L. c. 131, section 40, and 310 CMR 10.00, including the 100-foot Buffer Zone, and any local wetlands bylaw. The Rivers Protection Act, 310 CMR 10.58, sets a 200-foot Riverfront Area along perennial rivers and streams, or 25 feet in designated densely developed areas. Those widths apply to protected wetland resource areas and perennial rivers, not to every mapped hydrography line, so the statewide rule band on mapped stream lines is drawn at 0 ft. Best available science is the data; Best Available Guidance is what we do about it.
+Massachusetts land-use authority sits with cities and towns, not counties. Local Conservation Commissions administer the Wetlands Protection Act, M.G.L. c. 131, section 40, and 310 CMR 10.00, including the 100-foot Buffer Zone, and any local wetlands bylaw. The Rivers Protection Act, 310 CMR 10.58, sets a 200-foot Riverfront Area along perennial rivers and streams, or 25 feet in designated densely developed areas. Those widths apply to protected wetland resource areas and perennial rivers, not to every mapped hydrography line, so the statewide rule band on mapped stream lines is drawn at 0 ft. Best available science is the data; Best Available Guidance is what we do with that data.
 
 Counties without one adopted numeric fish or perennial width: 14 no adopted numeric width.
 
@@ -651,16 +652,91 @@ Counties without one adopted numeric fish or perennial width: 14 no adopted nume
 | Suffolk County | No adopted numeric width | No adopted numeric width | Massachusetts Wetlands Protection Act (M.G.L. c. 131, section 40; 310 CMR 10.00) and Rivers Protection Act (310 CMR 10.58) (Massachusetts land-use authority sits with cities and towns, not counties. Local Conservation Commissions administer the Wetlands Protection Act and any local wetlands bylaw. Under the Wetlands Protection Act, M.G.L. c. 131, section 40, and 310 CMR 10.00, the Buffer Zone extends 100 feet horizontally outward from the boundary of a protected wetland resource area. Under the Rivers Protection Act, 310 CMR 10.58, the Riverfront Area extends 200 feet from the mean annual high-water line of a perennial river or stream, or 25 feet in designated densely developed areas. Those widths apply to protected wetland resource areas and perennial rivers, not to every mapped hydrography line, so the statewide rule band is drawn at 0 ft. Suffolk County government is largely abolished; the municipal Conservation Commissions of Boston, Chelsea, Revere and Winthrop are the local wetlands authority.) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/ma/suffolk) |
 | Worcester County | No adopted numeric width | No adopted numeric width | Massachusetts Wetlands Protection Act (M.G.L. c. 131, section 40; 310 CMR 10.00) and Rivers Protection Act (310 CMR 10.58) (Massachusetts land-use authority sits with cities and towns, not counties. Local Conservation Commissions administer the Wetlands Protection Act and any local wetlands bylaw. Under the Wetlands Protection Act, M.G.L. c. 131, section 40, and 310 CMR 10.00, the Buffer Zone extends 100 feet horizontally outward from the boundary of a protected wetland resource area. Under the Rivers Protection Act, 310 CMR 10.58, the Riverfront Area extends 200 feet from the mean annual high-water line of a perennial river or stream, or 25 feet in designated densely developed areas. Those widths apply to protected wetland resource areas and perennial rivers, not to every mapped hydrography line, so the statewide rule band is drawn at 0 ft.) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/ma/worcester) |
 
+## Colorado (64 of 64 counties)
+
+Colorado counties regulate development near streams, rivers, lakes and wetlands through their own land use, zoning, subdivision and floodplain rules. There is no single statewide county stream setback. County adopted rules come first. Where a county has no verified countywide numeric stream setback, the County code band is drawn at 0 ft and floodplain, Clean Water Act Section 404 and Colorado Section 401 rules are disclosed. Best available science is the data; best available guidance is what we do with that data.
+
+Adopted numeric fish or perennial widths run from 25 ft (Archuleta) to 100 ft (Chaffee, Pitkin).
+
+Counties without one adopted numeric fish or perennial width: 55 no adopted numeric width.
+
+| County | Fish or perennial (ft) | Non-fish or intermittent (ft) | Code citation | County page |
+| --- | --- | --- | --- | --- |
+| Adams County | No adopted numeric width | No adopted numeric width | Adams County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/adams) |
+| Alamosa County | No adopted numeric width | No adopted numeric width | Alamosa County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/alamosa) |
+| Arapahoe County | No adopted numeric width | No adopted numeric width | Arapahoe County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/arapahoe) |
+| Archuleta County | 25 | No adopted numeric width | Archuleta County Land Use Regulations, Section 5.2.1.2 Water Body Setbacks | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/archuleta) |
+| Baca County | No adopted numeric width | No adopted numeric width | Baca County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/baca) |
+| Bent County | No adopted numeric width | No adopted numeric width | Bent County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/bent) |
+| Boulder County | No adopted numeric width | No adopted numeric width | Boulder County Land Use Code | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/boulder) |
+| Chaffee County | 100 | 50 | Chaffee County Land Use Code, Table 3.6.2.1 Minimum Resource Setbacks (effective January 1, 2025; amended September 16, 2025) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/chaffee) |
+| Cheyenne County | No adopted numeric width | No adopted numeric width | Cheyenne County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/cheyenne) |
+| City and County of Broomfield | No adopted numeric width | No adopted numeric width | Broomfield County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/broomfield) |
+| Clear Creek County | No adopted numeric width | No adopted numeric width | Clear Creek County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/clear-creek) |
+| Conejos County | No adopted numeric width | No adopted numeric width | Conejos County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/conejos) |
+| Costilla County | No adopted numeric width | No adopted numeric width | Costilla County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/costilla) |
+| Crowley County | No adopted numeric width | No adopted numeric width | Crowley County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/crowley) |
+| Custer County | No adopted numeric width | No adopted numeric width | Custer County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/custer) |
+| Delta County | 50 | 50 | Delta County Land Use Code (2023), Chapter 3 bulk standards | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/delta) |
+| Denver County | No adopted numeric width | No adopted numeric width | Denver County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/denver) |
+| Dolores County | No adopted numeric width | No adopted numeric width | Dolores County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/dolores) |
+| Douglas County | No adopted numeric width | No adopted numeric width | Douglas County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/douglas) |
+| Eagle County | 50 | 50 | Eagle County Land Use Regulations, Chapter 4, Table 4.4.3.1.A Minimum Aquatic Resource Setbacks (September 9, 2025) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/eagle) |
+| El Paso County | No adopted numeric width | No adopted numeric width | El Paso County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/el-paso) |
+| Elbert County | No adopted numeric width | No adopted numeric width | Elbert County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/elbert) |
+| Fremont County | No adopted numeric width | No adopted numeric width | Fremont County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/fremont) |
+| Garfield County | No adopted numeric width | No adopted numeric width | Garfield County Land Use and Development Code | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/garfield) |
+| Gilpin County | No adopted numeric width | No adopted numeric width | Gilpin County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/gilpin) |
+| Grand County | 30 | 30 | Grand County Zoning Regulations, Water Quality Setback (last amended December 22, 2026) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/grand) |
+| Gunnison County | No adopted numeric width | No adopted numeric width | Gunnison County Land Use Resolution | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/gunnison) |
+| Hinsdale County | No adopted numeric width | No adopted numeric width | Hinsdale County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/hinsdale) |
+| Huerfano County | No adopted numeric width | No adopted numeric width | Huerfano County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/huerfano) |
+| Jackson County | No adopted numeric width | No adopted numeric width | Jackson County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/jackson) |
+| Jefferson County | No adopted numeric width | No adopted numeric width | Jefferson County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/jefferson) |
+| Kiowa County | No adopted numeric width | No adopted numeric width | Kiowa County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/kiowa) |
+| Kit Carson County | No adopted numeric width | No adopted numeric width | Kit Carson County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/kit-carson) |
+| La Plata County | 50 | 50 | La Plata County Code, setbacks from streams, lakes, rivers, and wetlands | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/la-plata) |
+| Lake County | No adopted numeric width | No adopted numeric width | Lake County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/lake) |
+| Larimer County | No adopted numeric width | No adopted numeric width | Larimer County Land Use Code, Article 4, Section 4.4.2 Wetlands | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/larimer) |
+| Las Animas County | No adopted numeric width | No adopted numeric width | Las Animas County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/las-animas) |
+| Lincoln County | No adopted numeric width | No adopted numeric width | Lincoln County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/lincoln) |
+| Logan County | No adopted numeric width | No adopted numeric width | Logan County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/logan) |
+| Mesa County | No adopted numeric width | No adopted numeric width | Mesa County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/mesa) |
+| Mineral County | No adopted numeric width | No adopted numeric width | Mineral County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/mineral) |
+| Moffat County | No adopted numeric width | No adopted numeric width | Moffat County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/moffat) |
+| Montezuma County | No adopted numeric width | No adopted numeric width | Montezuma County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/montezuma) |
+| Montrose County | No adopted numeric width | No adopted numeric width | Montrose County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/montrose) |
+| Morgan County | No adopted numeric width | No adopted numeric width | Morgan County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/morgan) |
+| Otero County | No adopted numeric width | No adopted numeric width | Otero County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/otero) |
+| Ouray County | No adopted numeric width | No adopted numeric width | Ouray County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/ouray) |
+| Park County | 50 | 50 | Park County Land Use Regulations, Article V zoning development standards (revised July 2025) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/park) |
+| Phillips County | No adopted numeric width | No adopted numeric width | Phillips County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/phillips) |
+| Pitkin County | 100 | 100 | Pitkin County Land Use Code, Title 8, Section 7-20-80 | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/pitkin) |
+| Prowers County | No adopted numeric width | No adopted numeric width | Prowers County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/prowers) |
+| Pueblo County | No adopted numeric width | No adopted numeric width | Pueblo County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/pueblo) |
+| Rio Blanco County | No adopted numeric width | No adopted numeric width | Rio Blanco County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/rio-blanco) |
+| Rio Grande County | No adopted numeric width | No adopted numeric width | Rio Grande County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/rio-grande) |
+| Routt County | 50 | 50 | Routt County Unified Development Code, waterbody setbacks | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/routt) |
+| Saguache County | No adopted numeric width | No adopted numeric width | Saguache County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/saguache) |
+| San Juan County | No adopted numeric width | No adopted numeric width | San Juan County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/san-juan) |
+| San Miguel County | No adopted numeric width | No adopted numeric width | San Miguel County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/san-miguel) |
+| Sedgwick County | No adopted numeric width | No adopted numeric width | Sedgwick County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/sedgwick) |
+| Summit County | No adopted numeric width | No adopted numeric width | Summit County Land Use and Development Code, Chapter 7 streamside buffers | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/summit) |
+| Teller County | No adopted numeric width | No adopted numeric width | Teller County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/teller) |
+| Washington County | No adopted numeric width | No adopted numeric width | Washington County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/washington) |
+| Weld County | No adopted numeric width | No adopted numeric width | Weld County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/weld) |
+| Yuma County | No adopted numeric width | No adopted numeric width | Yuma County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/yuma) |
+
 ## Data files
 
-- [data/west_coast_critical_areas_index.json](data/west_coast_critical_areas_index.json): all 440 jurisdictions with buffer details, sources and dates
+- [data/west_coast_critical_areas_index.json](data/west_coast_critical_areas_index.json): all 412 counties with buffer details, sources and dates
 - [data/west_coast_critical_areas_index.csv](data/west_coast_critical_areas_index.csv): one row per county
 - State files: [Washington](data/washington_counties.csv), [Oregon](data/oregon_counties.csv), [California](data/california_counties.csv), [Idaho](data/idaho_counties.csv), [Montana](data/montana_counties.csv), [Utah](data/utah_counties.csv), [Wyoming](data/wyoming_counties.csv), [Arizona](data/arizona_counties.csv), [Nevada](data/nevada_counties.csv)
 - Free county pages and state guides: [https://thirdharvest.farm/criticalareas/explorer](https://thirdharvest.farm/criticalareas/explorer)
 
 ## How to cite
 
-Third Harvest Inc. (2026). *2027 West Coast Stream Buffer Index: adopted stream buffer and riparian setback widths for 440 jurisdictions in Washington, Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada, Hawaii, Alaska, New Mexico, Delaware, Rhode Island, Connecticut and New Hampshire.* West Coast Critical Areas and Stream Buffer Index. https://thirdharvest.farm
+Third Harvest Inc. (2026). *2027 West Coast Stream Buffer Index: adopted stream buffer and riparian setback widths for 412 counties in Washington, Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada, Hawaii, Alaska, New Mexico, Delaware, Rhode Island, Connecticut and New Hampshire.* West Coast Critical Areas and Stream Buffer Index. https://thirdharvest.farm
 
 ## Notes
 

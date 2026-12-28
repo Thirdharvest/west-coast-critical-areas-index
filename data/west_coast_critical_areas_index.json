@@ -22,10 +22,11 @@
       "Connecticut": 9,
       "New Hampshire": 10,
       "Vermont": 14,
-      "Massachusetts": 14
+      "Massachusetts": 14,
+      "Colorado": 64
     },
-    "total_counties": 440,
-    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 440 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5, Alaska 30 of 30, New Mexico 33 of 33, Delaware 3 of 3, Rhode Island 5 of 5, Connecticut 9 of 9, New Hampshire 10 of 10, Vermont 14 of 14, Massachusetts 14 of 14).",
+    "total_counties": 504,
+    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 504 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5, Alaska 30 of 30, New Mexico 33 of 33, Delaware 3 of 3, Rhode Island 5 of 5, Connecticut 9 of 9, New Hampshire 10 of 10, Vermont 14 of 14, Massachusetts 14 of 14, Colorado 64 of 64).",
     "slogan": "Good land. Real value. Shared future.",
     "license": "CC BY 4.0",
     "note": "Advisory only. Buffer widths summarize each county's adopted code as reviewed on the date shown. Proposed changes are labeled in buffer_details. Not a legal determination."
@@ -6796,6 +6797,3330 @@
         "CAL FIRE Fire Hazard Severity Zones",
         "CGS Seismic Hazard Zones (liquefaction and earthquake-induced landslides)"
       ]
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Adams County",
+      "fips": "08001",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Adams County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Adams County land use regulations. Adams County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Adams County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Adams County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Adams County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Adams County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Adams County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/adams"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Alamosa County",
+      "fips": "08003",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Alamosa County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Alamosa County land use regulations. Alamosa County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Alamosa County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Alamosa County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Alamosa County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Alamosa County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Alamosa County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/alamosa"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Arapahoe County",
+      "fips": "08005",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Arapahoe County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Arapahoe County land use regulations. Arapahoe County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Arapahoe County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Arapahoe County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Arapahoe County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Arapahoe County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Arapahoe County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/arapahoe"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Archuleta County",
+      "fips": "08007",
+      "fish_or_perennial_buffer": "25",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Archuleta County Land Use Regulations, Section 5.2.1.2 Water Body Setbacks",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "25 ft",
+          "notes": "Source: Archuleta County Land Use Regulations, Section 5.2.1.2 Water Body Setbacks. Archuleta County Land Use Regulations Section 5.2.1.2 (all roads and driveways, and all structures and improvements, minimum of 25 feet from the ordinary high water mark of any perennial water body; no countywide numeric setback verified for intermittent streams)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "25",
+          "notes": "Source: Archuleta County Land Use Regulations, Section 5.2.1.2 Water Body Setbacks. Drawn on report maps: 25 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Archuleta County Land Use Regulations, Section 5.2.1.2 Water Body Setbacks. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Archuleta County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Archuleta County, Colorado: stream / riparian buffer 25 ft (fish or perennial), No adopted numeric width (intermittent or other); code basis Archuleta County Land Use Regulations Section 5.2.1.2 (all roads and driveways, and all structures and improvements, minimum of 25 feet from the ordinary high water mark of any perennial water body; no countywide numeric setback verified for intermittent streams).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Archuleta County Land Use Regulations, Section 5.2.1.2 Water Body Setbacks",
+          "url": "https://www.archuletacounty.gov/wp-content/uploads/2024/11/archuleta-county-land-use-regulations-book.pdf",
+          "kind": "code"
+        },
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/archuleta"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Baca County",
+      "fips": "08009",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Baca County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Baca County land use regulations. Baca County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Baca County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Baca County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Baca County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Baca County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Baca County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Baca County parcels (Best Available Guidance; no public countywide parcel REST layer was verified)",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/baca"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Bent County",
+      "fips": "08011",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Bent County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Bent County land use regulations. Bent County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Bent County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Bent County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Bent County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Bent County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Bent County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Bent County parcels (Best Available Guidance; no public countywide parcel REST layer was verified)",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/bent"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Boulder County",
+      "fips": "08013",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Boulder County Land Use Code",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Boulder County Land Use Code. Boulder County Land Use Code (no general countywide numeric stream or riparian setback verified; pipeline and composting distances are use-specific)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Boulder County Land Use Code. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Boulder County Land Use Code. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Boulder County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Boulder County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Boulder County Land Use Code (no general countywide numeric stream or riparian setback verified; pipeline and composting distances are use-specific).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Boulder County Land Use Code",
+          "url": "https://bouldercounty.gov/wp-content/uploads/2017/02/land-use-code.pdf",
+          "kind": "code"
+        },
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/boulder"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Chaffee County",
+      "fips": "08015",
+      "fish_or_perennial_buffer": "100",
+      "nonfish_or_intermittent_buffer": "50",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Chaffee County Land Use Code, Table 3.6.2.1 Minimum Resource Setbacks (effective January 1, 2025; amended September 16, 2025)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "100 ft",
+          "notes": "Source: Chaffee County Land Use Code, Table 3.6.2.1 Minimum Resource Setbacks (effective January 1, 2025; amended September 16, 2025). Chaffee County Land Use Code Table 3.6.2.1 (rivers 100 ft from the ordinary high-water mark; intermittent and seasonal streams 50 ft; wetlands under 1/3 acre 50 ft; wetlands 1/3 acre or larger 100 ft)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "100",
+          "notes": "Source: Chaffee County Land Use Code, Table 3.6.2.1 Minimum Resource Setbacks (effective January 1, 2025; amended September 16, 2025). Drawn on report maps: 100 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "50",
+          "notes": "Source: Chaffee County Land Use Code, Table 3.6.2.1 Minimum Resource Setbacks (effective January 1, 2025; amended September 16, 2025). Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Chaffee County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Chaffee County, Colorado: stream / riparian buffer 100 ft (fish or perennial), 50 ft (intermittent or other); code basis Chaffee County Land Use Code Table 3.6.2.1 (rivers 100 ft from the ordinary high-water mark; intermittent and seasonal streams 50 ft; wetlands under 1/3 acre 50 ft; wetlands 1/3 acre or larger 100 ft).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Chaffee County Land Use Code, Table 3.6.2.1 Minimum Resource Setbacks (effective January 1, 2025; amended September 16, 2025)",
+          "url": "https://www.chaffeecounty.org/",
+          "kind": "code"
+        },
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/chaffee"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Cheyenne County",
+      "fips": "08017",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Cheyenne County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Cheyenne County land use regulations. Cheyenne County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Cheyenne County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Cheyenne County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Cheyenne County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Cheyenne County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Cheyenne County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Cheyenne County parcels (Best Available Guidance; no public countywide parcel REST layer was verified)",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/cheyenne"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "City and County of Broomfield",
+      "fips": "08014",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Broomfield County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Broomfield County land use regulations. Broomfield County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Broomfield County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Broomfield County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Broomfield County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "City and County of Broomfield, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Broomfield County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/broomfield"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Clear Creek County",
+      "fips": "08019",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Clear Creek County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Clear Creek County land use regulations. Clear Creek County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Clear Creek County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Clear Creek County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Clear Creek County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Clear Creek County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Clear Creek County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/clear-creek"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Conejos County",
+      "fips": "08021",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Conejos County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Conejos County land use regulations. Conejos County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Conejos County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Conejos County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Conejos County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Conejos County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Conejos County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Conejos County parcels (Best Available Guidance; no public countywide parcel REST layer was verified)",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/conejos"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Costilla County",
+      "fips": "08023",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Costilla County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Costilla County land use regulations. Costilla County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Costilla County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Costilla County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Costilla County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Costilla County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Costilla County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Costilla County parcels (Costilla County CWPP County Assessors Data FeatureServer, Costilla Parcels layer 112)",
+          "url": "https://services1.arcgis.com/ypdMhhEhrtBXLtQv/arcgis/rest/services/102023_Costilla_County_CWPP_County_Assessors_Data/FeatureServer/112",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/costilla"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Crowley County",
+      "fips": "08025",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Crowley County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Crowley County land use regulations. Crowley County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Crowley County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Crowley County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Crowley County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Crowley County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Crowley County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Crowley County parcels (Best Available Guidance; no public countywide parcel REST layer was verified)",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/crowley"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Custer County",
+      "fips": "08027",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Custer County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Custer County land use regulations. Custer County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Custer County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Custer County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Custer County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Custer County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Custer County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/custer"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Delta County",
+      "fips": "08029",
+      "fish_or_perennial_buffer": "50",
+      "nonfish_or_intermittent_buffer": "50",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Delta County Land Use Code (2023), Chapter 3 bulk standards",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "50 ft",
+          "notes": "Source: Delta County Land Use Code (2023), Chapter 3 bulk standards. Delta County Land Use Code Chapter 3 bulk standards (all buildings and structures set back 50 ft from waterways such as a river, stream, or creek)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "50",
+          "notes": "Source: Delta County Land Use Code (2023), Chapter 3 bulk standards. Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "50",
+          "notes": "Source: Delta County Land Use Code (2023), Chapter 3 bulk standards. Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Delta County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Delta County, Colorado: stream / riparian buffer 50 ft (fish or perennial), 50 ft (intermittent or other); code basis Delta County Land Use Code Chapter 3 bulk standards (all buildings and structures set back 50 ft from waterways such as a river, stream, or creek).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Delta County Land Use Code (2023), Chapter 3 bulk standards",
+          "url": "https://deltacountyco.gov/DocumentCenter/View/16005/2023-Delta-County-Land-Use-Code",
+          "kind": "code"
+        },
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/delta"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Denver County",
+      "fips": "08031",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Denver County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Denver County land use regulations. Denver County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Denver County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Denver County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Denver County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Denver County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Denver County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/denver"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Dolores County",
+      "fips": "08033",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Dolores County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Dolores County land use regulations. Dolores County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Dolores County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Dolores County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Dolores County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Dolores County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Dolores County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/dolores"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Douglas County",
+      "fips": "08035",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Douglas County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Douglas County land use regulations. Douglas County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Douglas County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Douglas County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Douglas County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Douglas County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Douglas County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/douglas"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Eagle County",
+      "fips": "08037",
+      "fish_or_perennial_buffer": "50",
+      "nonfish_or_intermittent_buffer": "50",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Eagle County Land Use Regulations, Chapter 4, Table 4.4.3.1.A Minimum Aquatic Resource Setbacks (September 9, 2025)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "50 ft",
+          "notes": "Source: Eagle County Land Use Regulations, Chapter 4, Table 4.4.3.1.A Minimum Aquatic Resource Setbacks (September 9, 2025). Eagle County Land Use Regulations Table 4.4.3.1.A (ephemeral streams, lakes and ponds 50 ft; rivers and perennial streams 50 ft in RU, RS, MXN, MXC, C, RC and PLD districts, 75 ft in I, FH, RE, AR2, AR3, AR8 and PLR districts, and 100 ft in the BC district)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "50",
+          "notes": "Source: Eagle County Land Use Regulations, Chapter 4, Table 4.4.3.1.A Minimum Aquatic Resource Setbacks (September 9, 2025). Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "50",
+          "notes": "Source: Eagle County Land Use Regulations, Chapter 4, Table 4.4.3.1.A Minimum Aquatic Resource Setbacks (September 9, 2025). Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Eagle County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Eagle County, Colorado: stream / riparian buffer 50 ft (fish or perennial), 50 ft (intermittent or other); code basis Eagle County Land Use Regulations Table 4.4.3.1.A (ephemeral streams, lakes and ponds 50 ft; rivers and perennial streams 50 ft in RU, RS, MXN, MXC, C, RC and PLD districts, 75 ft in I, FH, RE, AR2, AR3, AR8 and PLR districts, and 100 ft in the BC district).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Eagle County Land Use Regulations, Chapter 4, Table 4.4.3.1.A Minimum Aquatic Resource Setbacks (September 9, 2025)",
+          "url": "https://go.boarddocs.com/co/eagleco/Board.nsf/files/DLCS6R712FCB/$file/ECLUR%20Ch%204%209-9-25.pdf",
+          "kind": "code"
+        },
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/eagle"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "El Paso County",
+      "fips": "08041",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "El Paso County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: El Paso County land use regulations. El Paso County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: El Paso County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: El Paso County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for El Paso County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "El Paso County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis El Paso County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/el-paso"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Elbert County",
+      "fips": "08039",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Elbert County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Elbert County land use regulations. Elbert County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Elbert County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Elbert County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Elbert County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Elbert County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Elbert County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/elbert"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Fremont County",
+      "fips": "08043",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Fremont County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Fremont County land use regulations. Fremont County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Fremont County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Fremont County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Fremont County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Fremont County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Fremont County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/fremont"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Garfield County",
+      "fips": "08045",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Garfield County Land Use and Development Code",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Garfield County Land Use and Development Code. Garfield County Land Use and Development Code (stormwater standards within 100 ft of a waterbody; 500 ft wetland and stream buffer only inside the Wildlife Habitat Area; no countywide numeric stream setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Garfield County Land Use and Development Code. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Garfield County Land Use and Development Code. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Garfield County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Garfield County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Garfield County Land Use and Development Code (stormwater standards within 100 ft of a waterbody; 500 ft wetland and stream buffer only inside the Wildlife Habitat Area; no countywide numeric stream setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/garfield"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Gilpin County",
+      "fips": "08047",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Gilpin County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Gilpin County land use regulations. Gilpin County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Gilpin County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Gilpin County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Gilpin County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Gilpin County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Gilpin County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/gilpin"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Grand County",
+      "fips": "08049",
+      "fish_or_perennial_buffer": "30",
+      "nonfish_or_intermittent_buffer": "30",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Grand County Zoning Regulations, Water Quality Setback (last amended December 22, 2026)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "30 ft",
+          "notes": "Source: Grand County Zoning Regulations, Water Quality Setback (last amended December 22, 2026). Grand County Zoning Regulations water quality setback (setback from the edge of a water body shall be a minimum of 30 feet)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "30",
+          "notes": "Source: Grand County Zoning Regulations, Water Quality Setback (last amended December 22, 2026). Drawn on report maps: 30 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "30",
+          "notes": "Source: Grand County Zoning Regulations, Water Quality Setback (last amended December 22, 2026). Drawn on report maps: 30 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Grand County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Grand County, Colorado: stream / riparian buffer 30 ft (fish or perennial), 30 ft (intermittent or other); code basis Grand County Zoning Regulations water quality setback (setback from the edge of a water body shall be a minimum of 30 feet).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Grand County Zoning Regulations, Water Quality Setback (last amended December 22, 2026)",
+          "url": "https://www.co.grand.co.us/",
+          "kind": "code"
+        },
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/grand"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Gunnison County",
+      "fips": "08051",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Gunnison County Land Use Resolution",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Gunnison County Land Use Resolution. Gunnison County Land Use Resolution (no current countywide numeric stream setback verified; a 2006 setbacks information sheet lists 25 ft from the ordinary high-water mark)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Gunnison County Land Use Resolution. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Gunnison County Land Use Resolution. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Gunnison County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Gunnison County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Gunnison County Land Use Resolution (no current countywide numeric stream setback verified; a 2006 setbacks information sheet lists 25 ft from the ordinary high-water mark).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Gunnison County Land Use Resolution",
+          "url": "https://www.gunnisoncounty.org/378/Land-Use-Resolution",
+          "kind": "code"
+        },
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/gunnison"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Hinsdale County",
+      "fips": "08053",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Hinsdale County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Hinsdale County land use regulations. Hinsdale County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Hinsdale County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Hinsdale County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Hinsdale County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Hinsdale County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Hinsdale County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/hinsdale"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Huerfano County",
+      "fips": "08055",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Huerfano County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Huerfano County land use regulations. Huerfano County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Huerfano County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Huerfano County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Huerfano County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Huerfano County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Huerfano County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/huerfano"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Jackson County",
+      "fips": "08057",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Jackson County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Jackson County land use regulations. Jackson County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Jackson County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Jackson County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Jackson County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Jackson County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Jackson County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Jackson County parcels (Best Available Guidance; no public countywide parcel REST layer was verified)",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/jackson"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Jefferson County",
+      "fips": "08059",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Jefferson County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Jefferson County land use regulations. Jefferson County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Jefferson County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Jefferson County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Jefferson County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Jefferson County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Jefferson County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/jefferson"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Kiowa County",
+      "fips": "08061",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Kiowa County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Kiowa County land use regulations. Kiowa County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Kiowa County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Kiowa County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Kiowa County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Kiowa County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Kiowa County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Kiowa County parcels (Best Available Guidance; no public countywide parcel REST layer was verified)",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/kiowa"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Kit Carson County",
+      "fips": "08063",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Kit Carson County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Kit Carson County land use regulations. Kit Carson County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Kit Carson County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Kit Carson County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Kit Carson County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Kit Carson County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Kit Carson County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Kit Carson County parcels (Best Available Guidance; no public countywide parcel REST layer was verified)",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/kit-carson"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "La Plata County",
+      "fips": "08067",
+      "fish_or_perennial_buffer": "50",
+      "nonfish_or_intermittent_buffer": "50",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "La Plata County Code, setbacks from streams, lakes, rivers, and wetlands",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "50 ft",
+          "notes": "Source: La Plata County Code, setbacks from streams, lakes, rivers, and wetlands. La Plata County Code (structures and improvements minimum setback of 50 horizontal feet from wetlands and the bank high-water line of streams and rivers)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "50",
+          "notes": "Source: La Plata County Code, setbacks from streams, lakes, rivers, and wetlands. Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "50",
+          "notes": "Source: La Plata County Code, setbacks from streams, lakes, rivers, and wetlands. Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for La Plata County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "La Plata County, Colorado: stream / riparian buffer 50 ft (fish or perennial), 50 ft (intermittent or other); code basis La Plata County Code (structures and improvements minimum setback of 50 horizontal feet from wetlands and the bank high-water line of streams and rivers).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "La Plata County Code, setbacks from streams, lakes, rivers, and wetlands",
+          "url": "https://online.encodeplus.com/regs/laplata-co/doc-view.aspx?secid=3091",
+          "kind": "code"
+        },
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/la-plata"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Lake County",
+      "fips": "08065",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Lake County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Lake County land use regulations. Lake County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Lake County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Lake County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Lake County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Lake County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Lake County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/lake"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Larimer County",
+      "fips": "08069",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Larimer County Land Use Code, Article 4, Section 4.4.2 Wetlands",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Larimer County Land Use Code, Article 4, Section 4.4.2 Wetlands. Larimer County Land Use Code Section 4.4.2 (wetland buffers 50 ft for wetlands of one acre or less and 100 ft for wetlands of more than one acre and Class 3 and 4 wetlands; no countywide numeric stream setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Larimer County Land Use Code, Article 4, Section 4.4.2 Wetlands. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Larimer County Land Use Code, Article 4, Section 4.4.2 Wetlands. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Larimer County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Larimer County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Larimer County Land Use Code Section 4.4.2 (wetland buffers 50 ft for wetlands of one acre or less and 100 ft for wetlands of more than one acre and Class 3 and 4 wetlands; no countywide numeric stream setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Larimer County Land Use Code, Article 4, Section 4.4.2 Wetlands",
+          "url": "https://www.larimer.org/sites/default/files/article-4-development-standards-redline_4.pdf",
+          "kind": "code"
+        },
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/larimer"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Las Animas County",
+      "fips": "08071",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Las Animas County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Las Animas County land use regulations. Las Animas County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Las Animas County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Las Animas County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Las Animas County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Las Animas County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Las Animas County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Las Animas County parcels (Best Available Guidance; no public countywide parcel REST layer was verified)",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/las-animas"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Lincoln County",
+      "fips": "08073",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Lincoln County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Lincoln County land use regulations. Lincoln County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Lincoln County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Lincoln County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Lincoln County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Lincoln County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Lincoln County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Lincoln County parcels (Best Available Guidance; no public countywide parcel REST layer was verified)",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/lincoln"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Logan County",
+      "fips": "08075",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Logan County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Logan County land use regulations. Logan County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Logan County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Logan County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Logan County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Logan County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Logan County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/logan"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Mesa County",
+      "fips": "08077",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Mesa County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Mesa County land use regulations. Mesa County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Mesa County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Mesa County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Mesa County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Mesa County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Mesa County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/mesa"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Mineral County",
+      "fips": "08079",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Mineral County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Mineral County land use regulations. Mineral County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Mineral County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Mineral County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Mineral County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Mineral County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Mineral County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Mineral County parcels (Best Available Guidance; no public countywide parcel REST layer was verified)",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/mineral"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Moffat County",
+      "fips": "08081",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Moffat County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Moffat County land use regulations. Moffat County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Moffat County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Moffat County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Moffat County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Moffat County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Moffat County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/moffat"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Montezuma County",
+      "fips": "08083",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Montezuma County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Montezuma County land use regulations. Montezuma County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Montezuma County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Montezuma County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Montezuma County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Montezuma County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Montezuma County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/montezuma"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Montrose County",
+      "fips": "08085",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Montrose County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Montrose County land use regulations. Montrose County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Montrose County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Montrose County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Montrose County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Montrose County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Montrose County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/montrose"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Morgan County",
+      "fips": "08087",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Morgan County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Morgan County land use regulations. Morgan County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Morgan County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Morgan County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Morgan County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Morgan County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Morgan County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/morgan"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Otero County",
+      "fips": "08089",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Otero County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Otero County land use regulations. Otero County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Otero County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Otero County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Otero County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Otero County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Otero County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/otero"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Ouray County",
+      "fips": "08091",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Ouray County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Ouray County land use regulations. Ouray County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Ouray County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Ouray County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Ouray County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Ouray County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Ouray County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/ouray"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Park County",
+      "fips": "08093",
+      "fish_or_perennial_buffer": "50",
+      "nonfish_or_intermittent_buffer": "50",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Park County Land Use Regulations, Article V zoning development standards (revised July 2025)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "50 ft",
+          "notes": "Source: Park County Land Use Regulations, Article V zoning development standards (revised July 2025). Park County Land Use Regulations (principal and accessory structures 50 ft from any side of any watercourse and 50 ft from any side of any wetland)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "50",
+          "notes": "Source: Park County Land Use Regulations, Article V zoning development standards (revised July 2025). Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "50",
+          "notes": "Source: Park County Land Use Regulations, Article V zoning development standards (revised July 2025). Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Park County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Park County, Colorado: stream / riparian buffer 50 ft (fish or perennial), 50 ft (intermittent or other); code basis Park County Land Use Regulations (principal and accessory structures 50 ft from any side of any watercourse and 50 ft from any side of any wetland).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Park County Land Use Regulations, Article V zoning development standards (revised July 2025)",
+          "url": "https://parkco.us/189/Land-Use-Regulations",
+          "kind": "code"
+        },
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/park"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Phillips County",
+      "fips": "08095",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Phillips County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Phillips County land use regulations. Phillips County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Phillips County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Phillips County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Phillips County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Phillips County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Phillips County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Phillips County parcels (Best Available Guidance; no public countywide parcel REST layer was verified)",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/phillips"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Pitkin County",
+      "fips": "08097",
+      "fish_or_perennial_buffer": "100",
+      "nonfish_or_intermittent_buffer": "100",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Pitkin County Land Use Code, Title 8, Section 7-20-80",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "100 ft",
+          "notes": "Source: Pitkin County Land Use Code, Title 8, Section 7-20-80. Pitkin County Land Use Code Section 7-20-80 (riparian area and wetland buffer of at least 100 ft from the identifiable high water line of USGS blue-line perennial streams and intermittent streams; isolated wetlands and riparian areas minimum 25 ft, disclosed)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "100",
+          "notes": "Source: Pitkin County Land Use Code, Title 8, Section 7-20-80. Drawn on report maps: 100 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "100",
+          "notes": "Source: Pitkin County Land Use Code, Title 8, Section 7-20-80. Drawn on report maps: 100 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Pitkin County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Pitkin County, Colorado: stream / riparian buffer 100 ft (fish or perennial), 100 ft (intermittent or other); code basis Pitkin County Land Use Code Section 7-20-80 (riparian area and wetland buffer of at least 100 ft from the identifiable high water line of USGS blue-line perennial streams and intermittent streams; isolated wetlands and riparian areas minimum 25 ft, disclosed).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Pitkin County Land Use Code, Title 8, Section 7-20-80",
+          "url": "https://sites.google.com/pitkincounty.com/title-8/home/chapter-7-development-standards/7-20-rural-character-environmental-protection-and-natural-hazards",
+          "kind": "code"
+        },
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/pitkin"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Prowers County",
+      "fips": "08099",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Prowers County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Prowers County land use regulations. Prowers County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Prowers County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Prowers County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Prowers County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Prowers County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Prowers County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Prowers County parcels (Best Available Guidance; no public countywide parcel REST layer was verified)",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/prowers"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Pueblo County",
+      "fips": "08101",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Pueblo County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Pueblo County land use regulations. Pueblo County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Pueblo County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Pueblo County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Pueblo County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Pueblo County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Pueblo County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/pueblo"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Rio Blanco County",
+      "fips": "08103",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Rio Blanco County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Rio Blanco County land use regulations. Rio Blanco County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Rio Blanco County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Rio Blanco County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Rio Blanco County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Rio Blanco County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Rio Blanco County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/rio-blanco"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Rio Grande County",
+      "fips": "08105",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Rio Grande County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Rio Grande County land use regulations. Rio Grande County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Rio Grande County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Rio Grande County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Rio Grande County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Rio Grande County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Rio Grande County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/rio-grande"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Routt County",
+      "fips": "08107",
+      "fish_or_perennial_buffer": "50",
+      "nonfish_or_intermittent_buffer": "50",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Routt County Unified Development Code, waterbody setbacks",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "50 ft",
+          "notes": "Source: Routt County Unified Development Code, waterbody setbacks. Routt County Unified Development Code (minimum interior waterbody setback of 50 ft measured horizontally from the ordinary high-water mark)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "50",
+          "notes": "Source: Routt County Unified Development Code, waterbody setbacks. Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "50",
+          "notes": "Source: Routt County Unified Development Code, waterbody setbacks. Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Routt County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Routt County, Colorado: stream / riparian buffer 50 ft (fish or perennial), 50 ft (intermittent or other); code basis Routt County Unified Development Code (minimum interior waterbody setback of 50 ft measured horizontally from the ordinary high-water mark).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Routt County Unified Development Code, waterbody setbacks",
+          "url": "https://www.co.routt.co.us/DocumentCenter/View/16306/Routt-County-UDC",
+          "kind": "code"
+        },
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/routt"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Saguache County",
+      "fips": "08109",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Saguache County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Saguache County land use regulations. Saguache County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Saguache County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Saguache County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Saguache County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Saguache County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Saguache County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/saguache"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "San Juan County",
+      "fips": "08111",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "San Juan County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: San Juan County land use regulations. San Juan County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: San Juan County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: San Juan County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for San Juan County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "San Juan County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis San Juan County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/san-juan"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "San Miguel County",
+      "fips": "08113",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "San Miguel County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: San Miguel County land use regulations. San Miguel County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: San Miguel County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: San Miguel County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for San Miguel County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "San Miguel County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis San Miguel County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/san-miguel"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Sedgwick County",
+      "fips": "08115",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Sedgwick County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Sedgwick County land use regulations. Sedgwick County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Sedgwick County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Sedgwick County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Sedgwick County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Sedgwick County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Sedgwick County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/sedgwick"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Summit County",
+      "fips": "08117",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Summit County Land Use and Development Code, Chapter 7 streamside buffers",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Summit County Land Use and Development Code, Chapter 7 streamside buffers. Summit County Land Use and Development Code Chapter 7 (soil disturbance prohibited within 25 ft of a lake, stream or intermittent stream except when approved; not verified as a general structure setback)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Summit County Land Use and Development Code, Chapter 7 streamside buffers. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Summit County Land Use and Development Code, Chapter 7 streamside buffers. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Summit County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Summit County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Summit County Land Use and Development Code Chapter 7 (soil disturbance prohibited within 25 ft of a lake, stream or intermittent stream except when approved; not verified as a general structure setback).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/summit"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Teller County",
+      "fips": "08119",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Teller County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Teller County land use regulations. Teller County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Teller County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Teller County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Teller County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Teller County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Teller County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/teller"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Washington County",
+      "fips": "08121",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Washington County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Washington County land use regulations. Washington County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Washington County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Washington County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Washington County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Washington County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Washington County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/washington"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Weld County",
+      "fips": "08123",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Weld County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Weld County land use regulations. Weld County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Weld County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Weld County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Weld County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Weld County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Weld County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/weld"
+    },
+    {
+      "state": "CO",
+      "state_name": "Colorado",
+      "county": "Yuma County",
+      "fips": "08125",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Yuma County land use regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Yuma County land use regulations. Yuma County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Yuma County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Yuma County land use regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Yuma County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Colorado Division of Water Resources structures, COMaP conservation easements, Colorado Parks and Wildlife habitat, and USFS wildland-urban interface. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Yuma County, Colorado: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Yuma County land use regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Colorado Office of Information Technology statewide public parcels",
+          "url": "https://gis.colorado.gov/public/rest/services/Address_and_Parcel/Colorado_Public_Parcels/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/co/yuma"
     },
     {
       "state": "CT",
