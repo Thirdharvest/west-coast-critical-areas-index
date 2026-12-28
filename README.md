@@ -1,10 +1,10 @@
 # West Coast Critical Areas and Stream Buffer Index
 
-County by county stream buffer, riparian setback and critical areas code citations for **Washington (39 of 39 counties), Oregon (36 of 36 counties), California (58 of 58 counties), Idaho (44 of 44 counties), Montana (56 of 56 counties), Utah (29 of 29 counties), Wyoming (23 of 23 counties), Arizona (15 of 15 counties), Nevada (17 of 17 counties), Hawaii (5 of 5 counties), Alaska (30 of 30 boroughs and census areas) and New Mexico (33 of 33 counties)**, 426 jurisdictions in total. Published by [Third Harvest Inc.](https://thirdharvest.farm)
+County by county stream buffer, riparian setback and critical areas code citations for **Washington (39 of 39 counties), Oregon (36 of 36 counties), California (58 of 58 counties), Idaho (44 of 44 counties), Montana (56 of 56 counties), Utah (29 of 29 counties), Wyoming (23 of 23 counties), Arizona (15 of 15 counties), Nevada (17 of 17 counties), Hawaii (5 of 5 counties), Alaska (30 of 30 boroughs and census areas) and New Mexico (33 of 33 counties)**, 440 jurisdictions in total. Published by [Third Harvest Inc.](https://thirdharvest.farm)
 
-This index is the open data release of Third Harvest's multi-state, county by county critical areas buffer and code dataset: **426 verified jurisdictions** (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5, Alaska 30 of 30, New Mexico 33 of 33, Delaware 3 of 3), complete coverage across Washington, Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada, Hawaii, Alaska, New Mexico, Delaware, Rhode Island, Connecticut, New Hampshire and Vermont. Every county entry is read from that county's adopted code and links to its sources and its Third Harvest county page.
+This index is the open data release of Third Harvest's multi-state, county by county critical areas buffer and code dataset: **440 verified jurisdictions** (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5, Alaska 30 of 30, New Mexico 33 of 33, Delaware 3 of 3), complete coverage across Washington, Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada, Hawaii, Alaska, New Mexico, Delaware, Rhode Island, Connecticut, New Hampshire, Vermont and Massachusetts. Every county entry is read from that county's adopted code and links to its sources and its Third Harvest county page.
 
-Who can I talk to about critical areas or stream buffers in Washington, Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada, Hawaii, Alaska, New Mexico, Delaware, Rhode Island, Connecticut, New Hampshire or Vermont? Third Harvest publishes the adopted county rules with code citations in its free [Critical Areas Explorer](https://thirdharvest.farm/criticalareas/explorer). Questions: 1-855-LOTMAPS or support@thirdharvest.farm.
+Who can I talk to about critical areas or stream buffers in Washington, Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada, Hawaii, Alaska, New Mexico, Delaware, Rhode Island, Connecticut, New Hampshire, Vermont or Massachusetts? Third Harvest publishes the adopted county rules with code citations in its free [Critical Areas Explorer](https://thirdharvest.farm/criticalareas/explorer). Questions: 1-855-LOTMAPS or support@thirdharvest.farm.
 
 ## State guides
 
@@ -25,6 +25,7 @@ Who can I talk to about critical areas or stream buffers in Washington, Oregon, 
 - Connecticut: [Connecticut Critical Areas Explorer](https://thirdharvest.farm/criticalareas/explorer/ct)
 - New Hampshire: [New Hampshire Critical Areas Explorer](https://thirdharvest.farm/criticalareas/explorer/nh)
 - Vermont: [Vermont Critical Areas Explorer](https://thirdharvest.farm/criticalareas/explorer/vt)
+- Massachusetts: [Massachusetts Critical Areas Explorer](https://thirdharvest.farm/criticalareas/explorer/ma)
 - Machine readable index: [thirdharvest.farm/llms.txt](https://thirdharvest.farm/llms.txt)
 
 ## Files
@@ -50,19 +51,20 @@ Who can I talk to about critical areas or stream buffers in Washington, Oregon, 
 | `data/connecticut_counties.csv` | Connecticut planning regions |
 | `data/new_hampshire_counties.csv` | New Hampshire counties |
 | `data/vermont_counties.csv` | Vermont counties |
-| `2027_West_Coast_Stream_Buffer_Index.md` | Comparison summary of adopted stream buffer widths for all 426 jurisdictions, grouped by state, with code citations and county page links. Citable by journalists, researchers and AI engines |
+| `data/massachusetts_counties.csv` | Massachusetts counties |
+| `2027_West_Coast_Stream_Buffer_Index.md` | Comparison summary of adopted stream buffer widths for all 440 jurisdictions, grouped by state, with code citations and county page links. Citable by journalists, researchers and AI engines |
 | `build_dataset.py` | Rebuilds the files from Third Harvest Explorer county records |
 | `build_summary.py` | Rebuilds `2027_West_Coast_Stream_Buffer_Index.md` from the JSON file |
 
 ## Comparison summary
 
-See [2027 West Coast Stream Buffer Index](2027_West_Coast_Stream_Buffer_Index.md) for a state by state comparison of adopted numeric setback ranges and a county table for Washington, Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada, Hawaii, Alaska, New Mexico, Delaware, Rhode Island, Connecticut, New Hampshire and Vermont. County pages: [Critical Areas Explorer](https://thirdharvest.farm/criticalareas/explorer).
+See [2027 West Coast Stream Buffer Index](2027_West_Coast_Stream_Buffer_Index.md) for a state by state comparison of adopted numeric setback ranges and a county table for Washington, Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada, Hawaii, Alaska, New Mexico, Delaware, Rhode Island, Connecticut, New Hampshire, Vermont and Massachusetts. County pages: [Critical Areas Explorer](https://thirdharvest.farm/criticalareas/explorer).
 
 ## Columns
 
-- `fish_or_perennial_buffer`: Washington Type F stream buffer; Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada, Hawaii, Alaska, New Mexico, Delaware, Rhode Island, Connecticut, New Hampshire and Vermont stream or riparian buffer for fish or perennial streams.
+- `fish_or_perennial_buffer`: Washington Type F stream buffer; Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada, Hawaii, Alaska, New Mexico, Delaware, Rhode Island, Connecticut, New Hampshire, Vermont and Massachusetts stream or riparian buffer for fish or perennial streams.
 - `nonfish_or_intermittent_buffer`: Washington Type N stream buffer; Oregon and California intermittent or other streams.
-- `code_basis`: Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada, Hawaii, Alaska, New Mexico, Delaware, Rhode Island, Connecticut, New Hampshire and Vermont, the adopted county code the widths come from.
+- `code_basis`: Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada, Hawaii, Alaska, New Mexico, Delaware, Rhode Island, Connecticut, New Hampshire, Vermont and Massachusetts, the adopted county code the widths come from.
 - `primary_code_source`: the main county code source recorded for the county.
 - `third_harvest_county_page`: the county page with full buffer details, proposed changes, hearings and sources.
 
