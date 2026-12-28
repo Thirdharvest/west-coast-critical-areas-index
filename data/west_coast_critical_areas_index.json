@@ -3,7 +3,7 @@
     "title": "West Coast Critical Areas and Stream Buffer Index",
     "publisher": "Third Harvest Inc.",
     "website": "https://thirdharvest.farm",
-    "generated": "2026-12-25",
+    "generated": "2026-12-28",
     "county_counts": {
       "Washington": 39,
       "Oregon": 36,
@@ -20,10 +20,11 @@
       "Delaware": 3,
       "Rhode Island": 5,
       "Connecticut": 9,
-      "New Hampshire": 10
+      "New Hampshire": 10,
+      "Vermont": 14
     },
-    "total_counties": 412,
-    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 412 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5, Alaska 30 of 30, New Mexico 33 of 33, Delaware 3 of 3, Rhode Island 5 of 5, Connecticut 9 of 9, New Hampshire 10 of 10).",
+    "total_counties": 426,
+    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 426 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5, Alaska 30 of 30, New Mexico 33 of 33, Delaware 3 of 3, Rhode Island 5 of 5, Connecticut 9 of 9, New Hampshire 10 of 10, Vermont 14 of 14).",
     "slogan": "Good land. Real value. Shared future.",
     "license": "CC BY 4.0",
     "note": "Advisory only. Buffer widths summarize each county's adopted code as reviewed on the date shown. Proposed changes are labeled in buffer_details. Not a legal determination."
@@ -21521,6 +21522,1000 @@
         "Utah Division of Forestry, Fire and State Lands wildfire risk / WUI",
         "Utah stream channel alteration permit disclosure (Utah Code 73-3-29 and R655-13)"
       ]
+    },
+    {
+      "state": "VT",
+      "state_name": "Vermont",
+      "county": "Addison County",
+      "fips": "50001",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Vermont Wetland Rules and the Shoreland Protection Act (10 V.S.A. chapter 49A) (Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules. A 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Municipal zoning and flood hazard bylaws also apply. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Wetland and shoreland rules",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "Vermont wetland permits, shoreland permits, river corridor review, municipal zoning and flood hazard bylaws, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "Vermont wetland permits, shoreland permits, river corridor review, municipal zoning and flood hazard bylaws, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "No single numeric width drawn on every mapped line (not drawn)",
+          "distanceFt": "Wetland and shoreland widths apply to significant wetlands and protected lakes; no stream band is drawn.",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Addison County, Vermont: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules. A 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Municipal zoning and flood hazard bylaws also apply. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 28, 2026",
+      "sources": [
+        {
+          "label": "Vermont Wetland Rules",
+          "url": "https://dec.vermont.gov/sites/dec/files/documents/wsmd_VermontWetlandRules_2023-02-10.pdf",
+          "kind": "code"
+        },
+        {
+          "label": "10 V.S.A. section 1442, Shoreland Protection Act",
+          "url": "https://legislature.vermont.gov/statutes/section/10/049A/01442",
+          "kind": "code"
+        },
+        {
+          "label": "Vermont Wetland Rules and the Shoreland Protection Act (10 V.S.A. chapter 49A)",
+          "url": "https://dec.vermont.gov/document/vermont-wetland-rules-2023",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/vt/addison"
+    },
+    {
+      "state": "VT",
+      "state_name": "Vermont",
+      "county": "Bennington County",
+      "fips": "50003",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Vermont Wetland Rules and the Shoreland Protection Act (10 V.S.A. chapter 49A) (Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules. A 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Municipal zoning and flood hazard bylaws also apply. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Wetland and shoreland rules",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "Vermont wetland permits, shoreland permits, river corridor review, municipal zoning and flood hazard bylaws, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "Vermont wetland permits, shoreland permits, river corridor review, municipal zoning and flood hazard bylaws, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "No single numeric width drawn on every mapped line (not drawn)",
+          "distanceFt": "Wetland and shoreland widths apply to significant wetlands and protected lakes; no stream band is drawn.",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Bennington County, Vermont: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules. A 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Municipal zoning and flood hazard bylaws also apply. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 28, 2026",
+      "sources": [
+        {
+          "label": "Vermont Wetland Rules",
+          "url": "https://dec.vermont.gov/sites/dec/files/documents/wsmd_VermontWetlandRules_2023-02-10.pdf",
+          "kind": "code"
+        },
+        {
+          "label": "10 V.S.A. section 1442, Shoreland Protection Act",
+          "url": "https://legislature.vermont.gov/statutes/section/10/049A/01442",
+          "kind": "code"
+        },
+        {
+          "label": "Vermont Wetland Rules and the Shoreland Protection Act (10 V.S.A. chapter 49A)",
+          "url": "https://dec.vermont.gov/document/vermont-wetland-rules-2023",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/vt/bennington"
+    },
+    {
+      "state": "VT",
+      "state_name": "Vermont",
+      "county": "Caledonia County",
+      "fips": "50005",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Vermont Wetland Rules and the Shoreland Protection Act (10 V.S.A. chapter 49A) (Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules. A 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Municipal zoning and flood hazard bylaws also apply. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Wetland and shoreland rules",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "Vermont wetland permits, shoreland permits, river corridor review, municipal zoning and flood hazard bylaws, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "Vermont wetland permits, shoreland permits, river corridor review, municipal zoning and flood hazard bylaws, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "No single numeric width drawn on every mapped line (not drawn)",
+          "distanceFt": "Wetland and shoreland widths apply to significant wetlands and protected lakes; no stream band is drawn.",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Caledonia County, Vermont: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules. A 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Municipal zoning and flood hazard bylaws also apply. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 28, 2026",
+      "sources": [
+        {
+          "label": "Vermont Wetland Rules",
+          "url": "https://dec.vermont.gov/sites/dec/files/documents/wsmd_VermontWetlandRules_2023-02-10.pdf",
+          "kind": "code"
+        },
+        {
+          "label": "10 V.S.A. section 1442, Shoreland Protection Act",
+          "url": "https://legislature.vermont.gov/statutes/section/10/049A/01442",
+          "kind": "code"
+        },
+        {
+          "label": "Vermont Wetland Rules and the Shoreland Protection Act (10 V.S.A. chapter 49A)",
+          "url": "https://dec.vermont.gov/document/vermont-wetland-rules-2023",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/vt/caledonia"
+    },
+    {
+      "state": "VT",
+      "state_name": "Vermont",
+      "county": "Chittenden County",
+      "fips": "50007",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Vermont Wetland Rules and the Shoreland Protection Act (10 V.S.A. chapter 49A) (Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules. A 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Municipal zoning and flood hazard bylaws also apply. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Wetland and shoreland rules",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "Vermont wetland permits, shoreland permits, river corridor review, municipal zoning and flood hazard bylaws, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "Vermont wetland permits, shoreland permits, river corridor review, municipal zoning and flood hazard bylaws, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "No single numeric width drawn on every mapped line (not drawn)",
+          "distanceFt": "Wetland and shoreland widths apply to significant wetlands and protected lakes; no stream band is drawn.",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Chittenden County, Vermont: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules. A 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Municipal zoning and flood hazard bylaws also apply. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 28, 2026",
+      "sources": [
+        {
+          "label": "Vermont Wetland Rules",
+          "url": "https://dec.vermont.gov/sites/dec/files/documents/wsmd_VermontWetlandRules_2023-02-10.pdf",
+          "kind": "code"
+        },
+        {
+          "label": "10 V.S.A. section 1442, Shoreland Protection Act",
+          "url": "https://legislature.vermont.gov/statutes/section/10/049A/01442",
+          "kind": "code"
+        },
+        {
+          "label": "Vermont Wetland Rules and the Shoreland Protection Act (10 V.S.A. chapter 49A)",
+          "url": "https://dec.vermont.gov/document/vermont-wetland-rules-2023",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/vt/chittenden"
+    },
+    {
+      "state": "VT",
+      "state_name": "Vermont",
+      "county": "Essex County",
+      "fips": "50009",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Vermont Wetland Rules and the Shoreland Protection Act (10 V.S.A. chapter 49A) (Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules. A 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Municipal zoning and flood hazard bylaws also apply. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Wetland and shoreland rules",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "Vermont wetland permits, shoreland permits, river corridor review, municipal zoning and flood hazard bylaws, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "Vermont wetland permits, shoreland permits, river corridor review, municipal zoning and flood hazard bylaws, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "No single numeric width drawn on every mapped line (not drawn)",
+          "distanceFt": "Wetland and shoreland widths apply to significant wetlands and protected lakes; no stream band is drawn.",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Essex County, Vermont: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules. A 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Municipal zoning and flood hazard bylaws also apply. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 28, 2026",
+      "sources": [
+        {
+          "label": "Vermont Wetland Rules",
+          "url": "https://dec.vermont.gov/sites/dec/files/documents/wsmd_VermontWetlandRules_2023-02-10.pdf",
+          "kind": "code"
+        },
+        {
+          "label": "10 V.S.A. section 1442, Shoreland Protection Act",
+          "url": "https://legislature.vermont.gov/statutes/section/10/049A/01442",
+          "kind": "code"
+        },
+        {
+          "label": "Vermont Wetland Rules and the Shoreland Protection Act (10 V.S.A. chapter 49A)",
+          "url": "https://dec.vermont.gov/document/vermont-wetland-rules-2023",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/vt/essex"
+    },
+    {
+      "state": "VT",
+      "state_name": "Vermont",
+      "county": "Franklin County",
+      "fips": "50011",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Vermont Wetland Rules and the Shoreland Protection Act (10 V.S.A. chapter 49A) (Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules. A 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Municipal zoning and flood hazard bylaws also apply. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Wetland and shoreland rules",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "Vermont wetland permits, shoreland permits, river corridor review, municipal zoning and flood hazard bylaws, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "Vermont wetland permits, shoreland permits, river corridor review, municipal zoning and flood hazard bylaws, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "No single numeric width drawn on every mapped line (not drawn)",
+          "distanceFt": "Wetland and shoreland widths apply to significant wetlands and protected lakes; no stream band is drawn.",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Franklin County, Vermont: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules. A 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Municipal zoning and flood hazard bylaws also apply. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 28, 2026",
+      "sources": [
+        {
+          "label": "Vermont Wetland Rules",
+          "url": "https://dec.vermont.gov/sites/dec/files/documents/wsmd_VermontWetlandRules_2023-02-10.pdf",
+          "kind": "code"
+        },
+        {
+          "label": "10 V.S.A. section 1442, Shoreland Protection Act",
+          "url": "https://legislature.vermont.gov/statutes/section/10/049A/01442",
+          "kind": "code"
+        },
+        {
+          "label": "Vermont Wetland Rules and the Shoreland Protection Act (10 V.S.A. chapter 49A)",
+          "url": "https://dec.vermont.gov/document/vermont-wetland-rules-2023",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/vt/franklin"
+    },
+    {
+      "state": "VT",
+      "state_name": "Vermont",
+      "county": "Grand Isle County",
+      "fips": "50013",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Vermont Wetland Rules and the Shoreland Protection Act (10 V.S.A. chapter 49A) (Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules. A 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Municipal zoning and flood hazard bylaws also apply. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Wetland and shoreland rules",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "Vermont wetland permits, shoreland permits, river corridor review, municipal zoning and flood hazard bylaws, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "Vermont wetland permits, shoreland permits, river corridor review, municipal zoning and flood hazard bylaws, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "No single numeric width drawn on every mapped line (not drawn)",
+          "distanceFt": "Wetland and shoreland widths apply to significant wetlands and protected lakes; no stream band is drawn.",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Grand Isle County, Vermont: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules. A 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Municipal zoning and flood hazard bylaws also apply. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 28, 2026",
+      "sources": [
+        {
+          "label": "Vermont Wetland Rules",
+          "url": "https://dec.vermont.gov/sites/dec/files/documents/wsmd_VermontWetlandRules_2023-02-10.pdf",
+          "kind": "code"
+        },
+        {
+          "label": "10 V.S.A. section 1442, Shoreland Protection Act",
+          "url": "https://legislature.vermont.gov/statutes/section/10/049A/01442",
+          "kind": "code"
+        },
+        {
+          "label": "Vermont Wetland Rules and the Shoreland Protection Act (10 V.S.A. chapter 49A)",
+          "url": "https://dec.vermont.gov/document/vermont-wetland-rules-2023",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/vt/grand-isle"
+    },
+    {
+      "state": "VT",
+      "state_name": "Vermont",
+      "county": "Lamoille County",
+      "fips": "50015",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Vermont Wetland Rules and the Shoreland Protection Act (10 V.S.A. chapter 49A) (Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules. A 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Municipal zoning and flood hazard bylaws also apply. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Wetland and shoreland rules",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "Vermont wetland permits, shoreland permits, river corridor review, municipal zoning and flood hazard bylaws, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "Vermont wetland permits, shoreland permits, river corridor review, municipal zoning and flood hazard bylaws, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "No single numeric width drawn on every mapped line (not drawn)",
+          "distanceFt": "Wetland and shoreland widths apply to significant wetlands and protected lakes; no stream band is drawn.",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Lamoille County, Vermont: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules. A 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Municipal zoning and flood hazard bylaws also apply. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 28, 2026",
+      "sources": [
+        {
+          "label": "Vermont Wetland Rules",
+          "url": "https://dec.vermont.gov/sites/dec/files/documents/wsmd_VermontWetlandRules_2023-02-10.pdf",
+          "kind": "code"
+        },
+        {
+          "label": "10 V.S.A. section 1442, Shoreland Protection Act",
+          "url": "https://legislature.vermont.gov/statutes/section/10/049A/01442",
+          "kind": "code"
+        },
+        {
+          "label": "Vermont Wetland Rules and the Shoreland Protection Act (10 V.S.A. chapter 49A)",
+          "url": "https://dec.vermont.gov/document/vermont-wetland-rules-2023",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/vt/lamoille"
+    },
+    {
+      "state": "VT",
+      "state_name": "Vermont",
+      "county": "Orange County",
+      "fips": "50017",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Vermont Wetland Rules and the Shoreland Protection Act (10 V.S.A. chapter 49A) (Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules. A 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Municipal zoning and flood hazard bylaws also apply. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Wetland and shoreland rules",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "Vermont wetland permits, shoreland permits, river corridor review, municipal zoning and flood hazard bylaws, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "Vermont wetland permits, shoreland permits, river corridor review, municipal zoning and flood hazard bylaws, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "No single numeric width drawn on every mapped line (not drawn)",
+          "distanceFt": "Wetland and shoreland widths apply to significant wetlands and protected lakes; no stream band is drawn.",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Orange County, Vermont: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules. A 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Municipal zoning and flood hazard bylaws also apply. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 28, 2026",
+      "sources": [
+        {
+          "label": "Vermont Wetland Rules",
+          "url": "https://dec.vermont.gov/sites/dec/files/documents/wsmd_VermontWetlandRules_2023-02-10.pdf",
+          "kind": "code"
+        },
+        {
+          "label": "10 V.S.A. section 1442, Shoreland Protection Act",
+          "url": "https://legislature.vermont.gov/statutes/section/10/049A/01442",
+          "kind": "code"
+        },
+        {
+          "label": "Vermont Wetland Rules and the Shoreland Protection Act (10 V.S.A. chapter 49A)",
+          "url": "https://dec.vermont.gov/document/vermont-wetland-rules-2023",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/vt/orange"
+    },
+    {
+      "state": "VT",
+      "state_name": "Vermont",
+      "county": "Orleans County",
+      "fips": "50019",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Vermont Wetland Rules and the Shoreland Protection Act (10 V.S.A. chapter 49A) (Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules. A 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Municipal zoning and flood hazard bylaws also apply. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Wetland and shoreland rules",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "Vermont wetland permits, shoreland permits, river corridor review, municipal zoning and flood hazard bylaws, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "Vermont wetland permits, shoreland permits, river corridor review, municipal zoning and flood hazard bylaws, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "No single numeric width drawn on every mapped line (not drawn)",
+          "distanceFt": "Wetland and shoreland widths apply to significant wetlands and protected lakes; no stream band is drawn.",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Orleans County, Vermont: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules. A 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Municipal zoning and flood hazard bylaws also apply. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 28, 2026",
+      "sources": [
+        {
+          "label": "Vermont Wetland Rules",
+          "url": "https://dec.vermont.gov/sites/dec/files/documents/wsmd_VermontWetlandRules_2023-02-10.pdf",
+          "kind": "code"
+        },
+        {
+          "label": "10 V.S.A. section 1442, Shoreland Protection Act",
+          "url": "https://legislature.vermont.gov/statutes/section/10/049A/01442",
+          "kind": "code"
+        },
+        {
+          "label": "Vermont Wetland Rules and the Shoreland Protection Act (10 V.S.A. chapter 49A)",
+          "url": "https://dec.vermont.gov/document/vermont-wetland-rules-2023",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/vt/orleans"
+    },
+    {
+      "state": "VT",
+      "state_name": "Vermont",
+      "county": "Rutland County",
+      "fips": "50021",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Vermont Wetland Rules and the Shoreland Protection Act (10 V.S.A. chapter 49A) (Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules. A 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Municipal zoning and flood hazard bylaws also apply. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Wetland and shoreland rules",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "Vermont wetland permits, shoreland permits, river corridor review, municipal zoning and flood hazard bylaws, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "Vermont wetland permits, shoreland permits, river corridor review, municipal zoning and flood hazard bylaws, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "No single numeric width drawn on every mapped line (not drawn)",
+          "distanceFt": "Wetland and shoreland widths apply to significant wetlands and protected lakes; no stream band is drawn.",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Rutland County, Vermont: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules. A 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Municipal zoning and flood hazard bylaws also apply. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 28, 2026",
+      "sources": [
+        {
+          "label": "Vermont Wetland Rules",
+          "url": "https://dec.vermont.gov/sites/dec/files/documents/wsmd_VermontWetlandRules_2023-02-10.pdf",
+          "kind": "code"
+        },
+        {
+          "label": "10 V.S.A. section 1442, Shoreland Protection Act",
+          "url": "https://legislature.vermont.gov/statutes/section/10/049A/01442",
+          "kind": "code"
+        },
+        {
+          "label": "Vermont Wetland Rules and the Shoreland Protection Act (10 V.S.A. chapter 49A)",
+          "url": "https://dec.vermont.gov/document/vermont-wetland-rules-2023",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/vt/rutland"
+    },
+    {
+      "state": "VT",
+      "state_name": "Vermont",
+      "county": "Washington County",
+      "fips": "50023",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Vermont Wetland Rules and the Shoreland Protection Act (10 V.S.A. chapter 49A) (Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules. A 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Municipal zoning and flood hazard bylaws also apply. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Wetland and shoreland rules",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "Vermont wetland permits, shoreland permits, river corridor review, municipal zoning and flood hazard bylaws, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "Vermont wetland permits, shoreland permits, river corridor review, municipal zoning and flood hazard bylaws, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "No single numeric width drawn on every mapped line (not drawn)",
+          "distanceFt": "Wetland and shoreland widths apply to significant wetlands and protected lakes; no stream band is drawn.",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Washington County, Vermont: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules. A 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Municipal zoning and flood hazard bylaws also apply. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 28, 2026",
+      "sources": [
+        {
+          "label": "Vermont Wetland Rules",
+          "url": "https://dec.vermont.gov/sites/dec/files/documents/wsmd_VermontWetlandRules_2023-02-10.pdf",
+          "kind": "code"
+        },
+        {
+          "label": "10 V.S.A. section 1442, Shoreland Protection Act",
+          "url": "https://legislature.vermont.gov/statutes/section/10/049A/01442",
+          "kind": "code"
+        },
+        {
+          "label": "Vermont Wetland Rules and the Shoreland Protection Act (10 V.S.A. chapter 49A)",
+          "url": "https://dec.vermont.gov/document/vermont-wetland-rules-2023",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/vt/washington"
+    },
+    {
+      "state": "VT",
+      "state_name": "Vermont",
+      "county": "Windham County",
+      "fips": "50025",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Vermont Wetland Rules and the Shoreland Protection Act (10 V.S.A. chapter 49A) (Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules. A 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Municipal zoning and flood hazard bylaws also apply. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Wetland and shoreland rules",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "Vermont wetland permits, shoreland permits, river corridor review, municipal zoning and flood hazard bylaws, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "Vermont wetland permits, shoreland permits, river corridor review, municipal zoning and flood hazard bylaws, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "No single numeric width drawn on every mapped line (not drawn)",
+          "distanceFt": "Wetland and shoreland widths apply to significant wetlands and protected lakes; no stream band is drawn.",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Windham County, Vermont: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules. A 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Municipal zoning and flood hazard bylaws also apply. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 28, 2026",
+      "sources": [
+        {
+          "label": "Vermont Wetland Rules",
+          "url": "https://dec.vermont.gov/sites/dec/files/documents/wsmd_VermontWetlandRules_2023-02-10.pdf",
+          "kind": "code"
+        },
+        {
+          "label": "10 V.S.A. section 1442, Shoreland Protection Act",
+          "url": "https://legislature.vermont.gov/statutes/section/10/049A/01442",
+          "kind": "code"
+        },
+        {
+          "label": "Vermont Wetland Rules and the Shoreland Protection Act (10 V.S.A. chapter 49A)",
+          "url": "https://dec.vermont.gov/document/vermont-wetland-rules-2023",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/vt/windham"
+    },
+    {
+      "state": "VT",
+      "state_name": "Vermont",
+      "county": "Windsor County",
+      "fips": "50027",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Vermont Wetland Rules and the Shoreland Protection Act (10 V.S.A. chapter 49A) (Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules. A 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Municipal zoning and flood hazard bylaws also apply. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft)",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Perennial streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Intermittent / ephemeral streams (NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Vermont Wetland Rules and Shoreland Protection Act. Rule: Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft"
+        },
+        {
+          "category": "Statewide statutes",
+          "distanceFt": "Wetland and shoreland rules",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "distanceFt": "Vermont DEC regulates significant wetlands statewide under the Vermont Wetland Rules: a 100 ft buffer zone for Class I wetlands and a 50 ft buffer zone for Class II wetlands. The Shoreland Protection Act protects land within 250 ft of the mean water level of a lake greater than 10 acres. Those widths apply to significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "Vermont wetland permits, shoreland permits, river corridor review, municipal zoning and flood hazard bylaws, and Clean Water Act Section 404 authorization may still apply",
+          "distanceFt": "Vermont wetland permits, shoreland permits, river corridor review, municipal zoning and flood hazard bylaws, and Clean Water Act Section 404 authorization may still apply",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        },
+        {
+          "category": "No single numeric width drawn on every mapped line (not drawn)",
+          "distanceFt": "Wetland and shoreland widths apply to significant wetlands and protected lakes; no stream band is drawn.",
+          "notes": "Source: Wetland and Shoreland Screening (Vermont Wetland Rules and Shoreland Protection Act)"
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Windsor County, Vermont: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Vermont counties do not administer town zoning; land-use authority is municipal. Wetlands are regulated statewide by Vermont DEC under the Vermont Wetland Rules. A 100 foot buffer zone is established contiguous to a Class I wetland, and a 50 foot buffer zone is established contiguous to a Class II wetland. The Shoreland Protection Act protects land within 250 feet of the mean water level of a lake greater than 10 acres. Municipal zoning and flood hazard bylaws also apply. Those wetland and shoreland widths apply to mapped significant wetlands and protected lakes, not to every mapped USGS NHD line, so the statewide rule band is drawn at 0 ft.",
+      "last_reviewed": "2026-12-23",
+      "code_read": "December 28, 2026",
+      "sources": [
+        {
+          "label": "Vermont Wetland Rules",
+          "url": "https://dec.vermont.gov/sites/dec/files/documents/wsmd_VermontWetlandRules_2023-02-10.pdf",
+          "kind": "code"
+        },
+        {
+          "label": "10 V.S.A. section 1442, Shoreland Protection Act",
+          "url": "https://legislature.vermont.gov/statutes/section/10/049A/01442",
+          "kind": "code"
+        },
+        {
+          "label": "Vermont Wetland Rules and the Shoreland Protection Act (10 V.S.A. chapter 49A)",
+          "url": "https://dec.vermont.gov/document/vermont-wetland-rules-2023",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/vt/windsor"
     },
     {
       "state": "WA",
