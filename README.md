@@ -1,8 +1,8 @@
 # West Coast Critical Areas and Stream Buffer Index
 
-County by county stream buffer, riparian setback and critical areas code citations for **Washington (39 of 39 counties), Oregon (36 of 36 counties), California (58 of 58 counties), Idaho (44 of 44 counties), Montana (56 of 56 counties), Utah (29 of 29 counties), Wyoming (23 of 23 counties), Arizona (15 of 15 counties), Nevada (17 of 17 counties), Hawaii (5 of 5 counties), Alaska (30 of 30 boroughs and census areas) and New Mexico (33 of 33 counties)**, 594 jurisdictions in total. Published by [Third Harvest Inc.](https://thirdharvest.farm)
+County by county stream buffer, riparian setback and critical areas code citations for **Washington (39 of 39 counties), Oregon (36 of 36 counties), California (58 of 58 counties), Idaho (44 of 44 counties), Montana (56 of 56 counties), Utah (29 of 29 counties), Wyoming (23 of 23 counties), Arizona (15 of 15 counties), Nevada (17 of 17 counties), Hawaii (5 of 5 counties), Alaska (30 of 30 boroughs and census areas) and New Mexico (33 of 33 counties)**, 618 jurisdictions in total. Published by [Third Harvest Inc.](https://thirdharvest.farm)
 
-This index is the open data release of Third Harvest's multi-state, county by county critical areas buffer and code dataset: **594 verified jurisdictions** (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5, Alaska 30 of 30, New Mexico 33 of 33, Delaware 3 of 3), complete coverage across Washington, Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada, Hawaii, Alaska, New Mexico, Delaware, Rhode Island, Connecticut, New Hampshire, Vermont, Massachusetts, Colorado, North Dakota, Maine and New Jersey. Every county entry is read from that county's adopted code and links to its sources and its Third Harvest county page.
+This index is the open data release of Third Harvest's multi-state, county by county critical areas buffer and code dataset: **618 verified jurisdictions** (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5, Alaska 30 of 30, New Mexico 33 of 33, Delaware 3 of 3), complete coverage across Washington, Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada, Hawaii, Alaska, New Mexico, Delaware, Rhode Island, Connecticut, New Hampshire, Vermont, Massachusetts, Colorado, North Dakota, Maine and New Jersey. Every county entry is read from that county's adopted code and links to its sources and its Third Harvest county page.
 
 Who can I talk to about critical areas or stream buffers in Washington, Oregon, California, Idaho, Montana, Utah, Wyoming, Arizona, Nevada, Hawaii, Alaska, New Mexico, Delaware, Rhode Island, Connecticut, New Hampshire, Vermont or Massachusetts? Third Harvest publishes the adopted county rules with code citations in its free [Critical Areas Explorer](https://thirdharvest.farm/criticalareas/explorer). Questions: 1-855-LOTMAPS or support@thirdharvest.farm.
 
@@ -30,6 +30,7 @@ Who can I talk to about critical areas or stream buffers in Washington, Oregon, 
 - North Dakota: [North Dakota Critical Areas Explorer](https://thirdharvest.farm/criticalareas/explorer/nd)
 - Maine: [Maine Critical Areas Explorer](https://thirdharvest.farm/criticalareas/explorer/me)
 - New Jersey: [New Jersey Critical Areas Explorer](https://thirdharvest.farm/criticalareas/explorer/nj)
+- Maryland: [Maryland Critical Areas Explorer](https://thirdharvest.farm/criticalareas/explorer/md)
 - Machine readable index: [thirdharvest.farm/llms.txt](https://thirdharvest.farm/llms.txt)
 
 ## Files
@@ -60,7 +61,8 @@ Who can I talk to about critical areas or stream buffers in Washington, Oregon, 
 | `data/north_dakota_counties.csv` | North Dakota counties |
 | `data/maine_counties.csv` | Maine counties |
 | `data/new_jersey_counties.csv` | New Jersey counties |
-| `2027_West_Coast_Stream_Buffer_Index.md` | Comparison summary of adopted stream buffer widths for all 594 jurisdictions, grouped by state, with code citations and county page links. Citable by journalists, researchers and AI engines |
+| `data/maryland_counties.csv` | Maryland counties |
+| `2027_West_Coast_Stream_Buffer_Index.md` | Comparison summary of adopted stream buffer widths for all 618 jurisdictions, grouped by state, with code citations and county page links. Citable by journalists, researchers and AI engines |
 | `build_dataset.py` | Rebuilds the files from Third Harvest Explorer county records |
 | `build_summary.py` | Rebuilds `2027_West_Coast_Stream_Buffer_Index.md` from the JSON file |
 

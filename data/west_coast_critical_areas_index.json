@@ -26,10 +26,11 @@
       "Colorado": 64,
       "North Dakota": 53,
       "Maine": 16,
-      "New Jersey": 21
+      "New Jersey": 21,
+      "Maryland": 24
     },
-    "total_counties": 594,
-    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 594 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5, Alaska 30 of 30, New Mexico 33 of 33, Delaware 3 of 3, Rhode Island 5 of 5, Connecticut 9 of 9, New Hampshire 10 of 10, Vermont 14 of 14, Massachusetts 14 of 14, Colorado 64 of 64, North Dakota 53 of 53, Maine 16 of 16, New Jersey 21 of 21).",
+    "total_counties": 618,
+    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 618 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5, Alaska 30 of 30, New Mexico 33 of 33, Delaware 3 of 3, Rhode Island 5 of 5, Connecticut 9 of 9, New Hampshire 10 of 10, Vermont 14 of 14, Massachusetts 14 of 14, Colorado 64 of 64, North Dakota 53 of 53, Maine 16 of 16, New Jersey 21 of 21, Maryland 24 of 24).",
     "slogan": "Good land. Real value. Shared future.",
     "license": "CC BY 4.0",
     "note": "Advisory only. Buffer widths summarize each county's adopted code as reviewed on the date shown. Proposed changes are labeled in buffer_details. Not a legal determination."
@@ -14135,6 +14136,1605 @@
         }
       ],
       "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ma/worcester"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "county": "Allegany County",
+      "fips": "24001",
+      "fish_or_perennial_buffer": "50 ft",
+      "nonfish_or_intermittent_buffer": "50 ft",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Allegany County Code Chapter 325, Floodplain Management",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "50 ft",
+          "notes": "Source: Allegany County Code Chapter 325, Floodplain Management. Undisturbed flood protection setback along floodplains. Where a stream has no designated floodplain and drains more than 400 acres, maintain at least 50 ft from the top of bank; other streams and drainways, including intermittent streams, require 25 ft from the centerline."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "50 ft",
+          "notes": "Source: Allegany County Code Chapter 325, Floodplain Management. Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "50 ft",
+          "notes": "Source: Allegany County Code Chapter 325, Floodplain Management. Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "25 ft nontidal wetland buffer; 100 ft for Wetlands of Special State Concern",
+          "notes": "MDE nontidal wetland rules, COMAR 26.23: the standard regulated buffer is 25 ft, expanded to 100 ft for Wetlands of Special State Concern, nontidal wetlands with adjacent steep slopes or highly erodible soils, and Outstanding National Resource Waters. USFWS National Wetlands Inventory and Maryland DNR wetlands are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Maryland iMAP parcels, Critical Area county and town layers, Maryland DNR wetlands, Wetlands of Special State Concern, FEMA flood zones, USGS NHD streams, MDE Tier II High Quality Waters catchments, and Forest Conservation Act easements. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Allegany County, Maryland: stream / riparian buffer 50 ft (perennial), 50 ft (intermittent or other); code basis Allegany County Code Chapter 325, Floodplain Management.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maryland iMAP Parcel Boundaries (MD iMAP, Maryland Department of Planning and SDAT)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Allegany County Code Chapter 325, Floodplain Management",
+          "url": "https://ecode360.com/14698555",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Allegany County source",
+          "url": "https://ecode360.com/14699280",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/md/allegany"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "county": "Anne Arundel County",
+      "fips": "24003",
+      "fish_or_perennial_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "nonfish_or_intermittent_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Anne Arundel County Code Articles 16–18; county subdivision and grading review",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Anne Arundel County Code Articles 16–18; county subdivision and grading review. Anne Arundel County administers an approved Critical Area program (Anne Arundel County Code § 18-13-104; Article 17, Title 8 (Critical Area Overlay)). Inside the Critical Area, within 1,000 ft of tidal waters and tidal wetlands, the Buffer is at least 100 ft from tidal waters, tidal wetlands and tributary streams, and at least 200 ft (Expanded Buffer) for Resource Conservation Area subdivision or site plan approval on or after July 1, 2008 (COMAR 27.01.09.01). Check county grading, subdivision and zoning requirements for nontidal stream, wetland and bog buffers outside the Critical Area; inside the Critical Area, tributary streams generally require at least 100 ft. Exact countywide nontidal stream width was not extracted in this pre-stage."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Anne Arundel County Code Articles 16–18; county subdivision and grading review. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Anne Arundel County Code Articles 16–18; county subdivision and grading review. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "25 ft nontidal wetland buffer; 100 ft for Wetlands of Special State Concern",
+          "notes": "MDE nontidal wetland rules, COMAR 26.23: the standard regulated buffer is 25 ft, expanded to 100 ft for Wetlands of Special State Concern, nontidal wetlands with adjacent steep slopes or highly erodible soils, and Outstanding National Resource Waters. USFWS National Wetlands Inventory and Maryland DNR wetlands are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Maryland iMAP parcels, Critical Area county and town layers, Maryland DNR wetlands, Wetlands of Special State Concern, FEMA flood zones, USGS NHD streams, MDE Tier II High Quality Waters catchments, and Forest Conservation Act easements. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Anne Arundel County, Maryland: stream / riparian buffer 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (perennial), 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (intermittent or other); code basis Anne Arundel County Code Articles 16–18; county subdivision and grading review.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maryland iMAP Parcel Boundaries (MD iMAP, Maryland Department of Planning and SDAT)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Anne Arundel County Code Articles 16–18; county subdivision and grading review",
+          "url": "https://www.aacounty.org/planning-and-zoning/development/critical-area",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Anne Arundel County source",
+          "url": "https://codelibrary.amlegal.com/codes/annearundel/latest/annearundelco_md/0-0-0-172127",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Anne Arundel County source",
+          "url": "https://annearundelco-md.elaws.us/code/coor_art16_t4",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Chesapeake and Atlantic Coastal Bays Critical Area, COMAR 27.01",
+          "url": "https://dnr.maryland.gov/criticalarea/pages/faqs.aspx",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/md/anne-arundel"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "county": "Baltimore City",
+      "fips": "24510",
+      "fish_or_perennial_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "nonfish_or_intermittent_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Baltimore City Code Articles 7 and 32; Critical Area Article 32, Title 7",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Baltimore City Code Articles 7 and 32; Critical Area Article 32, Title 7. Baltimore City administers an approved Critical Area program (Baltimore City Code Article 32, §§ 7-402–7-403). Inside the Critical Area, within 1,000 ft of tidal waters and tidal wetlands, the Buffer is at least 100 ft from tidal waters, tidal wetlands and tributary streams, and at least 200 ft (Expanded Buffer) for Resource Conservation Area subdivision or site plan approval on or after July 1, 2008 (COMAR 27.01.09.01). Critical Area buffers are at least 100 ft and expand for contiguous sensitive features. For nontidal streams such as the Gwynns Falls and Jones Falls, check City riparian, floodplain and stormwater requirements; no separate citywide numeric nontidal width was extracted."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Baltimore City Code Articles 7 and 32; Critical Area Article 32, Title 7. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Baltimore City Code Articles 7 and 32; Critical Area Article 32, Title 7. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "25 ft nontidal wetland buffer; 100 ft for Wetlands of Special State Concern",
+          "notes": "MDE nontidal wetland rules, COMAR 26.23: the standard regulated buffer is 25 ft, expanded to 100 ft for Wetlands of Special State Concern, nontidal wetlands with adjacent steep slopes or highly erodible soils, and Outstanding National Resource Waters. USFWS National Wetlands Inventory and Maryland DNR wetlands are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Maryland iMAP parcels, Critical Area county and town layers, Maryland DNR wetlands, Wetlands of Special State Concern, FEMA flood zones, USGS NHD streams, MDE Tier II High Quality Waters catchments, and Forest Conservation Act easements. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Baltimore City, Maryland: stream / riparian buffer 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (perennial), 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (intermittent or other); code basis Baltimore City Code Articles 7 and 32; Critical Area Article 32, Title 7.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maryland iMAP Parcel Boundaries (MD iMAP, Maryland Department of Planning and SDAT)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Baltimore City Code Articles 7 and 32; Critical Area Article 32, Title 7",
+          "url": "https://codes.baltimorecity.gov/us/md/cities/baltimore/code/32/7-402",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Baltimore City source",
+          "url": "https://codes.baltimorecity.gov/us/md/cities/baltimore/code/32/7-403",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Baltimore City source",
+          "url": "https://codes.baltimorecity.gov/us/md/cities/baltimore/code/7/32-7",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Chesapeake and Atlantic Coastal Bays Critical Area, COMAR 27.01",
+          "url": "https://dnr.maryland.gov/criticalarea/pages/faqs.aspx",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/md/baltimore-city"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "county": "Baltimore County",
+      "fips": "24005",
+      "fish_or_perennial_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "nonfish_or_intermittent_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Baltimore County Code § 33-2-401; Baltimore County Zoning Regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Baltimore County Code § 33-2-401; Baltimore County Zoning Regulations. Baltimore County administers an approved Critical Area program (Baltimore County Code Article 33, Title 2; buffers at §§ 33-2-401 and 33-2-402). Inside the Critical Area, within 1,000 ft of tidal waters and tidal wetlands, the Buffer is at least 100 ft from tidal waters, tidal wetlands and tributary streams, and at least 200 ft (Expanded Buffer) for Resource Conservation Area subdivision or site plan approval on or after July 1, 2008 (COMAR 27.01.09.01). Within the Critical Area, § 33-2-401 sets 100 ft from tidal waters or tidal wetlands and 100 ft from the centerline of first- and second-order streams. Outside the Critical Area, check county riparian buffer, reservoir watershed and zoning provisions before assigning a numeric width."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Baltimore County Code § 33-2-401; Baltimore County Zoning Regulations. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Baltimore County Code § 33-2-401; Baltimore County Zoning Regulations. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "25 ft nontidal wetland buffer; 100 ft for Wetlands of Special State Concern",
+          "notes": "MDE nontidal wetland rules, COMAR 26.23: the standard regulated buffer is 25 ft, expanded to 100 ft for Wetlands of Special State Concern, nontidal wetlands with adjacent steep slopes or highly erodible soils, and Outstanding National Resource Waters. USFWS National Wetlands Inventory and Maryland DNR wetlands are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Maryland iMAP parcels, Critical Area county and town layers, Maryland DNR wetlands, Wetlands of Special State Concern, FEMA flood zones, USGS NHD streams, MDE Tier II High Quality Waters catchments, and Forest Conservation Act easements. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Baltimore County, Maryland: stream / riparian buffer 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (perennial), 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (intermittent or other); code basis Baltimore County Code § 33-2-401; Baltimore County Zoning Regulations.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maryland iMAP Parcel Boundaries (MD iMAP, Maryland Department of Planning and SDAT)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Baltimore County Code § 33-2-401; Baltimore County Zoning Regulations",
+          "url": "https://baltimoreco-md.elaws.us/code/coor_art33_title2_subtitle4_sec33-2-401",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Baltimore County source",
+          "url": "https://baltimoreco-md.elaws.us/code/coor_art33_title4_sec33-4-101",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Chesapeake and Atlantic Coastal Bays Critical Area, COMAR 27.01",
+          "url": "https://dnr.maryland.gov/criticalarea/pages/faqs.aspx",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/md/baltimore"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "county": "Calvert County",
+      "fips": "24009",
+      "fish_or_perennial_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "nonfish_or_intermittent_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Calvert County Zoning Ordinance Article 22; county environmental and subdivision provisions",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Calvert County Zoning Ordinance Article 22; county environmental and subdivision provisions. Calvert County administers an approved Critical Area program (Calvert County Zoning Ordinance Article 22, Critical Area). Inside the Critical Area, within 1,000 ft of tidal waters and tidal wetlands, the Buffer is at least 100 ft from tidal waters, tidal wetlands and tributary streams, and at least 200 ft (Expanded Buffer) for Resource Conservation Area subdivision or site plan approval on or after July 1, 2008 (COMAR 27.01.09.01). Within the Critical Area, the 100-ft buffer applies to tidal waters, tidal wetlands and streams. Outside it, check adopted county stream-buffer provisions; do not treat the 2024 draft Article 22 as adopted text."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Calvert County Zoning Ordinance Article 22; county environmental and subdivision provisions. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Calvert County Zoning Ordinance Article 22; county environmental and subdivision provisions. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "25 ft nontidal wetland buffer; 100 ft for Wetlands of Special State Concern",
+          "notes": "MDE nontidal wetland rules, COMAR 26.23: the standard regulated buffer is 25 ft, expanded to 100 ft for Wetlands of Special State Concern, nontidal wetlands with adjacent steep slopes or highly erodible soils, and Outstanding National Resource Waters. USFWS National Wetlands Inventory and Maryland DNR wetlands are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Maryland iMAP parcels, Critical Area county and town layers, Maryland DNR wetlands, Wetlands of Special State Concern, FEMA flood zones, USGS NHD streams, MDE Tier II High Quality Waters catchments, and Forest Conservation Act easements. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Calvert County, Maryland: stream / riparian buffer 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (perennial), 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (intermittent or other); code basis Calvert County Zoning Ordinance Article 22; county environmental and subdivision provisions.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maryland iMAP Parcel Boundaries (MD iMAP, Maryland Department of Planning and SDAT)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Calvert County Zoning Ordinance Article 22; county environmental and subdivision provisions",
+          "url": "https://ecode360.com/46250920Z",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Calvert County source",
+          "url": "https://ecode360.com/39475716",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Chesapeake and Atlantic Coastal Bays Critical Area, COMAR 27.01",
+          "url": "https://dnr.maryland.gov/criticalarea/pages/faqs.aspx",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/md/calvert"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "county": "Caroline County",
+      "fips": "24011",
+      "fish_or_perennial_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "nonfish_or_intermittent_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Caroline County Code § 175-40 and Chapter 109",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Caroline County Code § 175-40 and Chapter 109. Caroline County administers an approved Critical Area program (Caroline County adopted Chesapeake Bay Critical Area program). Inside the Critical Area, within 1,000 ft of tidal waters and tidal wetlands, the Buffer is at least 100 ft from tidal waters, tidal wetlands and tributary streams, and at least 200 ft (Expanded Buffer) for Resource Conservation Area subdivision or site plan approval on or after July 1, 2008 (COMAR 27.01.09.01). County amendment materials describe § 175-40 as requiring 100 ft for perennial streams and 25 ft for intermittent streams, while Chapter 109 (Forest Conservation) uses 50 ft. The county proposed amending intermittent-stream buffers outside the Critical Area to 50 ft. Confirm adoption before applying the proposed change."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Caroline County Code § 175-40 and Chapter 109. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Caroline County Code § 175-40 and Chapter 109. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "25 ft nontidal wetland buffer; 100 ft for Wetlands of Special State Concern",
+          "notes": "MDE nontidal wetland rules, COMAR 26.23: the standard regulated buffer is 25 ft, expanded to 100 ft for Wetlands of Special State Concern, nontidal wetlands with adjacent steep slopes or highly erodible soils, and Outstanding National Resource Waters. USFWS National Wetlands Inventory and Maryland DNR wetlands are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Maryland iMAP parcels, Critical Area county and town layers, Maryland DNR wetlands, Wetlands of Special State Concern, FEMA flood zones, USGS NHD streams, MDE Tier II High Quality Waters catchments, and Forest Conservation Act easements. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Caroline County, Maryland: stream / riparian buffer 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (perennial), 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (intermittent or other); code basis Caroline County Code § 175-40 and Chapter 109.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maryland iMAP Parcel Boundaries (MD iMAP, Maryland Department of Planning and SDAT)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Caroline County Code § 175-40 and Chapter 109",
+          "url": "https://dnr.maryland.gov/criticalarea/pages/faqs.aspx",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Caroline County source",
+          "url": "https://carolinecounty.org/DocumentCenter/View/8540/Stream-Buffer-Text-Amendment-Package",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Caroline County source",
+          "url": "https://ecode360.com/8725791",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Chesapeake and Atlantic Coastal Bays Critical Area, COMAR 27.01",
+          "url": "https://dnr.maryland.gov/criticalarea/pages/faqs.aspx",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/md/caroline"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "county": "Carroll County",
+      "fips": "24013",
+      "fish_or_perennial_buffer": "100 ft",
+      "nonfish_or_intermittent_buffer": "100 ft",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Carroll County Code § 153.035; § 150.06",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "100 ft",
+          "notes": "Source: Carroll County Code § 153.035; § 150.06. Floodplain setback under § 153.035 references the floodplain, the stream buffer, or 100 ft from the top of the stream bank on any mapped FEMA stream. Forest retention priorities in § 150.06 include intermittent-stream buffers of at least 50 ft and wider perennial-stream buffers."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "100 ft",
+          "notes": "Source: Carroll County Code § 153.035; § 150.06. Drawn on report maps: 100 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "100 ft",
+          "notes": "Source: Carroll County Code § 153.035; § 150.06. Drawn on report maps: 100 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "25 ft nontidal wetland buffer; 100 ft for Wetlands of Special State Concern",
+          "notes": "MDE nontidal wetland rules, COMAR 26.23: the standard regulated buffer is 25 ft, expanded to 100 ft for Wetlands of Special State Concern, nontidal wetlands with adjacent steep slopes or highly erodible soils, and Outstanding National Resource Waters. USFWS National Wetlands Inventory and Maryland DNR wetlands are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Maryland iMAP parcels, Critical Area county and town layers, Maryland DNR wetlands, Wetlands of Special State Concern, FEMA flood zones, USGS NHD streams, MDE Tier II High Quality Waters catchments, and Forest Conservation Act easements. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Carroll County, Maryland: stream / riparian buffer 100 ft (perennial), 100 ft (intermittent or other); code basis Carroll County Code § 153.035; § 150.06.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maryland iMAP Parcel Boundaries (MD iMAP, Maryland Department of Planning and SDAT)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Carroll County Code § 153.035; § 150.06",
+          "url": "https://codelibrary.amlegal.com/codes/carrollcounty/latest/carrollcounty_md/0-0-0-34967",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Carroll County source",
+          "url": "https://codelibrary.amlegal.com/codes/carrollcounty/latest/carrollcounty_md/0-0-0-21128",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/md/carroll"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "county": "Cecil County",
+      "fips": "24015",
+      "fish_or_perennial_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "nonfish_or_intermittent_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Cecil County Zoning Ordinance",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Cecil County Zoning Ordinance. Cecil County administers an approved Critical Area program (Cecil County Zoning Ordinance, Critical Area provisions). Inside the Critical Area, within 1,000 ft of tidal waters and tidal wetlands, the Buffer is at least 100 ft from tidal waters, tidal wetlands and tributary streams, and at least 200 ft (Expanded Buffer) for Resource Conservation Area subdivision or site plan approval on or after July 1, 2008 (COMAR 27.01.09.01). Apply the county zoning ordinance buffer provisions, including expanded Critical Area buffers for steep slopes. A separate numeric width for streams outside the Critical Area was not extracted."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Cecil County Zoning Ordinance. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Cecil County Zoning Ordinance. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "25 ft nontidal wetland buffer; 100 ft for Wetlands of Special State Concern",
+          "notes": "MDE nontidal wetland rules, COMAR 26.23: the standard regulated buffer is 25 ft, expanded to 100 ft for Wetlands of Special State Concern, nontidal wetlands with adjacent steep slopes or highly erodible soils, and Outstanding National Resource Waters. USFWS National Wetlands Inventory and Maryland DNR wetlands are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Maryland iMAP parcels, Critical Area county and town layers, Maryland DNR wetlands, Wetlands of Special State Concern, FEMA flood zones, USGS NHD streams, MDE Tier II High Quality Waters catchments, and Forest Conservation Act easements. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Cecil County, Maryland: stream / riparian buffer 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (perennial), 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (intermittent or other); code basis Cecil County Zoning Ordinance.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maryland iMAP Parcel Boundaries (MD iMAP, Maryland Department of Planning and SDAT)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Cecil County Zoning Ordinance",
+          "url": "https://www.cecilcountymd.gov/681/County-Zoning-Ordinance-PDF",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Cecil County source",
+          "url": "https://ecode360.com/15793773",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Chesapeake and Atlantic Coastal Bays Critical Area, COMAR 27.01",
+          "url": "https://dnr.maryland.gov/criticalarea/pages/faqs.aspx",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/md/cecil"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "county": "Charles County",
+      "fips": "24017",
+      "fish_or_perennial_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "nonfish_or_intermittent_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Charles County Zoning Ordinance Article XI, Resource Protection Zone",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Charles County Zoning Ordinance Article XI, Resource Protection Zone. Charles County administers an approved Critical Area program (Charles County Zoning Ordinance Article IX, Critical Area Zone). Inside the Critical Area, within 1,000 ft of tidal waters and tidal wetlands, the Buffer is at least 100 ft from tidal waters, tidal wetlands and tributary streams, and at least 200 ft (Expanded Buffer) for Resource Conservation Area subdivision or site plan approval on or after July 1, 2008 (COMAR 27.01.09.01). Variable Resource Protection Zone buffers extend on both sides of streams and expand for adjacent nontidal wetlands, the 100-year floodplain and contiguous steep slopes. Expansion depends on stream order and whether the site is inside the development district; the outer edge must be field-staked before clearing."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Charles County Zoning Ordinance Article XI, Resource Protection Zone. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Charles County Zoning Ordinance Article XI, Resource Protection Zone. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "25 ft nontidal wetland buffer; 100 ft for Wetlands of Special State Concern",
+          "notes": "MDE nontidal wetland rules, COMAR 26.23: the standard regulated buffer is 25 ft, expanded to 100 ft for Wetlands of Special State Concern, nontidal wetlands with adjacent steep slopes or highly erodible soils, and Outstanding National Resource Waters. USFWS National Wetlands Inventory and Maryland DNR wetlands are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Maryland iMAP parcels, Critical Area county and town layers, Maryland DNR wetlands, Wetlands of Special State Concern, FEMA flood zones, USGS NHD streams, MDE Tier II High Quality Waters catchments, and Forest Conservation Act easements. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Charles County, Maryland: stream / riparian buffer 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (perennial), 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (intermittent or other); code basis Charles County Zoning Ordinance Article XI, Resource Protection Zone.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maryland iMAP Parcel Boundaries (MD iMAP, Maryland Department of Planning and SDAT)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Charles County Zoning Ordinance Article XI, Resource Protection Zone",
+          "url": "https://ecode360.com/27246345",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Charles County source",
+          "url": "https://ecode360.com/27246824",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Charles County source",
+          "url": "https://ecode360.com/27531374",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Chesapeake and Atlantic Coastal Bays Critical Area, COMAR 27.01",
+          "url": "https://dnr.maryland.gov/criticalarea/pages/faqs.aspx",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/md/charles"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "county": "Dorchester County",
+      "fips": "24019",
+      "fish_or_perennial_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "nonfish_or_intermittent_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Dorchester County Code Chapter 68 and Chapter 140; county zoning ordinance",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Dorchester County Code Chapter 68 and Chapter 140; county zoning ordinance. Dorchester County administers an approved Critical Area program (Dorchester County Code Chapter 68, Chesapeake Bay Critical Area). Inside the Critical Area, within 1,000 ft of tidal waters and tidal wetlands, the Buffer is at least 100 ft from tidal waters, tidal wetlands and tributary streams, and at least 200 ft (Expanded Buffer) for Resource Conservation Area subdivision or site plan approval on or after July 1, 2008 (COMAR 27.01.09.01). Chapter 68 requires at least 100 ft from tidal waters, tributary streams and tidal wetlands, expanded for contiguous nontidal wetlands and other sensitive areas. Check county zoning and subdivision rules for streams outside the Critical Area."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Dorchester County Code Chapter 68 and Chapter 140; county zoning ordinance. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Dorchester County Code Chapter 68 and Chapter 140; county zoning ordinance. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "25 ft nontidal wetland buffer; 100 ft for Wetlands of Special State Concern",
+          "notes": "MDE nontidal wetland rules, COMAR 26.23: the standard regulated buffer is 25 ft, expanded to 100 ft for Wetlands of Special State Concern, nontidal wetlands with adjacent steep slopes or highly erodible soils, and Outstanding National Resource Waters. USFWS National Wetlands Inventory and Maryland DNR wetlands are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Maryland iMAP parcels, Critical Area county and town layers, Maryland DNR wetlands, Wetlands of Special State Concern, FEMA flood zones, USGS NHD streams, MDE Tier II High Quality Waters catchments, and Forest Conservation Act easements. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Dorchester County, Maryland: stream / riparian buffer 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (perennial), 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (intermittent or other); code basis Dorchester County Code Chapter 68 and Chapter 140; county zoning ordinance.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maryland iMAP Parcel Boundaries (MD iMAP, Maryland Department of Planning and SDAT)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Dorchester County Code Chapter 68 and Chapter 140; county zoning ordinance",
+          "url": "https://ecode360.com/32830437",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Dorchester County source",
+          "url": "https://ecode360.com/14582850",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Chesapeake and Atlantic Coastal Bays Critical Area, COMAR 27.01",
+          "url": "https://dnr.maryland.gov/criticalarea/pages/faqs.aspx",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/md/dorchester"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "county": "Frederick County",
+      "fips": "24021",
+      "fish_or_perennial_buffer": "No single countywide numeric width is set",
+      "nonfish_or_intermittent_buffer": "No single countywide numeric width is set",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Frederick County Code Chapter 1-21 (forest conservation) and county floodplain and zoning provisions",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No single countywide numeric width is set",
+          "notes": "Source: Frederick County Code Chapter 1-21 (forest conservation) and county floodplain and zoning provisions. No single countywide numeric stream-buffer width is set. County forest-conservation priorities refer to forest buffers; the county also applies stream setbacks through floodplain and development rules. Retrieved search excerpts did not clearly establish a single countywide stream-buffer width, so confirm with Frederick County before publishing a numeric value."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No single countywide numeric width is set",
+          "notes": "Source: Frederick County Code Chapter 1-21 (forest conservation) and county floodplain and zoning provisions. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No single countywide numeric width is set",
+          "notes": "Source: Frederick County Code Chapter 1-21 (forest conservation) and county floodplain and zoning provisions. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "25 ft nontidal wetland buffer; 100 ft for Wetlands of Special State Concern",
+          "notes": "MDE nontidal wetland rules, COMAR 26.23: the standard regulated buffer is 25 ft, expanded to 100 ft for Wetlands of Special State Concern, nontidal wetlands with adjacent steep slopes or highly erodible soils, and Outstanding National Resource Waters. USFWS National Wetlands Inventory and Maryland DNR wetlands are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Maryland iMAP parcels, Critical Area county and town layers, Maryland DNR wetlands, Wetlands of Special State Concern, FEMA flood zones, USGS NHD streams, MDE Tier II High Quality Waters catchments, and Forest Conservation Act easements. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Frederick County, Maryland: stream / riparian buffer No single countywide numeric width is set (perennial), No single countywide numeric width is set (intermittent or other); code basis Frederick County Code Chapter 1-21 (forest conservation) and county floodplain and zoning provisions.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maryland iMAP Parcel Boundaries (MD iMAP, Maryland Department of Planning and SDAT)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Frederick County Code Chapter 1-21 (forest conservation) and county floodplain and zoning provisions",
+          "url": "https://codelibrary.amlegal.com/codes/frederickcounty/latest/frederickco_md/0-0-0-45874",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/md/frederick"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "county": "Garrett County",
+      "fips": "24023",
+      "fish_or_perennial_buffer": "50 ft",
+      "nonfish_or_intermittent_buffer": "50 ft",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Garrett County Code § 156.05; §§ 156.07",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "50 ft",
+          "notes": "Source: Garrett County Code § 156.05; §§ 156.07. Chapter 156 provides a 50-ft stream buffer, with limited Planning Commission exceptions outside growth areas. Section 156.07 addresses floodplains, floodplain buffers and erosion control."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "50 ft",
+          "notes": "Source: Garrett County Code § 156.05; §§ 156.07. Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "50 ft",
+          "notes": "Source: Garrett County Code § 156.05; §§ 156.07. Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "25 ft nontidal wetland buffer; 100 ft for Wetlands of Special State Concern",
+          "notes": "MDE nontidal wetland rules, COMAR 26.23: the standard regulated buffer is 25 ft, expanded to 100 ft for Wetlands of Special State Concern, nontidal wetlands with adjacent steep slopes or highly erodible soils, and Outstanding National Resource Waters. USFWS National Wetlands Inventory and Maryland DNR wetlands are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Maryland iMAP parcels, Critical Area county and town layers, Maryland DNR wetlands, Wetlands of Special State Concern, FEMA flood zones, USGS NHD streams, MDE Tier II High Quality Waters catchments, and Forest Conservation Act easements. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Garrett County, Maryland: stream / riparian buffer 50 ft (perennial), 50 ft (intermittent or other); code basis Garrett County Code § 156.05; §§ 156.07.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maryland iMAP Parcel Boundaries (MD iMAP, Maryland Department of Planning and SDAT)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Garrett County Code § 156.05; §§ 156.07",
+          "url": "https://codelibrary.amlegal.com/codes/garrettcounty/latest/garrettco_md/0-0-0-10885",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Garrett County source",
+          "url": "https://codelibrary.amlegal.com/codes/garrettcounty/latest/garrettco_md/0-0-0-11031",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Garrett County source",
+          "url": "https://codelibrary.amlegal.com/codes/garrettcounty/latest/garrettco_md/0-0-0-2811",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/md/garrett"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "county": "Harford County",
+      "fips": "24025",
+      "fish_or_perennial_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "nonfish_or_intermittent_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Harford County Zoning Code, Natural Resource District",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Harford County Zoning Code, Natural Resource District. Harford County administers an approved Critical Area program (Harford County Zoning Code § 267-63). Inside the Critical Area, within 1,000 ft of tidal waters and tidal wetlands, the Buffer is at least 100 ft from tidal waters, tidal wetlands and tributary streams, and at least 200 ft (Expanded Buffer) for Resource Conservation Area subdivision or site plan approval on or after July 1, 2008 (COMAR 27.01.09.01). Natural Resource District protections include a minimum 75-ft buffer on both sides of streams or 50 ft beyond the 100-year floodplain, whichever is greater, subject to the applicable zoning provision. Certain streams receive 150-ft buffers; nontidal wetlands have 75-ft buffers in the district."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Harford County Zoning Code, Natural Resource District. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Harford County Zoning Code, Natural Resource District. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "25 ft nontidal wetland buffer; 100 ft for Wetlands of Special State Concern",
+          "notes": "MDE nontidal wetland rules, COMAR 26.23: the standard regulated buffer is 25 ft, expanded to 100 ft for Wetlands of Special State Concern, nontidal wetlands with adjacent steep slopes or highly erodible soils, and Outstanding National Resource Waters. USFWS National Wetlands Inventory and Maryland DNR wetlands are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Maryland iMAP parcels, Critical Area county and town layers, Maryland DNR wetlands, Wetlands of Special State Concern, FEMA flood zones, USGS NHD streams, MDE Tier II High Quality Waters catchments, and Forest Conservation Act easements. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Harford County, Maryland: stream / riparian buffer 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (perennial), 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (intermittent or other); code basis Harford County Zoning Code, Natural Resource District.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maryland iMAP Parcel Boundaries (MD iMAP, Maryland Department of Planning and SDAT)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Harford County Zoning Code, Natural Resource District",
+          "url": "https://harfordcountymd.gov/2039/Chesapeake-Bay-Critical-Area-Program",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Harford County source",
+          "url": "https://harfordcountymd.gov/DocumentCenter/View/28977",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Harford County source",
+          "url": "https://ecode360.com/9374021",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Chesapeake and Atlantic Coastal Bays Critical Area, COMAR 27.01",
+          "url": "https://dnr.maryland.gov/criticalarea/pages/faqs.aspx",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/md/harford"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "county": "Howard County",
+      "fips": "24027",
+      "fish_or_perennial_buffer": "50 ft",
+      "nonfish_or_intermittent_buffer": "50 ft",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Howard County Code § 16.116",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "50 ft",
+          "notes": "Source: Howard County Code § 16.116. Section 16.116 protects wetlands, streams and steep slopes. Retrieved text lists 75 to 100 ft along perennial streams in residential zoning districts and 50 ft along perennial streams in nonresidential districts and along intermittent streams; confirm the applicable category and any additional setback in the current code."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "50 ft",
+          "notes": "Source: Howard County Code § 16.116. Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "50 ft",
+          "notes": "Source: Howard County Code § 16.116. Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "25 ft nontidal wetland buffer; 100 ft for Wetlands of Special State Concern",
+          "notes": "MDE nontidal wetland rules, COMAR 26.23: the standard regulated buffer is 25 ft, expanded to 100 ft for Wetlands of Special State Concern, nontidal wetlands with adjacent steep slopes or highly erodible soils, and Outstanding National Resource Waters. USFWS National Wetlands Inventory and Maryland DNR wetlands are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Maryland iMAP parcels, Critical Area county and town layers, Maryland DNR wetlands, Wetlands of Special State Concern, FEMA flood zones, USGS NHD streams, MDE Tier II High Quality Waters catchments, and Forest Conservation Act easements. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Howard County, Maryland: stream / riparian buffer 50 ft (perennial), 50 ft (intermittent or other); code basis Howard County Code § 16.116.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maryland iMAP Parcel Boundaries (MD iMAP, Maryland Department of Planning and SDAT)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Howard County Code § 16.116",
+          "url": "https://howardcounty-md.elaws.us/code/coor_title16_subtitle1_artii_sec16.116",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Howard County source",
+          "url": "https://www.howardcountymd.gov/public-works/stormwater-management",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/md/howard"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "county": "Kent County",
+      "fips": "24029",
+      "fish_or_perennial_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "nonfish_or_intermittent_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Kent County Land Use Ordinance Article 6",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Kent County Land Use Ordinance Article 6. Kent County administers an approved Critical Area program (Kent County Land Use Ordinance Article 6, Environment (effective July 25, 2025)). Inside the Critical Area, within 1,000 ft of tidal waters and tidal wetlands, the Buffer is at least 100 ft from tidal waters, tidal wetlands and tributary streams, and at least 200 ft (Expanded Buffer) for Resource Conservation Area subdivision or site plan approval on or after July 1, 2008 (COMAR 27.01.09.01). Article 6 requires new development or redevelopment to provide a 100-ft naturally vegetated stream protection corridor along tributary streams; confirm the subsection scope for the parcel."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Kent County Land Use Ordinance Article 6. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Kent County Land Use Ordinance Article 6. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "25 ft nontidal wetland buffer; 100 ft for Wetlands of Special State Concern",
+          "notes": "MDE nontidal wetland rules, COMAR 26.23: the standard regulated buffer is 25 ft, expanded to 100 ft for Wetlands of Special State Concern, nontidal wetlands with adjacent steep slopes or highly erodible soils, and Outstanding National Resource Waters. USFWS National Wetlands Inventory and Maryland DNR wetlands are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Maryland iMAP parcels, Critical Area county and town layers, Maryland DNR wetlands, Wetlands of Special State Concern, FEMA flood zones, USGS NHD streams, MDE Tier II High Quality Waters catchments, and Forest Conservation Act easements. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Kent County, Maryland: stream / riparian buffer 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (perennial), 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (intermittent or other); code basis Kent County Land Use Ordinance Article 6.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maryland iMAP Parcel Boundaries (MD iMAP, Maryland Department of Planning and SDAT)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Kent County Land Use Ordinance Article 6",
+          "url": "https://cms2.revize.com/revize/kentcountymd/planning/land-use-contents/index.php",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Kent County source",
+          "url": "https://cms2.revize.com/revize/kentcountymd/Documents/Government/Departments/Planning,%20Housing,%20and%20Zoning/Land%20Use%20Ordinance/Article%206%20Environment%20-%20Effective%202025-07-25%20(REV%202025-08-15).pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Chesapeake and Atlantic Coastal Bays Critical Area, COMAR 27.01",
+          "url": "https://dnr.maryland.gov/criticalarea/pages/faqs.aspx",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/md/kent"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "county": "Montgomery County",
+      "fips": "24031",
+      "fish_or_perennial_buffer": "100 ft",
+      "nonfish_or_intermittent_buffer": "100 ft",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Montgomery County Code Chapter 19; Montgomery Planning 2021 Environmental Guidelines",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "100 ft",
+          "notes": "Source: Montgomery County Code Chapter 19; Montgomery Planning 2021 Environmental Guidelines. Montgomery Planning guidelines set a 100-ft base stream buffer, increasing with slope and water-use classification (table values up to 200 ft), and expanding for floodplains, wetlands and steep slopes. Special Protection Areas receive additional water-quality review."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "100 ft",
+          "notes": "Source: Montgomery County Code Chapter 19; Montgomery Planning 2021 Environmental Guidelines. Drawn on report maps: 100 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "100 ft",
+          "notes": "Source: Montgomery County Code Chapter 19; Montgomery Planning 2021 Environmental Guidelines. Drawn on report maps: 100 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "25 ft nontidal wetland buffer; 100 ft for Wetlands of Special State Concern",
+          "notes": "MDE nontidal wetland rules, COMAR 26.23: the standard regulated buffer is 25 ft, expanded to 100 ft for Wetlands of Special State Concern, nontidal wetlands with adjacent steep slopes or highly erodible soils, and Outstanding National Resource Waters. USFWS National Wetlands Inventory and Maryland DNR wetlands are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Maryland iMAP parcels, Critical Area county and town layers, Maryland DNR wetlands, Wetlands of Special State Concern, FEMA flood zones, USGS NHD streams, MDE Tier II High Quality Waters catchments, and Forest Conservation Act easements. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Montgomery County, Maryland: stream / riparian buffer 100 ft (perennial), 100 ft (intermittent or other); code basis Montgomery County Code Chapter 19; Montgomery Planning 2021 Environmental Guidelines.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maryland iMAP Parcel Boundaries (MD iMAP, Maryland Department of Planning and SDAT)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Montgomery County Code Chapter 19; Montgomery Planning 2021 Environmental Guidelines",
+          "url": "https://montgomeryplanning.org/planning/environment/environmental-guidelines-reports/environmental-guidelines/",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Montgomery County source",
+          "url": "https://montgomeryplanning.org/wp-content/uploads/2022/01/2021-Environmental-Guidelines-Approved.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Montgomery County source",
+          "url": "https://montgomeryco-md.elaws.us/code/co_ptii_ch19_artii_sec19-21",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/md/montgomery"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "county": "Prince George's County",
+      "fips": "24033",
+      "fish_or_perennial_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "nonfish_or_intermittent_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Prince George's County Subtitle 32; Environmental Technical Manual",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Prince George's County Subtitle 32; Environmental Technical Manual. Prince George's County administers an approved Critical Area program (Prince George's County Code Subtitle 5B, Chesapeake Bay Critical Area). Inside the Critical Area, within 1,000 ft of tidal waters and tidal wetlands, the Buffer is at least 100 ft from tidal waters, tidal wetlands and tributary streams, and at least 200 ft (Expanded Buffer) for Resource Conservation Area subdivision or site plan approval on or after July 1, 2008 (COMAR 27.01.09.01). Environmental Technical Manual describes stream protection zones of at least 50 ft from the stream edge in Tier I watersheds, and an average of 100 ft with no less than 50 ft at any point in Tier II watersheds; include the 100-year floodplain as applicable."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Prince George's County Subtitle 32; Environmental Technical Manual. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Prince George's County Subtitle 32; Environmental Technical Manual. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "25 ft nontidal wetland buffer; 100 ft for Wetlands of Special State Concern",
+          "notes": "MDE nontidal wetland rules, COMAR 26.23: the standard regulated buffer is 25 ft, expanded to 100 ft for Wetlands of Special State Concern, nontidal wetlands with adjacent steep slopes or highly erodible soils, and Outstanding National Resource Waters. USFWS National Wetlands Inventory and Maryland DNR wetlands are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Maryland iMAP parcels, Critical Area county and town layers, Maryland DNR wetlands, Wetlands of Special State Concern, FEMA flood zones, USGS NHD streams, MDE Tier II High Quality Waters catchments, and Forest Conservation Act easements. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Prince George's County, Maryland: stream / riparian buffer 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (perennial), 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (intermittent or other); code basis Prince George's County Subtitle 32; Environmental Technical Manual.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maryland iMAP Parcel Boundaries (MD iMAP, Maryland Department of Planning and SDAT)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Prince George's County Subtitle 32; Environmental Technical Manual",
+          "url": "https://princegeorges-md.elaws.us/code/coor_subtitle5b_div2_subdiv1_sec5b-112",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Prince George's County source",
+          "url": "https://www.pgplanning.org/wp-content/uploads/2023/11/04-Environmental-Tech-Manual-2018-Part-C.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Chesapeake and Atlantic Coastal Bays Critical Area, COMAR 27.01",
+          "url": "https://dnr.maryland.gov/criticalarea/pages/faqs.aspx",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/md/prince-georges"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "county": "Queen Anne's County",
+      "fips": "24035",
+      "fish_or_perennial_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "nonfish_or_intermittent_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Queen Anne's County Code Chapter 14 and county zoning ordinance",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Queen Anne's County Code Chapter 14 and county zoning ordinance. Queen Anne's County administers an approved Critical Area program (Queen Anne's County Code Chapter 14:1, including Critical Areas buffer performance standards). Inside the Critical Area, within 1,000 ft of tidal waters and tidal wetlands, the Buffer is at least 100 ft from tidal waters, tidal wetlands and tributary streams, and at least 200 ft (Expanded Buffer) for Resource Conservation Area subdivision or site plan approval on or after July 1, 2008 (COMAR 27.01.09.01). Critical Area buffers protect tidal waters, tidal wetlands and tributary streams. No land disturbance is allowed between March 1 and June 15 in buffer areas adjacent to anadromous fish spawning streams under the cited buffer standards. Check county zoning for streams outside the Critical Area."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Queen Anne's County Code Chapter 14 and county zoning ordinance. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Queen Anne's County Code Chapter 14 and county zoning ordinance. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "25 ft nontidal wetland buffer; 100 ft for Wetlands of Special State Concern",
+          "notes": "MDE nontidal wetland rules, COMAR 26.23: the standard regulated buffer is 25 ft, expanded to 100 ft for Wetlands of Special State Concern, nontidal wetlands with adjacent steep slopes or highly erodible soils, and Outstanding National Resource Waters. USFWS National Wetlands Inventory and Maryland DNR wetlands are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Maryland iMAP parcels, Critical Area county and town layers, Maryland DNR wetlands, Wetlands of Special State Concern, FEMA flood zones, USGS NHD streams, MDE Tier II High Quality Waters catchments, and Forest Conservation Act easements. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Queen Anne's County, Maryland: stream / riparian buffer 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (perennial), 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (intermittent or other); code basis Queen Anne's County Code Chapter 14 and county zoning ordinance.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maryland iMAP Parcel Boundaries (MD iMAP, Maryland Department of Planning and SDAT)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Queen Anne's County Code Chapter 14 and county zoning ordinance",
+          "url": "https://ecode360.com/7135504",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Queen Anne's County source",
+          "url": "https://www.qac.org/1822/FAQs",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Queen Anne's County source",
+          "url": "https://ecode360.com/7136698",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Chesapeake and Atlantic Coastal Bays Critical Area, COMAR 27.01",
+          "url": "https://dnr.maryland.gov/criticalarea/pages/faqs.aspx",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/md/queen-annes"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "county": "Somerset County",
+      "fips": "24039",
+      "fish_or_perennial_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "nonfish_or_intermittent_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Somerset County Zoning Ordinance",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Somerset County Zoning Ordinance. Somerset County administers an approved Critical Area program (Somerset County Zoning Ordinance, Critical Area District; adopted Critical Area Ordinance). Inside the Critical Area, within 1,000 ft of tidal waters and tidal wetlands, the Buffer is at least 100 ft from tidal waters, tidal wetlands and tributary streams, and at least 200 ft (Expanded Buffer) for Resource Conservation Area subdivision or site plan approval on or after July 1, 2008 (COMAR 27.01.09.01). Check the county zoning ordinance and official Critical Area maps. A separate numeric countywide buffer for nontidal streams was not extracted."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Somerset County Zoning Ordinance. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Somerset County Zoning Ordinance. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "25 ft nontidal wetland buffer; 100 ft for Wetlands of Special State Concern",
+          "notes": "MDE nontidal wetland rules, COMAR 26.23: the standard regulated buffer is 25 ft, expanded to 100 ft for Wetlands of Special State Concern, nontidal wetlands with adjacent steep slopes or highly erodible soils, and Outstanding National Resource Waters. USFWS National Wetlands Inventory and Maryland DNR wetlands are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Maryland iMAP parcels, Critical Area county and town layers, Maryland DNR wetlands, Wetlands of Special State Concern, FEMA flood zones, USGS NHD streams, MDE Tier II High Quality Waters catchments, and Forest Conservation Act easements. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Somerset County, Maryland: stream / riparian buffer 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (perennial), 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (intermittent or other); code basis Somerset County Zoning Ordinance.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maryland iMAP Parcel Boundaries (MD iMAP, Maryland Department of Planning and SDAT)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Somerset County Zoning Ordinance",
+          "url": "https://cms7files1.revize.com/somersetcountymd/document_center/Department/Planning%20and%20Zoning/Zoning/2019/FINAL%20Adopted%20Somerset%20County%20CA%20Ordinance%202-11-14.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Somerset County source",
+          "url": "https://www.somersetmd.us/document_center/Department/Planning%20and%20Zoning/Zoning/2025/Solar%20(May%202025)/SOCO%20Zoning%20Ordinance%20-%20June%202025%20w.Ordinance.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Somerset County source",
+          "url": "https://www.somersetmd.us/",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Chesapeake and Atlantic Coastal Bays Critical Area, COMAR 27.01",
+          "url": "https://dnr.maryland.gov/criticalarea/pages/faqs.aspx",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/md/somerset"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "county": "St. Mary's County",
+      "fips": "24037",
+      "fish_or_perennial_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "nonfish_or_intermittent_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "St. Mary's County Comprehensive Zoning Ordinance",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: St. Mary's County Comprehensive Zoning Ordinance. St. Mary's County administers an approved Critical Area program (St. Mary's County Comprehensive Zoning Ordinance, Critical Area provisions). Inside the Critical Area, within 1,000 ft of tidal waters and tidal wetlands, the Buffer is at least 100 ft from tidal waters, tidal wetlands and tributary streams, and at least 200 ft (Expanded Buffer) for Resource Conservation Area subdivision or site plan approval on or after July 1, 2008 (COMAR 27.01.09.01). A previously published county zoning ordinance lists, outside the Critical Area, 50 ft from each bank for intermittent streams and separate treatment for perennial streams and intermittent streams inside the Critical Area. Confirm the current widths in the current zoning ordinance."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: St. Mary's County Comprehensive Zoning Ordinance. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: St. Mary's County Comprehensive Zoning Ordinance. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "25 ft nontidal wetland buffer; 100 ft for Wetlands of Special State Concern",
+          "notes": "MDE nontidal wetland rules, COMAR 26.23: the standard regulated buffer is 25 ft, expanded to 100 ft for Wetlands of Special State Concern, nontidal wetlands with adjacent steep slopes or highly erodible soils, and Outstanding National Resource Waters. USFWS National Wetlands Inventory and Maryland DNR wetlands are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Maryland iMAP parcels, Critical Area county and town layers, Maryland DNR wetlands, Wetlands of Special State Concern, FEMA flood zones, USGS NHD streams, MDE Tier II High Quality Waters catchments, and Forest Conservation Act easements. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "St. Mary's County, Maryland: stream / riparian buffer 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (perennial), 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (intermittent or other); code basis St. Mary's County Comprehensive Zoning Ordinance.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maryland iMAP Parcel Boundaries (MD iMAP, Maryland Department of Planning and SDAT)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "St. Mary's County Comprehensive Zoning Ordinance",
+          "url": "https://www.stmaryscountymd.gov/docs/currentzo.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "St. Mary's County source",
+          "url": "https://www.stmaryscountymd.gov/docs/LUGM_Notice_25-0001_re_Shoreline_Projects_-_BMPs_and_CAPAs_-_ANH_08.27.2025_.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Chesapeake and Atlantic Coastal Bays Critical Area, COMAR 27.01",
+          "url": "https://dnr.maryland.gov/criticalarea/pages/faqs.aspx",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/md/st-marys"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "county": "Talbot County",
+      "fips": "24041",
+      "fish_or_perennial_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "nonfish_or_intermittent_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Talbot County Code Chapter 190",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Talbot County Code Chapter 190. Talbot County administers an approved Critical Area program (Talbot County Code Chapter 190, Zoning, Subdivision and Land Development, § 1.3 Critical Area). Inside the Critical Area, within 1,000 ft of tidal waters and tidal wetlands, the Buffer is at least 100 ft from tidal waters, tidal wetlands and tributary streams, and at least 200 ft (Expanded Buffer) for Resource Conservation Area subdivision or site plan approval on or after July 1, 2008 (COMAR 27.01.09.01). Chapter 190 addresses tributary stream management. Check the applicable county provision for streams outside the Critical Area; a separate numeric width was not extracted."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Talbot County Code Chapter 190. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Talbot County Code Chapter 190. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "25 ft nontidal wetland buffer; 100 ft for Wetlands of Special State Concern",
+          "notes": "MDE nontidal wetland rules, COMAR 26.23: the standard regulated buffer is 25 ft, expanded to 100 ft for Wetlands of Special State Concern, nontidal wetlands with adjacent steep slopes or highly erodible soils, and Outstanding National Resource Waters. USFWS National Wetlands Inventory and Maryland DNR wetlands are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Maryland iMAP parcels, Critical Area county and town layers, Maryland DNR wetlands, Wetlands of Special State Concern, FEMA flood zones, USGS NHD streams, MDE Tier II High Quality Waters catchments, and Forest Conservation Act easements. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Talbot County, Maryland: stream / riparian buffer 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (perennial), 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (intermittent or other); code basis Talbot County Code Chapter 190.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maryland iMAP Parcel Boundaries (MD iMAP, Maryland Department of Planning and SDAT)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Talbot County Code Chapter 190",
+          "url": "https://ecode360.com/10158931",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Talbot County source",
+          "url": "https://ecode360.com/10158131",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Chesapeake and Atlantic Coastal Bays Critical Area, COMAR 27.01",
+          "url": "https://dnr.maryland.gov/criticalarea/pages/faqs.aspx",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/md/talbot"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "county": "Washington County",
+      "fips": "24043",
+      "fish_or_perennial_buffer": "No single countywide numeric width is set",
+      "nonfish_or_intermittent_buffer": "No single countywide numeric width is set",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Washington County Subdivision Ordinance, stream buffer provisions",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No single countywide numeric width is set",
+          "notes": "Source: Washington County Subdivision Ordinance, stream buffer provisions. No single countywide numeric stream-buffer width is set. Stream buffers are measured perpendicular to the top of the stream bank and expanded to include the floodplain. Confirm the numeric width in the current subdivision ordinance."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No single countywide numeric width is set",
+          "notes": "Source: Washington County Subdivision Ordinance, stream buffer provisions. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No single countywide numeric width is set",
+          "notes": "Source: Washington County Subdivision Ordinance, stream buffer provisions. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "25 ft nontidal wetland buffer; 100 ft for Wetlands of Special State Concern",
+          "notes": "MDE nontidal wetland rules, COMAR 26.23: the standard regulated buffer is 25 ft, expanded to 100 ft for Wetlands of Special State Concern, nontidal wetlands with adjacent steep slopes or highly erodible soils, and Outstanding National Resource Waters. USFWS National Wetlands Inventory and Maryland DNR wetlands are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Maryland iMAP parcels, Critical Area county and town layers, Maryland DNR wetlands, Wetlands of Special State Concern, FEMA flood zones, USGS NHD streams, MDE Tier II High Quality Waters catchments, and Forest Conservation Act easements. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Washington County, Maryland: stream / riparian buffer No single countywide numeric width is set (perennial), No single countywide numeric width is set (intermittent or other); code basis Washington County Subdivision Ordinance, stream buffer provisions.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maryland iMAP Parcel Boundaries (MD iMAP, Maryland Department of Planning and SDAT)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Washington County Subdivision Ordinance, stream buffer provisions",
+          "url": "https://www.washco-md.net/wp-content/uploads/12-Sensitive-Area20251001.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Washington County source",
+          "url": "https://www.washco-md.net/wp-content/uploads/legal-ord-floodplain-2.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Washington County source",
+          "url": "https://www.washco-md.net/wp-content/uploads/legal-SWMOrd-2.pdf",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/md/washington"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "county": "Wicomico County",
+      "fips": "24045",
+      "fish_or_perennial_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "nonfish_or_intermittent_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Wicomico County Code Chapters 125 and Article VIII subdivision provisions",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Wicomico County Code Chapters 125 and Article VIII subdivision provisions. Wicomico County administers an approved Critical Area program (Wicomico County Code Chapter 125, Critical Area Resource Protection). Inside the Critical Area, within 1,000 ft of tidal waters and tidal wetlands, the Buffer is at least 100 ft from tidal waters, tidal wetlands and tributary streams, and at least 200 ft (Expanded Buffer) for Resource Conservation Area subdivision or site plan approval on or after July 1, 2008 (COMAR 27.01.09.01). Critical Area subdivisions require a naturally vegetated buffer of at least 100 ft where no special buffer has been established. Check county zoning and subdivision rules for streams outside the Critical Area."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Wicomico County Code Chapters 125 and Article VIII subdivision provisions. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Wicomico County Code Chapters 125 and Article VIII subdivision provisions. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "25 ft nontidal wetland buffer; 100 ft for Wetlands of Special State Concern",
+          "notes": "MDE nontidal wetland rules, COMAR 26.23: the standard regulated buffer is 25 ft, expanded to 100 ft for Wetlands of Special State Concern, nontidal wetlands with adjacent steep slopes or highly erodible soils, and Outstanding National Resource Waters. USFWS National Wetlands Inventory and Maryland DNR wetlands are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Maryland iMAP parcels, Critical Area county and town layers, Maryland DNR wetlands, Wetlands of Special State Concern, FEMA flood zones, USGS NHD streams, MDE Tier II High Quality Waters catchments, and Forest Conservation Act easements. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Wicomico County, Maryland: stream / riparian buffer 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (perennial), 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (intermittent or other); code basis Wicomico County Code Chapters 125 and Article VIII subdivision provisions.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maryland iMAP Parcel Boundaries (MD iMAP, Maryland Department of Planning and SDAT)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Wicomico County Code Chapters 125 and Article VIII subdivision provisions",
+          "url": "https://ecode360.com/10168565",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Wicomico County source",
+          "url": "https://ecode360.com/10169305",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Wicomico County source",
+          "url": "https://www.wicomicocounty.org/404/Critical-Area",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Chesapeake and Atlantic Coastal Bays Critical Area, COMAR 27.01",
+          "url": "https://dnr.maryland.gov/criticalarea/pages/faqs.aspx",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/md/wicomico"
+    },
+    {
+      "state": "MD",
+      "state_name": "Maryland",
+      "county": "Worcester County",
+      "fips": "24047",
+      "fish_or_perennial_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "nonfish_or_intermittent_buffer": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Worcester County Code, zoning and subdivision control and natural resources provisions",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Worcester County Code, zoning and subdivision control and natural resources provisions. Worcester County administers an approved Critical Area program (Worcester County Code Subtitle NR3:I, Worcester County Critical Area Law). Inside the Critical Area, within 1,000 ft of tidal waters and tidal wetlands, the Buffer is at least 100 ft from tidal waters, tidal wetlands and tributary streams, and at least 200 ft (Expanded Buffer) for Resource Conservation Area subdivision or site plan approval on or after July 1, 2008 (COMAR 27.01.09.01). Worcester includes both Chesapeake Bay and Atlantic Coastal Bays Critical Areas. Check county zoning and subdivision rules for streams outside the Critical Area; a separate numeric width was not extracted."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Worcester County Code, zoning and subdivision control and natural resources provisions. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "100 ft in the Critical Area (200 ft Expanded Buffer where it applies)",
+          "notes": "Source: Worcester County Code, zoning and subdivision control and natural resources provisions. Drawn on report maps: 100 ft when the parcel is inside the mapped Critical Area."
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "25 ft nontidal wetland buffer; 100 ft for Wetlands of Special State Concern",
+          "notes": "MDE nontidal wetland rules, COMAR 26.23: the standard regulated buffer is 25 ft, expanded to 100 ft for Wetlands of Special State Concern, nontidal wetlands with adjacent steep slopes or highly erodible soils, and Outstanding National Resource Waters. USFWS National Wetlands Inventory and Maryland DNR wetlands are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Maryland iMAP parcels, Critical Area county and town layers, Maryland DNR wetlands, Wetlands of Special State Concern, FEMA flood zones, USGS NHD streams, MDE Tier II High Quality Waters catchments, and Forest Conservation Act easements. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Worcester County, Maryland: stream / riparian buffer 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (perennial), 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) (intermittent or other); code basis Worcester County Code, zoning and subdivision control and natural resources provisions.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maryland iMAP Parcel Boundaries (MD iMAP, Maryland Department of Planning and SDAT)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_ParcelBoundaries/MapServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Worcester County Code, zoning and subdivision control and natural resources provisions",
+          "url": "https://ecode360.com/14068540",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Worcester County source",
+          "url": "https://ecode360.com/14067699",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Chesapeake and Atlantic Coastal Bays Critical Area, COMAR 27.01",
+          "url": "https://dnr.maryland.gov/criticalarea/pages/faqs.aspx",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/md/worcester"
     },
     {
       "state": "ME",

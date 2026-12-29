@@ -38,6 +38,7 @@ Dataset generated 2026-12-28. County records were last reviewed between 2026-12-
 | [North Dakota](https://thirdharvest.farm/criticalareas/explorer/nd) | 53 of 53 | 13 of 53 | 50 to 100 | 100 | 50 to 100 |
 | [Maine](https://thirdharvest.farm/criticalareas/explorer/me) | 16 of 16 | 0 of 16 | None recorded | None recorded | None recorded |
 | [New Jersey](https://thirdharvest.farm/criticalareas/explorer/nj) | 21 of 21 | 0 of 21 | None recorded | None recorded | None recorded |
+| [Maryland](https://thirdharvest.farm/criticalareas/explorer/md) | 24 of 24 | 22 of 24 | 50 to 200 | 150 | 50 to 200 |
 
 The median is taken across counties that record a numeric width, using the midpoint of each county's recorded range.
 
@@ -848,6 +849,41 @@ Counties without one adopted numeric fish or perennial width: 21 no adopted nume
 | Sussex County | No adopted numeric width | No adopted numeric width | Municipal Land Use Law and NJDEP riparian, wetland and regional rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nj/sussex) |
 | Union County | No adopted numeric width | No adopted numeric width | Municipal Land Use Law and NJDEP riparian, wetland and regional rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nj/union) |
 | Warren County | No adopted numeric width | No adopted numeric width | Municipal Land Use Law and NJDEP riparian, wetland and regional rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nj/warren) |
+
+## Maryland (24 of 24 counties)
+
+Maryland county ordinances and formalized county processes come first. In the 17 Chesapeake and Atlantic Coastal Bays Critical Area jurisdictions, tidal waters, tidal wetlands and tributary streams inside the Critical Area carry the 100-ft Buffer, and the 200-ft Expanded Buffer where it applies (COMAR 27.01.09.01). The seven non-tidal jurisdictions use their recorded local stream widths where one is set, together with MDE nontidal wetland buffers of 25 ft, or 100 ft for Wetlands of Special State Concern. Where no single countywide numeric stream width is set, the record says so. Best available science is the data; best available guidance is what we do with that data.
+
+Adopted numeric fish or perennial widths run from 50 ft (Allegany, Garrett, Howard) to 200 ft (Anne Arundel, Baltimore City, Baltimore, Calvert, Caroline, Cecil, Charles, Dorchester, Harford, Kent, Prince George's, Queen Anne's, Somerset, St. Mary's, Talbot, Wicomico, Worcester).
+
+Counties without one adopted numeric fish or perennial width: 2 no single countywide numeric width is set.
+
+| County | Fish or perennial (ft) | Non-fish or intermittent (ft) | Code citation | County page |
+| --- | --- | --- | --- | --- |
+| Allegany County | 50 ft | 50 ft | Allegany County Code Chapter 325, Floodplain Management | [Explorer](https://thirdharvest.farm/criticalareas/explorer/md/allegany) |
+| Anne Arundel County | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | Anne Arundel County Code Articles 16–18; county subdivision and grading review | [Explorer](https://thirdharvest.farm/criticalareas/explorer/md/anne-arundel) |
+| Baltimore City | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | Baltimore City Code Articles 7 and 32; Critical Area Article 32, Title 7 | [Explorer](https://thirdharvest.farm/criticalareas/explorer/md/baltimore-city) |
+| Baltimore County | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | Baltimore County Code § 33-2-401; Baltimore County Zoning Regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/md/baltimore) |
+| Calvert County | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | Calvert County Zoning Ordinance Article 22; county environmental and subdivision provisions | [Explorer](https://thirdharvest.farm/criticalareas/explorer/md/calvert) |
+| Caroline County | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | Caroline County Code § 175-40 and Chapter 109 | [Explorer](https://thirdharvest.farm/criticalareas/explorer/md/caroline) |
+| Carroll County | 100 ft | 100 ft | Carroll County Code § 153.035; § 150.06 | [Explorer](https://thirdharvest.farm/criticalareas/explorer/md/carroll) |
+| Cecil County | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | Cecil County Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/md/cecil) |
+| Charles County | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | Charles County Zoning Ordinance Article XI, Resource Protection Zone | [Explorer](https://thirdharvest.farm/criticalareas/explorer/md/charles) |
+| Dorchester County | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | Dorchester County Code Chapter 68 and Chapter 140; county zoning ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/md/dorchester) |
+| Frederick County | No single countywide numeric width is set | No single countywide numeric width is set | Frederick County Code Chapter 1-21 (forest conservation) and county floodplain and zoning provisions | [Explorer](https://thirdharvest.farm/criticalareas/explorer/md/frederick) |
+| Garrett County | 50 ft | 50 ft | Garrett County Code § 156.05; §§ 156.07 | [Explorer](https://thirdharvest.farm/criticalareas/explorer/md/garrett) |
+| Harford County | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | Harford County Zoning Code, Natural Resource District | [Explorer](https://thirdharvest.farm/criticalareas/explorer/md/harford) |
+| Howard County | 50 ft | 50 ft | Howard County Code § 16.116 | [Explorer](https://thirdharvest.farm/criticalareas/explorer/md/howard) |
+| Kent County | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | Kent County Land Use Ordinance Article 6 | [Explorer](https://thirdharvest.farm/criticalareas/explorer/md/kent) |
+| Montgomery County | 100 ft | 100 ft | Montgomery County Code Chapter 19; Montgomery Planning 2021 Environmental Guidelines | [Explorer](https://thirdharvest.farm/criticalareas/explorer/md/montgomery) |
+| Prince George's County | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | Prince George's County Subtitle 32; Environmental Technical Manual | [Explorer](https://thirdharvest.farm/criticalareas/explorer/md/prince-georges) |
+| Queen Anne's County | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | Queen Anne's County Code Chapter 14 and county zoning ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/md/queen-annes) |
+| Somerset County | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | Somerset County Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/md/somerset) |
+| St. Mary's County | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | St. Mary's County Comprehensive Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/md/st-marys) |
+| Talbot County | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | Talbot County Code Chapter 190 | [Explorer](https://thirdharvest.farm/criticalareas/explorer/md/talbot) |
+| Washington County | No single countywide numeric width is set | No single countywide numeric width is set | Washington County Subdivision Ordinance, stream buffer provisions | [Explorer](https://thirdharvest.farm/criticalareas/explorer/md/washington) |
+| Wicomico County | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | Wicomico County Code Chapters 125 and Article VIII subdivision provisions | [Explorer](https://thirdharvest.farm/criticalareas/explorer/md/wicomico) |
+| Worcester County | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | Worcester County Code, zoning and subdivision control and natural resources provisions | [Explorer](https://thirdharvest.farm/criticalareas/explorer/md/worcester) |
 
 ## Data files
 
