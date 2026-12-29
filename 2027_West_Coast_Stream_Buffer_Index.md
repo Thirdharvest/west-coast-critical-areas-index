@@ -36,6 +36,7 @@ Dataset generated 2026-12-28. County records were last reviewed between 2026-12-
 | [Massachusetts](https://thirdharvest.farm/criticalareas/explorer/ma) | 14 of 14 | 0 of 14 | None recorded | None recorded | None recorded |
 | [Colorado](https://thirdharvest.farm/criticalareas/explorer/co) | 64 of 64 | 9 of 64 | 25 to 100 | 50 | 30 to 100 |
 | [North Dakota](https://thirdharvest.farm/criticalareas/explorer/nd) | 53 of 53 | 13 of 53 | 50 to 100 | 100 | 50 to 100 |
+| [Maine](https://thirdharvest.farm/criticalareas/explorer/me) | 16 of 16 | 0 of 16 | None recorded | None recorded | None recorded |
 
 The median is taken across counties that record a numeric width, using the midpoint of each county's recorded range.
 
@@ -791,6 +792,31 @@ Counties without one adopted numeric fish or perennial width: 40 no adopted nume
 | Ward County | No adopted numeric width | No adopted numeric width | Ward County Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/ward) |
 | Wells County | No adopted numeric width | No adopted numeric width | Wells County Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/wells) |
 | Williams County | 100 ft | 100 ft | Williams County Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/williams) |
+
+## Maine (16 of 16 counties)
+
+Maine counties do not administer countywide zoning. Municipal shoreland zoning applies in organized places under the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), and Land Use Planning Commission standards apply in the unorganized territory. Shoreland setbacks are disclosed from those rules, and the mapped code band is drawn at 0 ft because those widths apply to shoreland zones of protected resources, not to every mapped hydrography line. Best available science is the data; best available guidance is what we do with that data.
+
+Counties without one adopted numeric fish or perennial width: 16 no adopted numeric width.
+
+| County | Fish or perennial (ft) | Non-fish or intermittent (ft) | Code citation | County page |
+| --- | --- | --- | --- | --- |
+| Androscoggin County | No adopted numeric width | No adopted numeric width | Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/me/androscoggin) |
+| Aroostook County | No adopted numeric width | No adopted numeric width | Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory | [Explorer](https://thirdharvest.farm/criticalareas/explorer/me/aroostook) |
+| Cumberland County | No adopted numeric width | No adopted numeric width | Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/me/cumberland) |
+| Franklin County | No adopted numeric width | No adopted numeric width | Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory | [Explorer](https://thirdharvest.farm/criticalareas/explorer/me/franklin) |
+| Hancock County | No adopted numeric width | No adopted numeric width | Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory | [Explorer](https://thirdharvest.farm/criticalareas/explorer/me/hancock) |
+| Kennebec County | No adopted numeric width | No adopted numeric width | Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/me/kennebec) |
+| Knox County | No adopted numeric width | No adopted numeric width | Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory | [Explorer](https://thirdharvest.farm/criticalareas/explorer/me/knox) |
+| Lincoln County | No adopted numeric width | No adopted numeric width | Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory | [Explorer](https://thirdharvest.farm/criticalareas/explorer/me/lincoln) |
+| Oxford County | No adopted numeric width | No adopted numeric width | Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory | [Explorer](https://thirdharvest.farm/criticalareas/explorer/me/oxford) |
+| Penobscot County | No adopted numeric width | No adopted numeric width | Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory | [Explorer](https://thirdharvest.farm/criticalareas/explorer/me/penobscot) |
+| Piscataquis County | No adopted numeric width | No adopted numeric width | Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory | [Explorer](https://thirdharvest.farm/criticalareas/explorer/me/piscataquis) |
+| Sagadahoc County | No adopted numeric width | No adopted numeric width | Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory | [Explorer](https://thirdharvest.farm/criticalareas/explorer/me/sagadahoc) |
+| Somerset County | No adopted numeric width | No adopted numeric width | Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory | [Explorer](https://thirdharvest.farm/criticalareas/explorer/me/somerset) |
+| Waldo County | No adopted numeric width | No adopted numeric width | Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/me/waldo) |
+| Washington County | No adopted numeric width | No adopted numeric width | Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory | [Explorer](https://thirdharvest.farm/criticalareas/explorer/me/washington) |
+| York County | No adopted numeric width | No adopted numeric width | Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/me/york) |
 
 ## Data files
 

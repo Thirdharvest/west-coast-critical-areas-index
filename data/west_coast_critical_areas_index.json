@@ -24,10 +24,11 @@
       "Vermont": 14,
       "Massachusetts": 14,
       "Colorado": 64,
-      "North Dakota": 53
+      "North Dakota": 53,
+      "Maine": 16
     },
-    "total_counties": 557,
-    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 557 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5, Alaska 30 of 30, New Mexico 33 of 33, Delaware 3 of 3, Rhode Island 5 of 5, Connecticut 9 of 9, New Hampshire 10 of 10, Vermont 14 of 14, Massachusetts 14 of 14, Colorado 64 of 64, North Dakota 53 of 53).",
+    "total_counties": 573,
+    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 573 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5, Alaska 30 of 30, New Mexico 33 of 33, Delaware 3 of 3, Rhode Island 5 of 5, Connecticut 9 of 9, New Hampshire 10 of 10, Vermont 14 of 14, Massachusetts 14 of 14, Colorado 64 of 64, North Dakota 53 of 53, Maine 16 of 16).",
     "slogan": "Good land. Real value. Shared future.",
     "license": "CC BY 4.0",
     "note": "Advisory only. Buffer widths summarize each county's adopted code as reviewed on the date shown. Proposed changes are labeled in buffer_details. Not a legal determination."
@@ -14133,6 +14134,962 @@
         }
       ],
       "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ma/worcester"
+    },
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "county": "Androscoggin County",
+      "fips": "23001",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000). State minimum structure setbacks are generally 75 feet from streams and 100 feet from GPA great ponds, applied by the municipality or LUPC, and are not drawn on every mapped hydrography line."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "Shoreland zoning disclosed (not drawn on every mapped stream)",
+          "notes": "USFWS National Wetlands Inventory is the primary wetland screen. Maine GeoLibrary wetland layers are partial NWI-derived datasets."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Maine LUPC zoning, Maine IFW deer wintering areas and significant vernal pools, and Maine conserved lands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Androscoggin County, Maine: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maine GeoLibrary parcels, organized towns",
+          "url": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/Maine_Parcels_Organized_Towns/FeatureServer/10",
+          "kind": "gis"
+        },
+        {
+          "label": "Maine Mandatory Shoreland Zoning guidelines, 06-096 C.M.R. ch. 1000",
+          "url": "https://www.law.cornell.edu/regulations/maine/06-096-C-M-R-ch-1000-SS-15",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/me/androscoggin"
+    },
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "county": "Aroostook County",
+      "fips": "23003",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. State minimum structure setbacks are generally 75 feet from streams and 100 feet from GPA great ponds, applied by the municipality or LUPC, and are not drawn on every mapped hydrography line."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "Shoreland zoning disclosed (not drawn on every mapped stream)",
+          "notes": "USFWS National Wetlands Inventory is the primary wetland screen. Maine GeoLibrary wetland layers are partial NWI-derived datasets."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Maine LUPC zoning, Maine IFW deer wintering areas and significant vernal pools, and Maine conserved lands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Aroostook County, Maine: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maine GeoLibrary parcels, organized towns",
+          "url": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/Maine_Parcels_Organized_Towns/FeatureServer/10",
+          "kind": "gis"
+        },
+        {
+          "label": "Maine Mandatory Shoreland Zoning guidelines, 06-096 C.M.R. ch. 1000",
+          "url": "https://www.law.cornell.edu/regulations/maine/06-096-C-M-R-ch-1000-SS-15",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Maine Revenue Services parcels, unorganized territory",
+          "url": "https://gis.maine.gov/mapservices/rest/services/mrs/Maine_Parcels_Unorganized_Territory/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/me/aroostook"
+    },
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "county": "Cumberland County",
+      "fips": "23005",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000). State minimum structure setbacks are generally 75 feet from streams and 100 feet from GPA great ponds, applied by the municipality or LUPC, and are not drawn on every mapped hydrography line."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "Shoreland zoning disclosed (not drawn on every mapped stream)",
+          "notes": "USFWS National Wetlands Inventory is the primary wetland screen. Maine GeoLibrary wetland layers are partial NWI-derived datasets."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Maine LUPC zoning, Maine IFW deer wintering areas and significant vernal pools, and Maine conserved lands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Cumberland County, Maine: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maine GeoLibrary parcels, organized towns",
+          "url": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/Maine_Parcels_Organized_Towns/FeatureServer/10",
+          "kind": "gis"
+        },
+        {
+          "label": "Maine Mandatory Shoreland Zoning guidelines, 06-096 C.M.R. ch. 1000",
+          "url": "https://www.law.cornell.edu/regulations/maine/06-096-C-M-R-ch-1000-SS-15",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/me/cumberland"
+    },
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "county": "Franklin County",
+      "fips": "23007",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. State minimum structure setbacks are generally 75 feet from streams and 100 feet from GPA great ponds, applied by the municipality or LUPC, and are not drawn on every mapped hydrography line."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "Shoreland zoning disclosed (not drawn on every mapped stream)",
+          "notes": "USFWS National Wetlands Inventory is the primary wetland screen. Maine GeoLibrary wetland layers are partial NWI-derived datasets."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Maine LUPC zoning, Maine IFW deer wintering areas and significant vernal pools, and Maine conserved lands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Franklin County, Maine: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maine GeoLibrary parcels, organized towns",
+          "url": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/Maine_Parcels_Organized_Towns/FeatureServer/10",
+          "kind": "gis"
+        },
+        {
+          "label": "Maine Mandatory Shoreland Zoning guidelines, 06-096 C.M.R. ch. 1000",
+          "url": "https://www.law.cornell.edu/regulations/maine/06-096-C-M-R-ch-1000-SS-15",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Maine Revenue Services parcels, unorganized territory",
+          "url": "https://gis.maine.gov/mapservices/rest/services/mrs/Maine_Parcels_Unorganized_Territory/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/me/franklin"
+    },
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "county": "Hancock County",
+      "fips": "23009",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. State minimum structure setbacks are generally 75 feet from streams and 100 feet from GPA great ponds, applied by the municipality or LUPC, and are not drawn on every mapped hydrography line."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "Shoreland zoning disclosed (not drawn on every mapped stream)",
+          "notes": "USFWS National Wetlands Inventory is the primary wetland screen. Maine GeoLibrary wetland layers are partial NWI-derived datasets."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Maine LUPC zoning, Maine IFW deer wintering areas and significant vernal pools, and Maine conserved lands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Hancock County, Maine: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maine GeoLibrary parcels, organized towns",
+          "url": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/Maine_Parcels_Organized_Towns/FeatureServer/10",
+          "kind": "gis"
+        },
+        {
+          "label": "Maine Mandatory Shoreland Zoning guidelines, 06-096 C.M.R. ch. 1000",
+          "url": "https://www.law.cornell.edu/regulations/maine/06-096-C-M-R-ch-1000-SS-15",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Maine Revenue Services parcels, unorganized territory",
+          "url": "https://gis.maine.gov/mapservices/rest/services/mrs/Maine_Parcels_Unorganized_Territory/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/me/hancock"
+    },
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "county": "Kennebec County",
+      "fips": "23011",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000). State minimum structure setbacks are generally 75 feet from streams and 100 feet from GPA great ponds, applied by the municipality or LUPC, and are not drawn on every mapped hydrography line."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "Shoreland zoning disclosed (not drawn on every mapped stream)",
+          "notes": "USFWS National Wetlands Inventory is the primary wetland screen. Maine GeoLibrary wetland layers are partial NWI-derived datasets."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Maine LUPC zoning, Maine IFW deer wintering areas and significant vernal pools, and Maine conserved lands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Kennebec County, Maine: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maine GeoLibrary parcels, organized towns",
+          "url": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/Maine_Parcels_Organized_Towns/FeatureServer/10",
+          "kind": "gis"
+        },
+        {
+          "label": "Maine Mandatory Shoreland Zoning guidelines, 06-096 C.M.R. ch. 1000",
+          "url": "https://www.law.cornell.edu/regulations/maine/06-096-C-M-R-ch-1000-SS-15",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Maine Revenue Services parcels, unorganized territory",
+          "url": "https://gis.maine.gov/mapservices/rest/services/mrs/Maine_Parcels_Unorganized_Territory/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/me/kennebec"
+    },
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "county": "Knox County",
+      "fips": "23013",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. State minimum structure setbacks are generally 75 feet from streams and 100 feet from GPA great ponds, applied by the municipality or LUPC, and are not drawn on every mapped hydrography line."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "Shoreland zoning disclosed (not drawn on every mapped stream)",
+          "notes": "USFWS National Wetlands Inventory is the primary wetland screen. Maine GeoLibrary wetland layers are partial NWI-derived datasets."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Maine LUPC zoning, Maine IFW deer wintering areas and significant vernal pools, and Maine conserved lands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Knox County, Maine: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maine GeoLibrary parcels, organized towns",
+          "url": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/Maine_Parcels_Organized_Towns/FeatureServer/10",
+          "kind": "gis"
+        },
+        {
+          "label": "Maine Mandatory Shoreland Zoning guidelines, 06-096 C.M.R. ch. 1000",
+          "url": "https://www.law.cornell.edu/regulations/maine/06-096-C-M-R-ch-1000-SS-15",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Maine Revenue Services parcels, unorganized territory",
+          "url": "https://gis.maine.gov/mapservices/rest/services/mrs/Maine_Parcels_Unorganized_Territory/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/me/knox"
+    },
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "county": "Lincoln County",
+      "fips": "23015",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. State minimum structure setbacks are generally 75 feet from streams and 100 feet from GPA great ponds, applied by the municipality or LUPC, and are not drawn on every mapped hydrography line."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "Shoreland zoning disclosed (not drawn on every mapped stream)",
+          "notes": "USFWS National Wetlands Inventory is the primary wetland screen. Maine GeoLibrary wetland layers are partial NWI-derived datasets."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Maine LUPC zoning, Maine IFW deer wintering areas and significant vernal pools, and Maine conserved lands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Lincoln County, Maine: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maine GeoLibrary parcels, organized towns",
+          "url": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/Maine_Parcels_Organized_Towns/FeatureServer/10",
+          "kind": "gis"
+        },
+        {
+          "label": "Maine Mandatory Shoreland Zoning guidelines, 06-096 C.M.R. ch. 1000",
+          "url": "https://www.law.cornell.edu/regulations/maine/06-096-C-M-R-ch-1000-SS-15",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Maine Revenue Services parcels, unorganized territory",
+          "url": "https://gis.maine.gov/mapservices/rest/services/mrs/Maine_Parcels_Unorganized_Territory/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/me/lincoln"
+    },
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "county": "Oxford County",
+      "fips": "23017",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. State minimum structure setbacks are generally 75 feet from streams and 100 feet from GPA great ponds, applied by the municipality or LUPC, and are not drawn on every mapped hydrography line."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "Shoreland zoning disclosed (not drawn on every mapped stream)",
+          "notes": "USFWS National Wetlands Inventory is the primary wetland screen. Maine GeoLibrary wetland layers are partial NWI-derived datasets."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Maine LUPC zoning, Maine IFW deer wintering areas and significant vernal pools, and Maine conserved lands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Oxford County, Maine: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maine GeoLibrary parcels, organized towns",
+          "url": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/Maine_Parcels_Organized_Towns/FeatureServer/10",
+          "kind": "gis"
+        },
+        {
+          "label": "Maine Mandatory Shoreland Zoning guidelines, 06-096 C.M.R. ch. 1000",
+          "url": "https://www.law.cornell.edu/regulations/maine/06-096-C-M-R-ch-1000-SS-15",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Maine Revenue Services parcels, unorganized territory",
+          "url": "https://gis.maine.gov/mapservices/rest/services/mrs/Maine_Parcels_Unorganized_Territory/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/me/oxford"
+    },
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "county": "Penobscot County",
+      "fips": "23019",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. State minimum structure setbacks are generally 75 feet from streams and 100 feet from GPA great ponds, applied by the municipality or LUPC, and are not drawn on every mapped hydrography line."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "Shoreland zoning disclosed (not drawn on every mapped stream)",
+          "notes": "USFWS National Wetlands Inventory is the primary wetland screen. Maine GeoLibrary wetland layers are partial NWI-derived datasets."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Maine LUPC zoning, Maine IFW deer wintering areas and significant vernal pools, and Maine conserved lands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Penobscot County, Maine: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maine GeoLibrary parcels, organized towns",
+          "url": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/Maine_Parcels_Organized_Towns/FeatureServer/10",
+          "kind": "gis"
+        },
+        {
+          "label": "Maine Mandatory Shoreland Zoning guidelines, 06-096 C.M.R. ch. 1000",
+          "url": "https://www.law.cornell.edu/regulations/maine/06-096-C-M-R-ch-1000-SS-15",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Maine Revenue Services parcels, unorganized territory",
+          "url": "https://gis.maine.gov/mapservices/rest/services/mrs/Maine_Parcels_Unorganized_Territory/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/me/penobscot"
+    },
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "county": "Piscataquis County",
+      "fips": "23021",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. State minimum structure setbacks are generally 75 feet from streams and 100 feet from GPA great ponds, applied by the municipality or LUPC, and are not drawn on every mapped hydrography line."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "Shoreland zoning disclosed (not drawn on every mapped stream)",
+          "notes": "USFWS National Wetlands Inventory is the primary wetland screen. Maine GeoLibrary wetland layers are partial NWI-derived datasets."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Maine LUPC zoning, Maine IFW deer wintering areas and significant vernal pools, and Maine conserved lands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Piscataquis County, Maine: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maine GeoLibrary parcels, organized towns",
+          "url": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/Maine_Parcels_Organized_Towns/FeatureServer/10",
+          "kind": "gis"
+        },
+        {
+          "label": "Maine Mandatory Shoreland Zoning guidelines, 06-096 C.M.R. ch. 1000",
+          "url": "https://www.law.cornell.edu/regulations/maine/06-096-C-M-R-ch-1000-SS-15",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Maine Revenue Services parcels, unorganized territory",
+          "url": "https://gis.maine.gov/mapservices/rest/services/mrs/Maine_Parcels_Unorganized_Territory/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/me/piscataquis"
+    },
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "county": "Sagadahoc County",
+      "fips": "23023",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. State minimum structure setbacks are generally 75 feet from streams and 100 feet from GPA great ponds, applied by the municipality or LUPC, and are not drawn on every mapped hydrography line."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "Shoreland zoning disclosed (not drawn on every mapped stream)",
+          "notes": "USFWS National Wetlands Inventory is the primary wetland screen. Maine GeoLibrary wetland layers are partial NWI-derived datasets."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Maine LUPC zoning, Maine IFW deer wintering areas and significant vernal pools, and Maine conserved lands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Sagadahoc County, Maine: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maine GeoLibrary parcels, organized towns",
+          "url": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/Maine_Parcels_Organized_Towns/FeatureServer/10",
+          "kind": "gis"
+        },
+        {
+          "label": "Maine Mandatory Shoreland Zoning guidelines, 06-096 C.M.R. ch. 1000",
+          "url": "https://www.law.cornell.edu/regulations/maine/06-096-C-M-R-ch-1000-SS-15",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Maine Revenue Services parcels, unorganized territory",
+          "url": "https://gis.maine.gov/mapservices/rest/services/mrs/Maine_Parcels_Unorganized_Territory/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/me/sagadahoc"
+    },
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "county": "Somerset County",
+      "fips": "23025",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. State minimum structure setbacks are generally 75 feet from streams and 100 feet from GPA great ponds, applied by the municipality or LUPC, and are not drawn on every mapped hydrography line."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "Shoreland zoning disclosed (not drawn on every mapped stream)",
+          "notes": "USFWS National Wetlands Inventory is the primary wetland screen. Maine GeoLibrary wetland layers are partial NWI-derived datasets."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Maine LUPC zoning, Maine IFW deer wintering areas and significant vernal pools, and Maine conserved lands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Somerset County, Maine: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maine GeoLibrary parcels, organized towns",
+          "url": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/Maine_Parcels_Organized_Towns/FeatureServer/10",
+          "kind": "gis"
+        },
+        {
+          "label": "Maine Mandatory Shoreland Zoning guidelines, 06-096 C.M.R. ch. 1000",
+          "url": "https://www.law.cornell.edu/regulations/maine/06-096-C-M-R-ch-1000-SS-15",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Maine Revenue Services parcels, unorganized territory",
+          "url": "https://gis.maine.gov/mapservices/rest/services/mrs/Maine_Parcels_Unorganized_Territory/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/me/somerset"
+    },
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "county": "Waldo County",
+      "fips": "23027",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000). State minimum structure setbacks are generally 75 feet from streams and 100 feet from GPA great ponds, applied by the municipality or LUPC, and are not drawn on every mapped hydrography line."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "Shoreland zoning disclosed (not drawn on every mapped stream)",
+          "notes": "USFWS National Wetlands Inventory is the primary wetland screen. Maine GeoLibrary wetland layers are partial NWI-derived datasets."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Maine LUPC zoning, Maine IFW deer wintering areas and significant vernal pools, and Maine conserved lands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Waldo County, Maine: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maine GeoLibrary parcels, organized towns",
+          "url": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/Maine_Parcels_Organized_Towns/FeatureServer/10",
+          "kind": "gis"
+        },
+        {
+          "label": "Maine Mandatory Shoreland Zoning guidelines, 06-096 C.M.R. ch. 1000",
+          "url": "https://www.law.cornell.edu/regulations/maine/06-096-C-M-R-ch-1000-SS-15",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/me/waldo"
+    },
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "county": "Washington County",
+      "fips": "23029",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. State minimum structure setbacks are generally 75 feet from streams and 100 feet from GPA great ponds, applied by the municipality or LUPC, and are not drawn on every mapped hydrography line."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "Shoreland zoning disclosed (not drawn on every mapped stream)",
+          "notes": "USFWS National Wetlands Inventory is the primary wetland screen. Maine GeoLibrary wetland layers are partial NWI-derived datasets."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Maine LUPC zoning, Maine IFW deer wintering areas and significant vernal pools, and Maine conserved lands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Washington County, Maine: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maine GeoLibrary parcels, organized towns",
+          "url": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/Maine_Parcels_Organized_Towns/FeatureServer/10",
+          "kind": "gis"
+        },
+        {
+          "label": "Maine Mandatory Shoreland Zoning guidelines, 06-096 C.M.R. ch. 1000",
+          "url": "https://www.law.cornell.edu/regulations/maine/06-096-C-M-R-ch-1000-SS-15",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Maine Revenue Services parcels, unorganized territory",
+          "url": "https://gis.maine.gov/mapservices/rest/services/mrs/Maine_Parcels_Unorganized_Territory/FeatureServer/0",
+          "kind": "gis"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/me/washington"
+    },
+    {
+      "state": "ME",
+      "state_name": "Maine",
+      "county": "York County",
+      "fips": "23031",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000). State minimum structure setbacks are generally 75 feet from streams and 100 feet from GPA great ponds, applied by the municipality or LUPC, and are not drawn on every mapped hydrography line."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "Shoreland zoning disclosed (not drawn on every mapped stream)",
+          "notes": "USFWS National Wetlands Inventory is the primary wetland screen. Maine GeoLibrary wetland layers are partial NWI-derived datasets."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, Maine LUPC zoning, Maine IFW deer wintering areas and significant vernal pools, and Maine conserved lands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "York County, Maine: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Maine GeoLibrary parcels, organized towns",
+          "url": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/Maine_Parcels_Organized_Towns/FeatureServer/10",
+          "kind": "gis"
+        },
+        {
+          "label": "Maine Mandatory Shoreland Zoning guidelines, 06-096 C.M.R. ch. 1000",
+          "url": "https://www.law.cornell.edu/regulations/maine/06-096-C-M-R-ch-1000-SS-15",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/me/york"
     },
     {
       "state": "MT",
