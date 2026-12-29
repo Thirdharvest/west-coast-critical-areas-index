@@ -39,6 +39,7 @@ Dataset generated 2026-12-28. County records were last reviewed between 2026-12-
 | [Maine](https://thirdharvest.farm/criticalareas/explorer/me) | 16 of 16 | 0 of 16 | None recorded | None recorded | None recorded |
 | [New Jersey](https://thirdharvest.farm/criticalareas/explorer/nj) | 21 of 21 | 0 of 21 | None recorded | None recorded | None recorded |
 | [Maryland](https://thirdharvest.farm/criticalareas/explorer/md) | 24 of 24 | 22 of 24 | 50 to 200 | 150 | 50 to 200 |
+| [South Dakota](https://thirdharvest.farm/criticalareas/explorer/sd) | 66 of 66 | 8 of 66 | 25 to 125 | 50 | 25 to 125 |
 
 The median is taken across counties that record a numeric width, using the midpoint of each county's recorded range.
 
@@ -884,6 +885,83 @@ Counties without one adopted numeric fish or perennial width: 2 no single county
 | Washington County | No single countywide numeric width is set | No single countywide numeric width is set | Washington County Subdivision Ordinance, stream buffer provisions | [Explorer](https://thirdharvest.farm/criticalareas/explorer/md/washington) |
 | Wicomico County | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | Wicomico County Code Chapters 125 and Article VIII subdivision provisions | [Explorer](https://thirdharvest.farm/criticalareas/explorer/md/wicomico) |
 | Worcester County | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | 100 ft in the Critical Area (200 ft Expanded Buffer where it applies) | Worcester County Code, zoning and subdivision control and natural resources provisions | [Explorer](https://thirdharvest.farm/criticalareas/explorer/md/worcester) |
+
+## South Dakota (66 of 66 counties)
+
+South Dakota county ordinances and formalized county processes come first (SDCL ch. 11-2 county zoning and SDCL ch. 11-3 subdivision plats). Inside an incorporated municipality, the municipality's adopted ordinances also apply, and tribal or federal jurisdiction applies on tribal and federal lands. South Dakota has no statewide riparian or shoreline buffer law. Eight counties record a local water-related setback in their zoning ordinance. Where a county sets no single countywide numeric width, the county page says: No single countywide numeric width is set. County floodplain ordinances, FEMA floodplain mapping, USGS NHD streams, and the USFWS National Wetlands Inventory are screened on every parcel. Best Available Guidance is used only where a county has no formalized local process or lacks local parcel or code data. Best available science is the data; best available guidance is what we do with that data.
+
+Adopted numeric fish or perennial widths run from 25 ft (Lake) to 125 ft (Clay).
+
+Counties without one adopted numeric fish or perennial width: 58 no single countywide numeric width is set.
+
+| County | Fish or perennial (ft) | Non-fish or intermittent (ft) | Code citation | County page |
+| --- | --- | --- | --- | --- |
+| Aurora County | No single countywide numeric width is set | No single countywide numeric width is set | Aurora County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/aurora) |
+| Beadle County | 100 ft | 100 ft | Planning & Zoning | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/beadle) |
+| Bennett County | No single countywide numeric width is set | No single countywide numeric width is set | Bennett County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/bennett) |
+| Bon Homme County | No single countywide numeric width is set | No single countywide numeric width is set | Bon Homme County Zoning Ordinance No. 99-1, as amended | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/bon-homme) |
+| Brookings County | 35 ft | 35 ft | Complete Zoning Ordinance: 2024-01 | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/brookings) |
+| Brown County | 50 ft | 50 ft | Title 4 Zoning (2025 PDF) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/brown) |
+| Brule County | No single countywide numeric width is set | No single countywide numeric width is set | Brule County Zoning Manual 2021 | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/brule) |
+| Buffalo County | No single countywide numeric width is set | No single countywide numeric width is set | Buffalo County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/buffalo) |
+| Butte County | No single countywide numeric width is set | No single countywide numeric width is set | Butte County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/butte) |
+| Campbell County | No single countywide numeric width is set | No single countywide numeric width is set | Campbell County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/campbell) |
+| Charles Mix County | No single countywide numeric width is set | No single countywide numeric width is set | Charles Mix County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/charles-mix) |
+| Clark County | No single countywide numeric width is set | No single countywide numeric width is set | Clark County Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/clark) |
+| Clay County | 125 ft | 125 ft | Clay County Zoning Ordinance, compiled through Ordinance 2024-04 | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/clay) |
+| Codington County | No single countywide numeric width is set | No single countywide numeric width is set | Codington County Ordinance 61 – Joint Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/codington) |
+| Corson County | No single countywide numeric width is set | No single countywide numeric width is set | Corson County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/corson) |
+| Custer County | No single countywide numeric width is set | No single countywide numeric width is set | Custer County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/custer) |
+| Davison County | No single countywide numeric width is set | No single countywide numeric width is set | Davison County Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/davison) |
+| Day County | No single countywide numeric width is set | No single countywide numeric width is set | Day County Zoning Ordinance, adopted draft 2026 | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/day) |
+| Deuel County | 50 ft | 50 ft | Deuel County Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/deuel) |
+| Dewey County | No single countywide numeric width is set | No single countywide numeric width is set | Dewey County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/dewey) |
+| Douglas County | No single countywide numeric width is set | No single countywide numeric width is set | Douglas County Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/douglas) |
+| Edmunds County | No single countywide numeric width is set | No single countywide numeric width is set | Edmunds County Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/edmunds) |
+| Fall River County | No single countywide numeric width is set | No single countywide numeric width is set | Fall River County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/fall-river) |
+| Faulk County | No single countywide numeric width is set | No single countywide numeric width is set | Faulk County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/faulk) |
+| Grant County | No single countywide numeric width is set | No single countywide numeric width is set | Grant County Compiled Zoning Ordinance 032423 | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/grant) |
+| Gregory County | No single countywide numeric width is set | No single countywide numeric width is set | Gregory County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/gregory) |
+| Haakon County | No single countywide numeric width is set | No single countywide numeric width is set | Haakon County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/haakon) |
+| Hamlin County | No single countywide numeric width is set | No single countywide numeric width is set | Hamlin County Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/hamlin) |
+| Hand County | No single countywide numeric width is set | No single countywide numeric width is set | Hand County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/hand) |
+| Hanson County | No single countywide numeric width is set | No single countywide numeric width is set | Hanson County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/hanson) |
+| Harding County | No single countywide numeric width is set | No single countywide numeric width is set | Harding County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/harding) |
+| Hughes County | No single countywide numeric width is set | No single countywide numeric width is set | Hughes County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/hughes) |
+| Hutchinson County | No single countywide numeric width is set | No single countywide numeric width is set | Hutchinson County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/hutchinson) |
+| Hyde County | No single countywide numeric width is set | No single countywide numeric width is set | Hyde County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/hyde) |
+| Jackson County | No single countywide numeric width is set | No single countywide numeric width is set | Jackson County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/jackson) |
+| Jerauld County | No single countywide numeric width is set | No single countywide numeric width is set | Jerauld County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/jerauld) |
+| Jones County | No single countywide numeric width is set | No single countywide numeric width is set | Jones County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/jones) |
+| Kingsbury County | No single countywide numeric width is set | No single countywide numeric width is set | Kingsbury County Zoning Ordinance 090926 | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/kingsbury) |
+| Lake County | 25 ft | 25 ft | Lake County Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/lake) |
+| Lawrence County | No single countywide numeric width is set | No single countywide numeric width is set | Lawrence County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/lawrence) |
+| Lincoln County | No single countywide numeric width is set | No single countywide numeric width is set | 2009 Revised Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/lincoln) |
+| Lyman County | No single countywide numeric width is set | No single countywide numeric width is set | Lyman County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/lyman) |
+| Marshall County | No single countywide numeric width is set | No single countywide numeric width is set | Marshall County Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/marshall) |
+| McCook County | 65 ft | 65 ft | 2014 Revised Zoning Regulations for McCook County, updated through Ordinance 2025-07 | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/mccook) |
+| McPherson County | No single countywide numeric width is set | No single countywide numeric width is set | McPherson County Zoning Ordinance #2024-1 (2026 county census) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/mcpherson) |
+| Meade County | No single countywide numeric width is set | No single countywide numeric width is set | Meade County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/meade) |
+| Mellette County | No single countywide numeric width is set | No single countywide numeric width is set | Mellette County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/mellette) |
+| Miner County | No single countywide numeric width is set | No single countywide numeric width is set | Miner County Comprehensive Zoning Ordinance No. 2023-01 | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/miner) |
+| Minnehaha County | No single countywide numeric width is set | No single countywide numeric width is set | Minnehaha County Planning and Zoning | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/minnehaha) |
+| Moody County | No single countywide numeric width is set | No single countywide numeric width is set | Moody County Zoning Ordinance 2020-02 | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/moody) |
+| Oglala Lakota County | No single countywide numeric width is set | No single countywide numeric width is set | Oglala Lakota County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/oglala-lakota) |
+| Pennington County | No single countywide numeric width is set | No single countywide numeric width is set | Pennington County Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/pennington) |
+| Perkins County | No single countywide numeric width is set | No single countywide numeric width is set | Adoption of Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/perkins) |
+| Potter County | No single countywide numeric width is set | No single countywide numeric width is set | Potter County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/potter) |
+| Roberts County | No single countywide numeric width is set | No single countywide numeric width is set | Roberts County Zoning Ordinance 042021 | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/roberts) |
+| Sanborn County | No single countywide numeric width is set | No single countywide numeric width is set | An ordinance amending the Sanborn County Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/sanborn) |
+| Spink County | 30 ft | 30 ft | Title 17 Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/spink) |
+| Stanley County | No single countywide numeric width is set | No single countywide numeric width is set | Planning & Zoning - Stanley County | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/stanley) |
+| Sully County | No single countywide numeric width is set | No single countywide numeric width is set | Sully County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/sully) |
+| Todd County | No single countywide numeric width is set | No single countywide numeric width is set | Todd County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/todd) |
+| Tripp County | No single countywide numeric width is set | No single countywide numeric width is set | Tripp County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/tripp) |
+| Turner County | No single countywide numeric width is set | No single countywide numeric width is set | 2008 Revised Zoning Ordinance (Effective 10-8-08) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/turner) |
+| Union County | No single countywide numeric width is set | No single countywide numeric width is set | 2008 Revised Zoning Regulations for Union County | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/union) |
+| Walworth County | No single countywide numeric width is set | No single countywide numeric width is set | Walworth County Zoning Ordinance (adopted 2017) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/walworth) |
+| Yankton County | No single countywide numeric width is set | No single countywide numeric width is set | Yankton County Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/yankton) |
+| Ziebach County | No single countywide numeric width is set | No single countywide numeric width is set | Ziebach County zoning and land-use rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/sd/ziebach) |
 
 ## Data files
 
