@@ -25,10 +25,11 @@
       "Massachusetts": 14,
       "Colorado": 64,
       "North Dakota": 53,
-      "Maine": 16
+      "Maine": 16,
+      "New Jersey": 21
     },
-    "total_counties": 573,
-    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 573 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5, Alaska 30 of 30, New Mexico 33 of 33, Delaware 3 of 3, Rhode Island 5 of 5, Connecticut 9 of 9, New Hampshire 10 of 10, Vermont 14 of 14, Massachusetts 14 of 14, Colorado 64 of 64, North Dakota 53 of 53, Maine 16 of 16).",
+    "total_counties": 594,
+    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 594 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5, Alaska 30 of 30, New Mexico 33 of 33, Delaware 3 of 3, Rhode Island 5 of 5, Connecticut 9 of 9, New Hampshire 10 of 10, Vermont 14 of 14, Massachusetts 14 of 14, Colorado 64 of 64, North Dakota 53 of 53, Maine 16 of 16, New Jersey 21 of 21).",
     "slogan": "Good land. Real value. Shared future.",
     "license": "CC BY 4.0",
     "note": "Advisory only. Buffer widths summarize each county's adopted code as reviewed on the date shown. Proposed changes are labeled in buffer_details. Not a legal determination."
@@ -22535,6 +22536,1287 @@
         }
       ],
       "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nh/sullivan"
+    },
+    {
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "county": "Atlantic County",
+      "fips": "34001",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal Land Use Law and NJDEP riparian, wetland and regional rules",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Statewide NJDEP riparian zones are 300 ft from Category One waters, 150 ft from trout production and certain habitat waters, and 50 ft from other regulated waters. Those widths depend on water classification and do not apply to every mapped hydrography line, so the mapped code band is drawn at 0 ft."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "NJDEP transition areas disclosed (not drawn on every mapped stream)",
+          "notes": "NJDEP freshwater wetland transition areas under N.J.A.C. 7:7A-3.3 are 150 ft, 50 ft or 0 ft by resource value. USFWS National Wetlands Inventory and NJDEP Wetlands 2020 are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, NJDEP Wetlands 2020, NJDEP Category One waters, Pinelands, Highlands, CAFRA and Meadowlands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Atlantic County, New Jersey: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal Land Use Law and NJDEP riparian, wetland and regional rules.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "NJGIN statewide MOD-IV composite parcels",
+          "url": "https://services2.arcgis.com/XVOqAjTOJ5P6ngMu/arcgis/rest/services/Parcels_Composite_NJ_WM/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "NJDEP riparian zones, N.J.A.C. 7:13-4.1",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-13-4-1",
+          "kind": "ordinance"
+        },
+        {
+          "label": "NJDEP freshwater wetland transition areas, N.J.A.C. 7:7A-3.3",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-7A-3-3",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nj/atlantic"
+    },
+    {
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "county": "Bergen County",
+      "fips": "34003",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal Land Use Law and NJDEP riparian, wetland and regional rules",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Statewide NJDEP riparian zones are 300 ft from Category One waters, 150 ft from trout production and certain habitat waters, and 50 ft from other regulated waters. Those widths depend on water classification and do not apply to every mapped hydrography line, so the mapped code band is drawn at 0 ft."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "NJDEP transition areas disclosed (not drawn on every mapped stream)",
+          "notes": "NJDEP freshwater wetland transition areas under N.J.A.C. 7:7A-3.3 are 150 ft, 50 ft or 0 ft by resource value. USFWS National Wetlands Inventory and NJDEP Wetlands 2020 are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, NJDEP Wetlands 2020, NJDEP Category One waters, Pinelands, Highlands, CAFRA and Meadowlands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Bergen County, New Jersey: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal Land Use Law and NJDEP riparian, wetland and regional rules.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "NJGIN statewide MOD-IV composite parcels",
+          "url": "https://services2.arcgis.com/XVOqAjTOJ5P6ngMu/arcgis/rest/services/Parcels_Composite_NJ_WM/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "NJDEP riparian zones, N.J.A.C. 7:13-4.1",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-13-4-1",
+          "kind": "ordinance"
+        },
+        {
+          "label": "NJDEP freshwater wetland transition areas, N.J.A.C. 7:7A-3.3",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-7A-3-3",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nj/bergen"
+    },
+    {
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "county": "Burlington County",
+      "fips": "34005",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal Land Use Law and NJDEP riparian, wetland and regional rules",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Statewide NJDEP riparian zones are 300 ft from Category One waters, 150 ft from trout production and certain habitat waters, and 50 ft from other regulated waters. Those widths depend on water classification and do not apply to every mapped hydrography line, so the mapped code band is drawn at 0 ft."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "NJDEP transition areas disclosed (not drawn on every mapped stream)",
+          "notes": "NJDEP freshwater wetland transition areas under N.J.A.C. 7:7A-3.3 are 150 ft, 50 ft or 0 ft by resource value. USFWS National Wetlands Inventory and NJDEP Wetlands 2020 are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, NJDEP Wetlands 2020, NJDEP Category One waters, Pinelands, Highlands, CAFRA and Meadowlands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Burlington County, New Jersey: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal Land Use Law and NJDEP riparian, wetland and regional rules.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "NJGIN statewide MOD-IV composite parcels",
+          "url": "https://services2.arcgis.com/XVOqAjTOJ5P6ngMu/arcgis/rest/services/Parcels_Composite_NJ_WM/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "NJDEP riparian zones, N.J.A.C. 7:13-4.1",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-13-4-1",
+          "kind": "ordinance"
+        },
+        {
+          "label": "NJDEP freshwater wetland transition areas, N.J.A.C. 7:7A-3.3",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-7A-3-3",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nj/burlington"
+    },
+    {
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "county": "Camden County",
+      "fips": "34007",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal Land Use Law and NJDEP riparian, wetland and regional rules",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Statewide NJDEP riparian zones are 300 ft from Category One waters, 150 ft from trout production and certain habitat waters, and 50 ft from other regulated waters. Those widths depend on water classification and do not apply to every mapped hydrography line, so the mapped code band is drawn at 0 ft."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "NJDEP transition areas disclosed (not drawn on every mapped stream)",
+          "notes": "NJDEP freshwater wetland transition areas under N.J.A.C. 7:7A-3.3 are 150 ft, 50 ft or 0 ft by resource value. USFWS National Wetlands Inventory and NJDEP Wetlands 2020 are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, NJDEP Wetlands 2020, NJDEP Category One waters, Pinelands, Highlands, CAFRA and Meadowlands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Camden County, New Jersey: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal Land Use Law and NJDEP riparian, wetland and regional rules.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "NJGIN statewide MOD-IV composite parcels",
+          "url": "https://services2.arcgis.com/XVOqAjTOJ5P6ngMu/arcgis/rest/services/Parcels_Composite_NJ_WM/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "NJDEP riparian zones, N.J.A.C. 7:13-4.1",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-13-4-1",
+          "kind": "ordinance"
+        },
+        {
+          "label": "NJDEP freshwater wetland transition areas, N.J.A.C. 7:7A-3.3",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-7A-3-3",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nj/camden"
+    },
+    {
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "county": "Cape May County",
+      "fips": "34009",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal Land Use Law and NJDEP riparian, wetland and regional rules",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Statewide NJDEP riparian zones are 300 ft from Category One waters, 150 ft from trout production and certain habitat waters, and 50 ft from other regulated waters. Those widths depend on water classification and do not apply to every mapped hydrography line, so the mapped code band is drawn at 0 ft."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "NJDEP transition areas disclosed (not drawn on every mapped stream)",
+          "notes": "NJDEP freshwater wetland transition areas under N.J.A.C. 7:7A-3.3 are 150 ft, 50 ft or 0 ft by resource value. USFWS National Wetlands Inventory and NJDEP Wetlands 2020 are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, NJDEP Wetlands 2020, NJDEP Category One waters, Pinelands, Highlands, CAFRA and Meadowlands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Cape May County, New Jersey: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal Land Use Law and NJDEP riparian, wetland and regional rules.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "NJGIN statewide MOD-IV composite parcels",
+          "url": "https://services2.arcgis.com/XVOqAjTOJ5P6ngMu/arcgis/rest/services/Parcels_Composite_NJ_WM/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "NJDEP riparian zones, N.J.A.C. 7:13-4.1",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-13-4-1",
+          "kind": "ordinance"
+        },
+        {
+          "label": "NJDEP freshwater wetland transition areas, N.J.A.C. 7:7A-3.3",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-7A-3-3",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nj/cape-may"
+    },
+    {
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "county": "Cumberland County",
+      "fips": "34011",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal Land Use Law and NJDEP riparian, wetland and regional rules",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Statewide NJDEP riparian zones are 300 ft from Category One waters, 150 ft from trout production and certain habitat waters, and 50 ft from other regulated waters. Those widths depend on water classification and do not apply to every mapped hydrography line, so the mapped code band is drawn at 0 ft."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "NJDEP transition areas disclosed (not drawn on every mapped stream)",
+          "notes": "NJDEP freshwater wetland transition areas under N.J.A.C. 7:7A-3.3 are 150 ft, 50 ft or 0 ft by resource value. USFWS National Wetlands Inventory and NJDEP Wetlands 2020 are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, NJDEP Wetlands 2020, NJDEP Category One waters, Pinelands, Highlands, CAFRA and Meadowlands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Cumberland County, New Jersey: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal Land Use Law and NJDEP riparian, wetland and regional rules.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "NJGIN statewide MOD-IV composite parcels",
+          "url": "https://services2.arcgis.com/XVOqAjTOJ5P6ngMu/arcgis/rest/services/Parcels_Composite_NJ_WM/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "NJDEP riparian zones, N.J.A.C. 7:13-4.1",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-13-4-1",
+          "kind": "ordinance"
+        },
+        {
+          "label": "NJDEP freshwater wetland transition areas, N.J.A.C. 7:7A-3.3",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-7A-3-3",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nj/cumberland"
+    },
+    {
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "county": "Essex County",
+      "fips": "34013",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal Land Use Law and NJDEP riparian, wetland and regional rules",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Statewide NJDEP riparian zones are 300 ft from Category One waters, 150 ft from trout production and certain habitat waters, and 50 ft from other regulated waters. Those widths depend on water classification and do not apply to every mapped hydrography line, so the mapped code band is drawn at 0 ft."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "NJDEP transition areas disclosed (not drawn on every mapped stream)",
+          "notes": "NJDEP freshwater wetland transition areas under N.J.A.C. 7:7A-3.3 are 150 ft, 50 ft or 0 ft by resource value. USFWS National Wetlands Inventory and NJDEP Wetlands 2020 are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, NJDEP Wetlands 2020, NJDEP Category One waters, Pinelands, Highlands, CAFRA and Meadowlands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Essex County, New Jersey: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal Land Use Law and NJDEP riparian, wetland and regional rules.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "NJGIN statewide MOD-IV composite parcels",
+          "url": "https://services2.arcgis.com/XVOqAjTOJ5P6ngMu/arcgis/rest/services/Parcels_Composite_NJ_WM/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "NJDEP riparian zones, N.J.A.C. 7:13-4.1",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-13-4-1",
+          "kind": "ordinance"
+        },
+        {
+          "label": "NJDEP freshwater wetland transition areas, N.J.A.C. 7:7A-3.3",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-7A-3-3",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nj/essex"
+    },
+    {
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "county": "Gloucester County",
+      "fips": "34015",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal Land Use Law and NJDEP riparian, wetland and regional rules",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Statewide NJDEP riparian zones are 300 ft from Category One waters, 150 ft from trout production and certain habitat waters, and 50 ft from other regulated waters. Those widths depend on water classification and do not apply to every mapped hydrography line, so the mapped code band is drawn at 0 ft."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "NJDEP transition areas disclosed (not drawn on every mapped stream)",
+          "notes": "NJDEP freshwater wetland transition areas under N.J.A.C. 7:7A-3.3 are 150 ft, 50 ft or 0 ft by resource value. USFWS National Wetlands Inventory and NJDEP Wetlands 2020 are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, NJDEP Wetlands 2020, NJDEP Category One waters, Pinelands, Highlands, CAFRA and Meadowlands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Gloucester County, New Jersey: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal Land Use Law and NJDEP riparian, wetland and regional rules.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "NJGIN statewide MOD-IV composite parcels",
+          "url": "https://services2.arcgis.com/XVOqAjTOJ5P6ngMu/arcgis/rest/services/Parcels_Composite_NJ_WM/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "NJDEP riparian zones, N.J.A.C. 7:13-4.1",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-13-4-1",
+          "kind": "ordinance"
+        },
+        {
+          "label": "NJDEP freshwater wetland transition areas, N.J.A.C. 7:7A-3.3",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-7A-3-3",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nj/gloucester"
+    },
+    {
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "county": "Hudson County",
+      "fips": "34017",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal Land Use Law and NJDEP riparian, wetland and regional rules",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Statewide NJDEP riparian zones are 300 ft from Category One waters, 150 ft from trout production and certain habitat waters, and 50 ft from other regulated waters. Those widths depend on water classification and do not apply to every mapped hydrography line, so the mapped code band is drawn at 0 ft."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "NJDEP transition areas disclosed (not drawn on every mapped stream)",
+          "notes": "NJDEP freshwater wetland transition areas under N.J.A.C. 7:7A-3.3 are 150 ft, 50 ft or 0 ft by resource value. USFWS National Wetlands Inventory and NJDEP Wetlands 2020 are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, NJDEP Wetlands 2020, NJDEP Category One waters, Pinelands, Highlands, CAFRA and Meadowlands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Hudson County, New Jersey: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal Land Use Law and NJDEP riparian, wetland and regional rules.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "NJGIN statewide MOD-IV composite parcels",
+          "url": "https://services2.arcgis.com/XVOqAjTOJ5P6ngMu/arcgis/rest/services/Parcels_Composite_NJ_WM/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "NJDEP riparian zones, N.J.A.C. 7:13-4.1",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-13-4-1",
+          "kind": "ordinance"
+        },
+        {
+          "label": "NJDEP freshwater wetland transition areas, N.J.A.C. 7:7A-3.3",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-7A-3-3",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nj/hudson"
+    },
+    {
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "county": "Hunterdon County",
+      "fips": "34019",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal Land Use Law and NJDEP riparian, wetland and regional rules",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Statewide NJDEP riparian zones are 300 ft from Category One waters, 150 ft from trout production and certain habitat waters, and 50 ft from other regulated waters. Those widths depend on water classification and do not apply to every mapped hydrography line, so the mapped code band is drawn at 0 ft."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "NJDEP transition areas disclosed (not drawn on every mapped stream)",
+          "notes": "NJDEP freshwater wetland transition areas under N.J.A.C. 7:7A-3.3 are 150 ft, 50 ft or 0 ft by resource value. USFWS National Wetlands Inventory and NJDEP Wetlands 2020 are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, NJDEP Wetlands 2020, NJDEP Category One waters, Pinelands, Highlands, CAFRA and Meadowlands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Hunterdon County, New Jersey: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal Land Use Law and NJDEP riparian, wetland and regional rules.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "NJGIN statewide MOD-IV composite parcels",
+          "url": "https://services2.arcgis.com/XVOqAjTOJ5P6ngMu/arcgis/rest/services/Parcels_Composite_NJ_WM/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "NJDEP riparian zones, N.J.A.C. 7:13-4.1",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-13-4-1",
+          "kind": "ordinance"
+        },
+        {
+          "label": "NJDEP freshwater wetland transition areas, N.J.A.C. 7:7A-3.3",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-7A-3-3",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nj/hunterdon"
+    },
+    {
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "county": "Mercer County",
+      "fips": "34021",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal Land Use Law and NJDEP riparian, wetland and regional rules",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Statewide NJDEP riparian zones are 300 ft from Category One waters, 150 ft from trout production and certain habitat waters, and 50 ft from other regulated waters. Those widths depend on water classification and do not apply to every mapped hydrography line, so the mapped code band is drawn at 0 ft."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "NJDEP transition areas disclosed (not drawn on every mapped stream)",
+          "notes": "NJDEP freshwater wetland transition areas under N.J.A.C. 7:7A-3.3 are 150 ft, 50 ft or 0 ft by resource value. USFWS National Wetlands Inventory and NJDEP Wetlands 2020 are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, NJDEP Wetlands 2020, NJDEP Category One waters, Pinelands, Highlands, CAFRA and Meadowlands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Mercer County, New Jersey: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal Land Use Law and NJDEP riparian, wetland and regional rules.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "NJGIN statewide MOD-IV composite parcels",
+          "url": "https://services2.arcgis.com/XVOqAjTOJ5P6ngMu/arcgis/rest/services/Parcels_Composite_NJ_WM/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "NJDEP riparian zones, N.J.A.C. 7:13-4.1",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-13-4-1",
+          "kind": "ordinance"
+        },
+        {
+          "label": "NJDEP freshwater wetland transition areas, N.J.A.C. 7:7A-3.3",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-7A-3-3",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nj/mercer"
+    },
+    {
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "county": "Middlesex County",
+      "fips": "34023",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal Land Use Law and NJDEP riparian, wetland and regional rules",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Statewide NJDEP riparian zones are 300 ft from Category One waters, 150 ft from trout production and certain habitat waters, and 50 ft from other regulated waters. Those widths depend on water classification and do not apply to every mapped hydrography line, so the mapped code band is drawn at 0 ft."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "NJDEP transition areas disclosed (not drawn on every mapped stream)",
+          "notes": "NJDEP freshwater wetland transition areas under N.J.A.C. 7:7A-3.3 are 150 ft, 50 ft or 0 ft by resource value. USFWS National Wetlands Inventory and NJDEP Wetlands 2020 are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, NJDEP Wetlands 2020, NJDEP Category One waters, Pinelands, Highlands, CAFRA and Meadowlands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Middlesex County, New Jersey: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal Land Use Law and NJDEP riparian, wetland and regional rules.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "NJGIN statewide MOD-IV composite parcels",
+          "url": "https://services2.arcgis.com/XVOqAjTOJ5P6ngMu/arcgis/rest/services/Parcels_Composite_NJ_WM/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "NJDEP riparian zones, N.J.A.C. 7:13-4.1",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-13-4-1",
+          "kind": "ordinance"
+        },
+        {
+          "label": "NJDEP freshwater wetland transition areas, N.J.A.C. 7:7A-3.3",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-7A-3-3",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nj/middlesex"
+    },
+    {
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "county": "Monmouth County",
+      "fips": "34025",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal Land Use Law and NJDEP riparian, wetland and regional rules",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Statewide NJDEP riparian zones are 300 ft from Category One waters, 150 ft from trout production and certain habitat waters, and 50 ft from other regulated waters. Those widths depend on water classification and do not apply to every mapped hydrography line, so the mapped code band is drawn at 0 ft."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "NJDEP transition areas disclosed (not drawn on every mapped stream)",
+          "notes": "NJDEP freshwater wetland transition areas under N.J.A.C. 7:7A-3.3 are 150 ft, 50 ft or 0 ft by resource value. USFWS National Wetlands Inventory and NJDEP Wetlands 2020 are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, NJDEP Wetlands 2020, NJDEP Category One waters, Pinelands, Highlands, CAFRA and Meadowlands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Monmouth County, New Jersey: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal Land Use Law and NJDEP riparian, wetland and regional rules.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "NJGIN statewide MOD-IV composite parcels",
+          "url": "https://services2.arcgis.com/XVOqAjTOJ5P6ngMu/arcgis/rest/services/Parcels_Composite_NJ_WM/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "NJDEP riparian zones, N.J.A.C. 7:13-4.1",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-13-4-1",
+          "kind": "ordinance"
+        },
+        {
+          "label": "NJDEP freshwater wetland transition areas, N.J.A.C. 7:7A-3.3",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-7A-3-3",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nj/monmouth"
+    },
+    {
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "county": "Morris County",
+      "fips": "34027",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal Land Use Law and NJDEP riparian, wetland and regional rules",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Statewide NJDEP riparian zones are 300 ft from Category One waters, 150 ft from trout production and certain habitat waters, and 50 ft from other regulated waters. Those widths depend on water classification and do not apply to every mapped hydrography line, so the mapped code band is drawn at 0 ft."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "NJDEP transition areas disclosed (not drawn on every mapped stream)",
+          "notes": "NJDEP freshwater wetland transition areas under N.J.A.C. 7:7A-3.3 are 150 ft, 50 ft or 0 ft by resource value. USFWS National Wetlands Inventory and NJDEP Wetlands 2020 are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, NJDEP Wetlands 2020, NJDEP Category One waters, Pinelands, Highlands, CAFRA and Meadowlands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Morris County, New Jersey: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal Land Use Law and NJDEP riparian, wetland and regional rules.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "NJGIN statewide MOD-IV composite parcels",
+          "url": "https://services2.arcgis.com/XVOqAjTOJ5P6ngMu/arcgis/rest/services/Parcels_Composite_NJ_WM/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "NJDEP riparian zones, N.J.A.C. 7:13-4.1",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-13-4-1",
+          "kind": "ordinance"
+        },
+        {
+          "label": "NJDEP freshwater wetland transition areas, N.J.A.C. 7:7A-3.3",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-7A-3-3",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nj/morris"
+    },
+    {
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "county": "Ocean County",
+      "fips": "34029",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal Land Use Law and NJDEP riparian, wetland and regional rules",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Statewide NJDEP riparian zones are 300 ft from Category One waters, 150 ft from trout production and certain habitat waters, and 50 ft from other regulated waters. Those widths depend on water classification and do not apply to every mapped hydrography line, so the mapped code band is drawn at 0 ft."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "NJDEP transition areas disclosed (not drawn on every mapped stream)",
+          "notes": "NJDEP freshwater wetland transition areas under N.J.A.C. 7:7A-3.3 are 150 ft, 50 ft or 0 ft by resource value. USFWS National Wetlands Inventory and NJDEP Wetlands 2020 are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, NJDEP Wetlands 2020, NJDEP Category One waters, Pinelands, Highlands, CAFRA and Meadowlands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Ocean County, New Jersey: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal Land Use Law and NJDEP riparian, wetland and regional rules.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "NJGIN statewide MOD-IV composite parcels",
+          "url": "https://services2.arcgis.com/XVOqAjTOJ5P6ngMu/arcgis/rest/services/Parcels_Composite_NJ_WM/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "NJDEP riparian zones, N.J.A.C. 7:13-4.1",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-13-4-1",
+          "kind": "ordinance"
+        },
+        {
+          "label": "NJDEP freshwater wetland transition areas, N.J.A.C. 7:7A-3.3",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-7A-3-3",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nj/ocean"
+    },
+    {
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "county": "Passaic County",
+      "fips": "34031",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal Land Use Law and NJDEP riparian, wetland and regional rules",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Statewide NJDEP riparian zones are 300 ft from Category One waters, 150 ft from trout production and certain habitat waters, and 50 ft from other regulated waters. Those widths depend on water classification and do not apply to every mapped hydrography line, so the mapped code band is drawn at 0 ft."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "NJDEP transition areas disclosed (not drawn on every mapped stream)",
+          "notes": "NJDEP freshwater wetland transition areas under N.J.A.C. 7:7A-3.3 are 150 ft, 50 ft or 0 ft by resource value. USFWS National Wetlands Inventory and NJDEP Wetlands 2020 are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, NJDEP Wetlands 2020, NJDEP Category One waters, Pinelands, Highlands, CAFRA and Meadowlands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Passaic County, New Jersey: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal Land Use Law and NJDEP riparian, wetland and regional rules.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "NJGIN statewide MOD-IV composite parcels",
+          "url": "https://services2.arcgis.com/XVOqAjTOJ5P6ngMu/arcgis/rest/services/Parcels_Composite_NJ_WM/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "NJDEP riparian zones, N.J.A.C. 7:13-4.1",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-13-4-1",
+          "kind": "ordinance"
+        },
+        {
+          "label": "NJDEP freshwater wetland transition areas, N.J.A.C. 7:7A-3.3",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-7A-3-3",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nj/passaic"
+    },
+    {
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "county": "Salem County",
+      "fips": "34033",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal Land Use Law and NJDEP riparian, wetland and regional rules",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Statewide NJDEP riparian zones are 300 ft from Category One waters, 150 ft from trout production and certain habitat waters, and 50 ft from other regulated waters. Those widths depend on water classification and do not apply to every mapped hydrography line, so the mapped code band is drawn at 0 ft."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "NJDEP transition areas disclosed (not drawn on every mapped stream)",
+          "notes": "NJDEP freshwater wetland transition areas under N.J.A.C. 7:7A-3.3 are 150 ft, 50 ft or 0 ft by resource value. USFWS National Wetlands Inventory and NJDEP Wetlands 2020 are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, NJDEP Wetlands 2020, NJDEP Category One waters, Pinelands, Highlands, CAFRA and Meadowlands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Salem County, New Jersey: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal Land Use Law and NJDEP riparian, wetland and regional rules.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "NJGIN statewide MOD-IV composite parcels",
+          "url": "https://services2.arcgis.com/XVOqAjTOJ5P6ngMu/arcgis/rest/services/Parcels_Composite_NJ_WM/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "NJDEP riparian zones, N.J.A.C. 7:13-4.1",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-13-4-1",
+          "kind": "ordinance"
+        },
+        {
+          "label": "NJDEP freshwater wetland transition areas, N.J.A.C. 7:7A-3.3",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-7A-3-3",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nj/salem"
+    },
+    {
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "county": "Somerset County",
+      "fips": "34035",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal Land Use Law and NJDEP riparian, wetland and regional rules",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Statewide NJDEP riparian zones are 300 ft from Category One waters, 150 ft from trout production and certain habitat waters, and 50 ft from other regulated waters. Those widths depend on water classification and do not apply to every mapped hydrography line, so the mapped code band is drawn at 0 ft."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "NJDEP transition areas disclosed (not drawn on every mapped stream)",
+          "notes": "NJDEP freshwater wetland transition areas under N.J.A.C. 7:7A-3.3 are 150 ft, 50 ft or 0 ft by resource value. USFWS National Wetlands Inventory and NJDEP Wetlands 2020 are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, NJDEP Wetlands 2020, NJDEP Category One waters, Pinelands, Highlands, CAFRA and Meadowlands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Somerset County, New Jersey: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal Land Use Law and NJDEP riparian, wetland and regional rules.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "NJGIN statewide MOD-IV composite parcels",
+          "url": "https://services2.arcgis.com/XVOqAjTOJ5P6ngMu/arcgis/rest/services/Parcels_Composite_NJ_WM/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "NJDEP riparian zones, N.J.A.C. 7:13-4.1",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-13-4-1",
+          "kind": "ordinance"
+        },
+        {
+          "label": "NJDEP freshwater wetland transition areas, N.J.A.C. 7:7A-3.3",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-7A-3-3",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nj/somerset"
+    },
+    {
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "county": "Sussex County",
+      "fips": "34037",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal Land Use Law and NJDEP riparian, wetland and regional rules",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Statewide NJDEP riparian zones are 300 ft from Category One waters, 150 ft from trout production and certain habitat waters, and 50 ft from other regulated waters. Those widths depend on water classification and do not apply to every mapped hydrography line, so the mapped code band is drawn at 0 ft."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "NJDEP transition areas disclosed (not drawn on every mapped stream)",
+          "notes": "NJDEP freshwater wetland transition areas under N.J.A.C. 7:7A-3.3 are 150 ft, 50 ft or 0 ft by resource value. USFWS National Wetlands Inventory and NJDEP Wetlands 2020 are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, NJDEP Wetlands 2020, NJDEP Category One waters, Pinelands, Highlands, CAFRA and Meadowlands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Sussex County, New Jersey: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal Land Use Law and NJDEP riparian, wetland and regional rules.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "NJGIN statewide MOD-IV composite parcels",
+          "url": "https://services2.arcgis.com/XVOqAjTOJ5P6ngMu/arcgis/rest/services/Parcels_Composite_NJ_WM/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "NJDEP riparian zones, N.J.A.C. 7:13-4.1",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-13-4-1",
+          "kind": "ordinance"
+        },
+        {
+          "label": "NJDEP freshwater wetland transition areas, N.J.A.C. 7:7A-3.3",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-7A-3-3",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nj/sussex"
+    },
+    {
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "county": "Union County",
+      "fips": "34039",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal Land Use Law and NJDEP riparian, wetland and regional rules",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Statewide NJDEP riparian zones are 300 ft from Category One waters, 150 ft from trout production and certain habitat waters, and 50 ft from other regulated waters. Those widths depend on water classification and do not apply to every mapped hydrography line, so the mapped code band is drawn at 0 ft."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "NJDEP transition areas disclosed (not drawn on every mapped stream)",
+          "notes": "NJDEP freshwater wetland transition areas under N.J.A.C. 7:7A-3.3 are 150 ft, 50 ft or 0 ft by resource value. USFWS National Wetlands Inventory and NJDEP Wetlands 2020 are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, NJDEP Wetlands 2020, NJDEP Category One waters, Pinelands, Highlands, CAFRA and Meadowlands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Union County, New Jersey: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal Land Use Law and NJDEP riparian, wetland and regional rules.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "NJGIN statewide MOD-IV composite parcels",
+          "url": "https://services2.arcgis.com/XVOqAjTOJ5P6ngMu/arcgis/rest/services/Parcels_Composite_NJ_WM/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "NJDEP riparian zones, N.J.A.C. 7:13-4.1",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-13-4-1",
+          "kind": "ordinance"
+        },
+        {
+          "label": "NJDEP freshwater wetland transition areas, N.J.A.C. 7:7A-3.3",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-7A-3-3",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nj/union"
+    },
+    {
+      "state": "NJ",
+      "state_name": "New Jersey",
+      "county": "Warren County",
+      "fips": "34041",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Municipal Land Use Law and NJDEP riparian, wetland and regional rules",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Statewide NJDEP riparian zones are 300 ft from Category One waters, 150 ft from trout production and certain habitat waters, and 50 ft from other regulated waters. Those widths depend on water classification and do not apply to every mapped hydrography line, so the mapped code band is drawn at 0 ft."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Municipal Land Use Law and NJDEP riparian, wetland and regional rules. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "NJDEP transition areas disclosed (not drawn on every mapped stream)",
+          "notes": "NJDEP freshwater wetland transition areas under N.J.A.C. 7:7A-3.3 are 150 ft, 50 ft or 0 ft by resource value. USFWS National Wetlands Inventory and NJDEP Wetlands 2020 are the wetland screens."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the mapped code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, NJDEP Wetlands 2020, NJDEP Category One waters, Pinelands, Highlands, CAFRA and Meadowlands. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Warren County, New Jersey: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Municipal Land Use Law and NJDEP riparian, wetland and regional rules.",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "NJGIN statewide MOD-IV composite parcels",
+          "url": "https://services2.arcgis.com/XVOqAjTOJ5P6ngMu/arcgis/rest/services/Parcels_Composite_NJ_WM/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "NJDEP riparian zones, N.J.A.C. 7:13-4.1",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-13-4-1",
+          "kind": "ordinance"
+        },
+        {
+          "label": "NJDEP freshwater wetland transition areas, N.J.A.C. 7:7A-3.3",
+          "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-7A-3-3",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nj/warren"
     },
     {
       "state": "NM",

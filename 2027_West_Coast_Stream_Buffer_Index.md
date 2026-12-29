@@ -37,6 +37,7 @@ Dataset generated 2026-12-28. County records were last reviewed between 2026-12-
 | [Colorado](https://thirdharvest.farm/criticalareas/explorer/co) | 64 of 64 | 9 of 64 | 25 to 100 | 50 | 30 to 100 |
 | [North Dakota](https://thirdharvest.farm/criticalareas/explorer/nd) | 53 of 53 | 13 of 53 | 50 to 100 | 100 | 50 to 100 |
 | [Maine](https://thirdharvest.farm/criticalareas/explorer/me) | 16 of 16 | 0 of 16 | None recorded | None recorded | None recorded |
+| [New Jersey](https://thirdharvest.farm/criticalareas/explorer/nj) | 21 of 21 | 0 of 21 | None recorded | None recorded | None recorded |
 
 The median is taken across counties that record a numeric width, using the midpoint of each county's recorded range.
 
@@ -817,6 +818,36 @@ Counties without one adopted numeric fish or perennial width: 16 no adopted nume
 | Waldo County | No adopted numeric width | No adopted numeric width | Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/me/waldo) |
 | Washington County | No adopted numeric width | No adopted numeric width | Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000), with LUPC zoning in the unorganized territory | [Explorer](https://thirdharvest.farm/criticalareas/explorer/me/washington) |
 | York County | No adopted numeric width | No adopted numeric width | Municipal shoreland zoning ordinances and the Maine Mandatory Shoreland Zoning Act (38 M.R.S. sections 435-449; 06-096 C.M.R. ch. 1000) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/me/york) |
+
+## New Jersey (21 of 21 counties)
+
+New Jersey counties do not administer general zoning. Municipal land-use ordinances apply under the Municipal Land Use Law, N.J.S.A. 40:55D-1 et seq., together with statewide NJDEP riparian zones of 300 ft, 150 ft or 50 ft by water classification, freshwater wetland transition areas, and Pinelands, Highlands, CAFRA and Meadowlands rules where those mapped areas apply. Those widths depend on water classification and do not apply to every mapped hydrography line, so the mapped code band is drawn at 0 ft. Best available science is the data; best available guidance is what we do with that data.
+
+Counties without one adopted numeric fish or perennial width: 21 no adopted numeric width.
+
+| County | Fish or perennial (ft) | Non-fish or intermittent (ft) | Code citation | County page |
+| --- | --- | --- | --- | --- |
+| Atlantic County | No adopted numeric width | No adopted numeric width | Municipal Land Use Law and NJDEP riparian, wetland and regional rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nj/atlantic) |
+| Bergen County | No adopted numeric width | No adopted numeric width | Municipal Land Use Law and NJDEP riparian, wetland and regional rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nj/bergen) |
+| Burlington County | No adopted numeric width | No adopted numeric width | Municipal Land Use Law and NJDEP riparian, wetland and regional rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nj/burlington) |
+| Camden County | No adopted numeric width | No adopted numeric width | Municipal Land Use Law and NJDEP riparian, wetland and regional rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nj/camden) |
+| Cape May County | No adopted numeric width | No adopted numeric width | Municipal Land Use Law and NJDEP riparian, wetland and regional rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nj/cape-may) |
+| Cumberland County | No adopted numeric width | No adopted numeric width | Municipal Land Use Law and NJDEP riparian, wetland and regional rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nj/cumberland) |
+| Essex County | No adopted numeric width | No adopted numeric width | Municipal Land Use Law and NJDEP riparian, wetland and regional rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nj/essex) |
+| Gloucester County | No adopted numeric width | No adopted numeric width | Municipal Land Use Law and NJDEP riparian, wetland and regional rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nj/gloucester) |
+| Hudson County | No adopted numeric width | No adopted numeric width | Municipal Land Use Law and NJDEP riparian, wetland and regional rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nj/hudson) |
+| Hunterdon County | No adopted numeric width | No adopted numeric width | Municipal Land Use Law and NJDEP riparian, wetland and regional rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nj/hunterdon) |
+| Mercer County | No adopted numeric width | No adopted numeric width | Municipal Land Use Law and NJDEP riparian, wetland and regional rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nj/mercer) |
+| Middlesex County | No adopted numeric width | No adopted numeric width | Municipal Land Use Law and NJDEP riparian, wetland and regional rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nj/middlesex) |
+| Monmouth County | No adopted numeric width | No adopted numeric width | Municipal Land Use Law and NJDEP riparian, wetland and regional rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nj/monmouth) |
+| Morris County | No adopted numeric width | No adopted numeric width | Municipal Land Use Law and NJDEP riparian, wetland and regional rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nj/morris) |
+| Ocean County | No adopted numeric width | No adopted numeric width | Municipal Land Use Law and NJDEP riparian, wetland and regional rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nj/ocean) |
+| Passaic County | No adopted numeric width | No adopted numeric width | Municipal Land Use Law and NJDEP riparian, wetland and regional rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nj/passaic) |
+| Salem County | No adopted numeric width | No adopted numeric width | Municipal Land Use Law and NJDEP riparian, wetland and regional rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nj/salem) |
+| Somerset County | No adopted numeric width | No adopted numeric width | Municipal Land Use Law and NJDEP riparian, wetland and regional rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nj/somerset) |
+| Sussex County | No adopted numeric width | No adopted numeric width | Municipal Land Use Law and NJDEP riparian, wetland and regional rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nj/sussex) |
+| Union County | No adopted numeric width | No adopted numeric width | Municipal Land Use Law and NJDEP riparian, wetland and regional rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nj/union) |
+| Warren County | No adopted numeric width | No adopted numeric width | Municipal Land Use Law and NJDEP riparian, wetland and regional rules | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nj/warren) |
 
 ## Data files
 
