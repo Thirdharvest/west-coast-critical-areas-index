@@ -35,6 +35,7 @@ Dataset generated 2026-12-28. County records were last reviewed between 2026-12-
 | [Vermont](https://thirdharvest.farm/criticalareas/explorer/vt) | 14 of 14 | 0 of 14 | None recorded | None recorded | None recorded |
 | [Massachusetts](https://thirdharvest.farm/criticalareas/explorer/ma) | 14 of 14 | 0 of 14 | None recorded | None recorded | None recorded |
 | [Colorado](https://thirdharvest.farm/criticalareas/explorer/co) | 64 of 64 | 9 of 64 | 25 to 100 | 50 | 30 to 100 |
+| [North Dakota](https://thirdharvest.farm/criticalareas/explorer/nd) | 53 of 53 | 13 of 53 | 50 to 100 | 100 | 50 to 100 |
 
 The median is taken across counties that record a numeric width, using the midpoint of each county's recorded range.
 
@@ -726,6 +727,70 @@ Counties without one adopted numeric fish or perennial width: 55 no adopted nume
 | Washington County | No adopted numeric width | No adopted numeric width | Washington County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/washington) |
 | Weld County | No adopted numeric width | No adopted numeric width | Weld County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/weld) |
 | Yuma County | No adopted numeric width | No adopted numeric width | Yuma County land use regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/co/yuma) |
+
+## North Dakota (53 of 53 counties)
+
+North Dakota counties regulate development near streams, rivers, lakes and wetlands through their own zoning, subdivision and floodplain rules. There is no single statewide county stream setback. County adopted rules come first. Thirteen counties record a verified numeric shoreline or riparian setback of 50 or 100 ft. Where a county has no verified countywide numeric stream setback, the County code band is drawn at 0 ft and the gap is disclosed under Best Available Guidance. Best available science is the data; best available guidance is what we do with that data.
+
+Adopted numeric fish or perennial widths run from 50 ft (Bottineau, Burke, Foster, McHenry, Renville, Rolette) to 100 ft (Burleigh, Divide, McLean, Morton, Oliver, Sheridan, Williams).
+
+Counties without one adopted numeric fish or perennial width: 40 no adopted numeric width.
+
+| County | Fish or perennial (ft) | Non-fish or intermittent (ft) | Code citation | County page |
+| --- | --- | --- | --- | --- |
+| Adams County | No adopted numeric width | No adopted numeric width | Adams County Zoning (April 2026) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/adams) |
+| Barnes County | No adopted numeric width | No adopted numeric width | Barnes County 2025 Development Code | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/barnes) |
+| Benson County | No adopted numeric width | No adopted numeric width | 12/02/2003 Benson County Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/benson) |
+| Billings County | No adopted numeric width | No adopted numeric width | Billings County Zoning Ordinance August 2010 with Amendments FINAL as of 6-3-2025 (PDF) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/billings) |
+| Bottineau County | 50 ft | 50 ft | Bottineau County Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/bottineau) |
+| Bowman County | No adopted numeric width | No adopted numeric width | Bowman County Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/bowman) |
+| Burke County | 50 ft | 50 ft | Burke County Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/burke) |
+| Burleigh County | 100 ft | 100 ft | Burleigh County 2026 Zoning Ordinances | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/burleigh) |
+| Cass County | No adopted numeric width | No adopted numeric width | Cass County floodplain ordinance (ND DWR repository) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/cass) |
+| Cavalier County | No adopted numeric width | No adopted numeric width | CAVALIER COUNTY ZONING REGS (2026) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/cavalier) |
+| Dickey County | No adopted numeric width | No adopted numeric width | Dickey County 2026 Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/dickey) |
+| Divide County | 100 ft | 100 ft | Divide County Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/divide) |
+| Dunn County | No adopted numeric width | No adopted numeric width | Dunn County Land Development Code 2022 | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/dunn) |
+| Eddy County | No adopted numeric width | No adopted numeric width | Eddy County Zoning August 2025 | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/eddy) |
+| Emmons County | No adopted numeric width | No adopted numeric width | Emmons County Zoning Ordinance 2025 | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/emmons) |
+| Foster County | 50 ft | 50 ft | Foster County Planning and Zoning Regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/foster) |
+| Golden Valley County | No adopted numeric width | No adopted numeric width | Golden Valley County Zoning | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/golden-valley) |
+| Grand Forks County | No adopted numeric width | No adopted numeric width | Grand Forks County Zoning Resolution | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/grand-forks) |
+| Grant County | No adopted numeric width | No adopted numeric width | Grant County Zoning Ordinances | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/grant) |
+| Griggs County | No adopted numeric width | No adopted numeric width | Griggs County Best Available Guidance (no county ordinance verified) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/griggs) |
+| Hettinger County | No adopted numeric width | No adopted numeric width | Hettinger County Zoning 2012 | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/hettinger) |
+| Kidder County | No adopted numeric width | No adopted numeric width | Kidder County Best Available Guidance (no county ordinance verified) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/kidder) |
+| LaMoure County | No adopted numeric width | No adopted numeric width | LaMoure County floodplain ordinance (ND DWR repository) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/lamoure) |
+| Logan County | No adopted numeric width | No adopted numeric width | Logan County Zoning 2025 | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/logan) |
+| McHenry County | 50 ft | 50 ft | McHenry County Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/mchenry) |
+| McIntosh County | No adopted numeric width | No adopted numeric width | McIntosh County floodplain ordinance (ND DWR repository) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/mcintosh) |
+| McKenzie County | No adopted numeric width | No adopted numeric width | McKenzie County ordinances | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/mckenzie) |
+| McLean County | 100 ft | 100 ft | McLean County County Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/mclean) |
+| Mercer County | No adopted numeric width | No adopted numeric width | Chapter_7_Flood_2.pdf | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/mercer) |
+| Morton County | 100 ft | 100 ft | Morton County Land Use Code Document | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/morton) |
+| Mountrail County | No adopted numeric width | No adopted numeric width | Mountrail County ordinances | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/mountrail) |
+| Nelson County | No adopted numeric width | No adopted numeric width | Nelson County floodplain ordinance (ND DWR repository) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/nelson) |
+| Oliver County | 100 ft | 100 ft | Oliver County Zoning Ordinance with Table of Contents | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/oliver) |
+| Pembina County | No adopted numeric width | No adopted numeric width | Pembina County Best Available Guidance (no county ordinance verified) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/pembina) |
+| Pierce County | No adopted numeric width | No adopted numeric width | Pierce County Best Available Guidance (no county ordinance verified) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/pierce) |
+| Ramsey County | No adopted numeric width | No adopted numeric width | Ramsey County Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/ramsey) |
+| Ransom County | No adopted numeric width | No adopted numeric width | Ransom County floodplain ordinance (ND DWR repository) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/ransom) |
+| Renville County | 50 ft | 50 ft | Renville County Planning and Zoning Ordinances | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/renville) |
+| Richland County | No adopted numeric width | No adopted numeric width | Richland County floodplain ordinance (ND DWR repository) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/richland) |
+| Rolette County | 50 ft | 50 ft | Rolette County Zoning Resolution (copy certified December 27, 2001, filed in ND PSC case 08-0797) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/rolette) |
+| Sargent County | No adopted numeric width | No adopted numeric width | Sargent County Best Available Guidance (no county ordinance verified) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/sargent) |
+| Sheridan County | 100 ft | 100 ft | Sheridan County zoning (ND DEQ collection) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/sheridan) |
+| Sioux County | No adopted numeric width | No adopted numeric width | Sioux County floodplain ordinance (ND DWR repository) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/sioux) |
+| Slope County | No adopted numeric width | No adopted numeric width | Slope County Best Available Guidance (no county ordinance verified) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/slope) |
+| Stark County | No adopted numeric width | No adopted numeric width | Stark County Zoning Ordinance Compilation 2026 | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/stark) |
+| Steele County | No adopted numeric width | No adopted numeric width | County Floodplain Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/steele) |
+| Stutsman County | No adopted numeric width | No adopted numeric width | Stutsman County County Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/stutsman) |
+| Towner County | No adopted numeric width | No adopted numeric width | Towner County Zoning 2018 | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/towner) |
+| Traill County | No adopted numeric width | No adopted numeric width | Traill County floodplain ordinance (ND DWR repository) | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/traill) |
+| Walsh County | No adopted numeric width | No adopted numeric width | Walsh County Comprehensive Plan and Zoning Regulations | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/walsh) |
+| Ward County | No adopted numeric width | No adopted numeric width | Ward County Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/ward) |
+| Wells County | No adopted numeric width | No adopted numeric width | Wells County Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/wells) |
+| Williams County | 100 ft | 100 ft | Williams County Zoning Ordinance | [Explorer](https://thirdharvest.farm/criticalareas/explorer/nd/williams) |
 
 ## Data files
 

@@ -23,10 +23,11 @@
       "New Hampshire": 10,
       "Vermont": 14,
       "Massachusetts": 14,
-      "Colorado": 64
+      "Colorado": 64,
+      "North Dakota": 53
     },
-    "total_counties": 504,
-    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 504 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5, Alaska 30 of 30, New Mexico 33 of 33, Delaware 3 of 3, Rhode Island 5 of 5, Connecticut 9 of 9, New Hampshire 10 of 10, Vermont 14 of 14, Massachusetts 14 of 14, Colorado 64 of 64).",
+    "total_counties": 557,
+    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 557 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5, Alaska 30 of 30, New Mexico 33 of 33, Delaware 3 of 3, Rhode Island 5 of 5, Connecticut 9 of 9, New Hampshire 10 of 10, Vermont 14 of 14, Massachusetts 14 of 14, Colorado 64 of 64, North Dakota 53 of 53).",
     "slogan": "Good land. Real value. Shared future.",
     "license": "CC BY 4.0",
     "note": "Advisory only. Buffer widths summarize each county's adopted code as reviewed on the date shown. Proposed changes are labeled in buffer_details. Not a legal determination."
@@ -17544,6 +17545,3379 @@
         "Montana FWP Wildlife/Habitat Overlays (Sage-Grouse core areas and big-game winter range)",
         "Montana DNRC Wildfire Risk / WUI"
       ]
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Adams County",
+      "fips": "38001",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Adams County Zoning (April 2026)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Adams County Zoning (April 2026). Adams County Zoning (April 2026) (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Adams County Zoning (April 2026). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Adams County Zoning (April 2026). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Adams County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Adams County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Adams County Zoning (April 2026) (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Adams County Zoning (April 2026)",
+          "url": "https://www.adamscountynd.com/ADAMS%20COUNTY--APRIL%202026.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Adams County website",
+          "url": "https://www.adamscountynd.com/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/adams"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Barnes County",
+      "fips": "38003",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Barnes County 2025 Development Code",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Barnes County 2025 Development Code. Barnes County 2025 Development Code (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Barnes County 2025 Development Code. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Barnes County 2025 Development Code. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Barnes County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Barnes County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Barnes County 2025 Development Code (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Barnes County 2025 Development Code",
+          "url": "https://www.barnescounty.us/wp-content/uploads/2025/06/2025-Development-Code.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Barnes County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/173313",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Barnes County website",
+          "url": "https://www.barnescounty.us/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/barnes"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Benson County",
+      "fips": "38005",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "12/02/2003 Benson County Zoning Ordinance",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: 12/02/2003 Benson County Zoning Ordinance. 12/02/2003 Benson County Zoning Ordinance (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: 12/02/2003 Benson County Zoning Ordinance. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: 12/02/2003 Benson County Zoning Ordinance. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Benson County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Benson County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis 12/02/2003 Benson County Zoning Ordinance (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "12/02/2003 Benson County Zoning Ordinance",
+          "url": "https://www.bensoncountynd.com/_files/ugd/7a3db8_bc76019b4f9148a89a2974e2cd053a70.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Model \"D\" Ordinance - Floodplain Management",
+          "url": "https://www.bensoncountynd.com/_files/ugd/7a3db8_e59a5173dc0f49ab9eb0b97e6bec8070.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Benson County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/174178",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Benson County website",
+          "url": "https://www.bensoncountynd.com/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/benson"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Billings County",
+      "fips": "38007",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Billings County Zoning Ordinance August 2010 with Amendments FINAL as of 6-3-2025 (PDF)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Billings County Zoning Ordinance August 2010 with Amendments FINAL as of 6-3-2025 (PDF). Billings County Zoning Ordinance August 2010 with Amendments FINAL as of 6-3-2025 (PDF) (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Billings County Zoning Ordinance August 2010 with Amendments FINAL as of 6-3-2025 (PDF). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Billings County Zoning Ordinance August 2010 with Amendments FINAL as of 6-3-2025 (PDF). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Billings County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Billings County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Billings County Zoning Ordinance August 2010 with Amendments FINAL as of 6-3-2025 (PDF) (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Billings County Zoning Ordinance August 2010 with Amendments FINAL as of 6-3-2025 (PDF)",
+          "url": "https://www.billingscountynd.gov/DocumentCenter/View/562/Billings-County-Zoning-Ordinance-August-2010-with-Amendments-FINAL-as-of-6-3-2025-PDF",
+          "kind": "ordinance"
+        },
+        {
+          "label": "FLOODPLAIN MANAGEMENT ORDINANCE Billings County MODEL_A_ordinance_FINAL (PDF)",
+          "url": "https://www.billingscountynd.gov/DocumentCenter/View/580/FLOODPLAIN-MANAGEMENT-ORDINANCE-Billings-County-MODEL_A_ordinance_FINAL-PDF",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Billings County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/173723",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Billings County website",
+          "url": "https://www.billingscountynd.gov/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/billings"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Bottineau County",
+      "fips": "38009",
+      "fish_or_perennial_buffer": "50 ft",
+      "nonfish_or_intermittent_buffer": "50 ft",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Bottineau County Zoning Ordinance",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "50 ft",
+          "notes": "Source: Bottineau County Zoning Ordinance. Bottineau County Zoning Ordinance: 50 feet from any shoreline in the applicable zoning districts."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "50 ft",
+          "notes": "Source: Bottineau County Zoning Ordinance. Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "50 ft",
+          "notes": "Source: Bottineau County Zoning Ordinance. Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Bottineau County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Bottineau County, North Dakota: stream / riparian buffer 50 ft (fish or perennial), 50 ft (intermittent or other); code basis Bottineau County Zoning Ordinance: 50 feet from any shoreline in the applicable zoning districts..",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Bottineau County Zoning Ordinance",
+          "url": "https://www.bottineauco.com/_files/ugd/670219_82b03874080e45c9889309641345d8a5.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Bottineau County website",
+          "url": "http://www.bottineau.com",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/bottineau"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Bowman County",
+      "fips": "38011",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Bowman County Zoning Ordinance",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Bowman County Zoning Ordinance. Bowman County Zoning Ordinance (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Bowman County Zoning Ordinance. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Bowman County Zoning Ordinance. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Bowman County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Bowman County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Bowman County Zoning Ordinance (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Bowman County Zoning Ordinance",
+          "url": "https://bowmannd.com/wp-content/uploads/2026/05/2024-ZONING-ORDINACE.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Bowman County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/175649",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Bowman County website",
+          "url": "https://bowmannd.com/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/bowman"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Burke County",
+      "fips": "38013",
+      "fish_or_perennial_buffer": "50 ft",
+      "nonfish_or_intermittent_buffer": "50 ft",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Burke County Zoning Ordinance",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "50 ft",
+          "notes": "Source: Burke County Zoning Ordinance. Burke County Zoning Ordinance: 50 feet from any shoreline, with exceptions for boathouses, ramps, docks, or retaining walls."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "50 ft",
+          "notes": "Source: Burke County Zoning Ordinance. Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "50 ft",
+          "notes": "Source: Burke County Zoning Ordinance. Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Burke County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Burke County, North Dakota: stream / riparian buffer 50 ft (fish or perennial), 50 ft (intermittent or other); code basis Burke County Zoning Ordinance: 50 feet from any shoreline, with exceptions for boathouses, ramps, docks, or retaining walls..",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Burke County Zoning Ordinance",
+          "url": "https://www.burkecountynd.com/s/Zoning-Ordinance-Updated-3-2026-with-TOC.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Burke County website",
+          "url": "https://www.burkecountynd.com/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/burke"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Burleigh County",
+      "fips": "38015",
+      "fish_or_perennial_buffer": "100 ft",
+      "nonfish_or_intermittent_buffer": "100 ft",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Burleigh County 2026 Zoning Ordinances",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "100 ft",
+          "notes": "Source: Burleigh County 2026 Zoning Ordinances. Burleigh County 2026 Zoning Ordinances: Missouri River: 100 feet from the ordinary high-water mark for unstabilized banks; 75 feet for approved stabilized banks."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "100 ft",
+          "notes": "Source: Burleigh County 2026 Zoning Ordinances. Drawn on report maps: 100 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "100 ft",
+          "notes": "Source: Burleigh County 2026 Zoning Ordinances. Drawn on report maps: 100 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Burleigh County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Burleigh County, North Dakota: stream / riparian buffer 100 ft (fish or perennial), 100 ft (intermittent or other); code basis Burleigh County 2026 Zoning Ordinances: Missouri River: 100 feet from the ordinary high-water mark for unstabilized banks; 75 feet for approved stabilized banks..",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Burleigh County 2026 Zoning Ordinances",
+          "url": "https://www.burleigh.gov/media/03ant1iw/2026-burleigh-county-zoning-ordinances.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Burleigh County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/173317",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Burleigh County website",
+          "url": "https://www.burleighco.com/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/burleigh"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Cass County",
+      "fips": "38017",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Cass County floodplain ordinance (ND DWR repository)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Cass County floodplain ordinance (ND DWR repository). Cass County floodplain ordinance (ND DWR repository) (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Cass County floodplain ordinance (ND DWR repository). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Cass County floodplain ordinance (ND DWR repository). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Cass County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Cass County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Cass County floodplain ordinance (ND DWR repository) (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Cass County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/174793",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Cass County website",
+          "url": "https://www.casscountynd.gov/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/cass"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Cavalier County",
+      "fips": "38019",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "CAVALIER COUNTY ZONING REGS (2026)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: CAVALIER COUNTY ZONING REGS (2026). CAVALIER COUNTY ZONING REGS (2026) (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: CAVALIER COUNTY ZONING REGS (2026). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: CAVALIER COUNTY ZONING REGS (2026). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Cavalier County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Cavalier County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis CAVALIER COUNTY ZONING REGS (2026) (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "CAVALIER COUNTY ZONING REGS (2026)",
+          "url": "https://cavaliercounty.us/wp-content/uploads/2026/09/CAVALIER-COUNTY-ZONING-REGS-2026.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Cavalier County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/173412",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Cavalier County website",
+          "url": "https://cavaliercounty.us/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/cavalier"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Dickey County",
+      "fips": "38021",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Dickey County 2026 Zoning Ordinance",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Dickey County 2026 Zoning Ordinance. Dickey County 2026 Zoning Ordinance (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Dickey County 2026 Zoning Ordinance. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Dickey County 2026 Zoning Ordinance. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Dickey County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Dickey County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Dickey County 2026 Zoning Ordinance (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Dickey County 2026 Zoning Ordinance",
+          "url": "https://dickeynd.com/ufile/quicklinks/ql_6a60d1e50d53f_2026_zoning_ordinance.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Dickey County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/174142",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Dickey County website",
+          "url": "https://dickeynd.com/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/dickey"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Divide County",
+      "fips": "38023",
+      "fish_or_perennial_buffer": "100 ft",
+      "nonfish_or_intermittent_buffer": "100 ft",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Divide County Zoning Ordinance",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "100 ft",
+          "notes": "Source: Divide County Zoning Ordinance. Divide County Zoning Ordinance: 100 feet from the high-water mark of lakes, ponds, or streams; mobile home parks also have a 100-foot sensitive-area setback."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "100 ft",
+          "notes": "Source: Divide County Zoning Ordinance. Drawn on report maps: 100 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "100 ft",
+          "notes": "Source: Divide County Zoning Ordinance. Drawn on report maps: 100 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Divide County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Divide County, North Dakota: stream / riparian buffer 100 ft (fish or perennial), 100 ft (intermittent or other); code basis Divide County Zoning Ordinance: 100 feet from the high-water mark of lakes, ponds, or streams; mobile home parks also have a 100-foot sensitive-area setback..",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Divide County Zoning Ordinance",
+          "url": "https://www.dividecountynd.org/UserFiles/Servers/Server_11725438/File/March%202025%20zoning%20ordinance1.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Divide County website",
+          "url": "https://www.dividecountynd.org/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/divide"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Dunn County",
+      "fips": "38025",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Dunn County Land Development Code 2022",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Dunn County Land Development Code 2022. Dunn County Land Development Code 2022 (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Dunn County Land Development Code 2022. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Dunn County Land Development Code 2022. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Dunn County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Dunn County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Dunn County Land Development Code 2022 (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Dunn County Land Development Code 2022",
+          "url": "https://dunncountynd.gov/vertical/sites/%7B565AA8FB-A7E9-4453-8706-895E3925615D%7D/uploads/2022_Dunn_County_Land_Development_Code(1).pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Dunn County Floodplain Amendments-1-1-2026",
+          "url": "https://dunncountynd.gov/vertical/sites/%7B565AA8FB-A7E9-4453-8706-895E3925615D%7D/uploads/Dunn_County_Floodplain_Amendments-1-1-2026.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Dunn County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/173624",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Dunn County website",
+          "url": "https://dunncountynd.gov/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/dunn"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Eddy County",
+      "fips": "38027",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Eddy County Zoning August 2025",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Eddy County Zoning August 2025. Eddy County Zoning August 2025 (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Eddy County Zoning August 2025. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Eddy County Zoning August 2025. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Eddy County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Eddy County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Eddy County Zoning August 2025 (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Eddy County Zoning August 2025",
+          "url": "https://www.eddycountynd.org/image/cache/Eddy_County_Zoning_August_2025_1_.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Eddy County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/173318",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Eddy County website",
+          "url": "https://www.eddycountynd.org/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/eddy"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Emmons County",
+      "fips": "38029",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Emmons County Zoning Ordinance 2025",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Emmons County Zoning Ordinance 2025. Emmons County Zoning Ordinance 2025 (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Emmons County Zoning Ordinance 2025. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Emmons County Zoning Ordinance 2025. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Emmons County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Emmons County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Emmons County Zoning Ordinance 2025 (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Emmons County Zoning Ordinance 2025",
+          "url": "https://emmonsnd.com/wp-content/uploads/2025/08/Emmons-County-Zoning-Ordinance-2025.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Emmons County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/173860",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Emmons County website",
+          "url": "https://emmonsnd.com/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/emmons"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Foster County",
+      "fips": "38031",
+      "fish_or_perennial_buffer": "50 ft",
+      "nonfish_or_intermittent_buffer": "50 ft",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Foster County Planning and Zoning Regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "50 ft",
+          "notes": "Source: Foster County Planning and Zoning Regulations. Foster County Planning and Zoning Regulations: Juanita Lake regulations: residential and nonresidential buildings 50 feet from shoreline; decks are exempt. County-published copy notes that orange text indicates pending changes."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "50 ft",
+          "notes": "Source: Foster County Planning and Zoning Regulations. Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "50 ft",
+          "notes": "Source: Foster County Planning and Zoning Regulations. Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Foster County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Foster County, North Dakota: stream / riparian buffer 50 ft (fish or perennial), 50 ft (intermittent or other); code basis Foster County Planning and Zoning Regulations: Juanita Lake regulations: residential and nonresidential buildings 50 feet from shoreline; decks are exempt. County-published copy notes that orange text indicates pending changes..",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Foster County Planning and Zoning Regulations",
+          "url": "https://fostercounty.com/ufile/f1/Misc._Files/PZ_Regulations.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Foster County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/183366",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Foster County website",
+          "url": "https://www.fostercounty.com/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/foster"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Golden Valley County",
+      "fips": "38033",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Golden Valley County Zoning",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Golden Valley County Zoning. Golden Valley County Zoning (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Golden Valley County Zoning. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Golden Valley County Zoning. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Golden Valley County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Golden Valley County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Golden Valley County Zoning (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Golden Valley County Zoning",
+          "url": "https://www.goldenvalleycounty.org/zoning/GVCzoning.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Golden Valley County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/173321",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Golden Valley County website",
+          "url": "http://www.beachnd.com/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/golden-valley"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Grand Forks County",
+      "fips": "38035",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Grand Forks County Zoning Resolution",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Grand Forks County Zoning Resolution. Grand Forks County Zoning Resolution (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Grand Forks County Zoning Resolution. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Grand Forks County Zoning Resolution. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Grand Forks County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Grand Forks County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Grand Forks County Zoning Resolution (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Grand Forks County Zoning Resolution",
+          "url": "https://deq.nd.gov/WQ/2_NDPDES_Permits/1_AFO_CAFO/CountyZoning/Grand%20Forks/GrandForks20070725.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Grand Forks County website",
+          "url": "http://www.gfcounty.nd.gov",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/grand-forks"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Grant County",
+      "fips": "38037",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Grant County Zoning Ordinances",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Grant County Zoning Ordinances. Grant County Zoning Ordinances (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Grant County Zoning Ordinances. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Grant County Zoning Ordinances. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Grant County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Grant County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Grant County Zoning Ordinances (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Grant County Zoning Ordinances",
+          "url": "https://webgen1files1.revize.com/grantcountynd/Documents/Grant%20County%20Zoning%20Ordinances_1.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Grant County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/173395",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Grant County website",
+          "url": "https://grantcountynd.com/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/grant"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Griggs County",
+      "fips": "38039",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Griggs County Best Available Guidance (no county ordinance verified)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Griggs County Best Available Guidance (no county ordinance verified). Griggs County Best Available Guidance (no county ordinance verified) (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Griggs County Best Available Guidance (no county ordinance verified). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Griggs County Best Available Guidance (no county ordinance verified). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Griggs County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Griggs County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Griggs County Best Available Guidance (no county ordinance verified) (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Griggs County website",
+          "url": "https://www.griggscountynd.gov/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/griggs"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Hettinger County",
+      "fips": "38041",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Hettinger County Zoning 2012",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Hettinger County Zoning 2012. Hettinger County Zoning 2012 (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Hettinger County Zoning 2012. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Hettinger County Zoning 2012. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Hettinger County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Hettinger County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Hettinger County Zoning 2012 (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Hettinger County Zoning 2012",
+          "url": "https://deq.nd.gov/WQ/2_NDPDES_Permits/1_AFO_CAFO/CountyZoning/Hettinger/Hettinger2012.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Hettinger County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/173322",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Hettinger County website",
+          "url": "http://www.hettingercounty.net",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/hettinger"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Kidder County",
+      "fips": "38043",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Kidder County Best Available Guidance (no county ordinance verified)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Kidder County Best Available Guidance (no county ordinance verified). Kidder County Best Available Guidance (no county ordinance verified) (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Kidder County Best Available Guidance (no county ordinance verified). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Kidder County Best Available Guidance (no county ordinance verified). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Kidder County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Kidder County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Kidder County Best Available Guidance (no county ordinance verified) (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Kidder County website",
+          "url": "https://www.kiddercountynd.com/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/kidder"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "LaMoure County",
+      "fips": "38045",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "LaMoure County floodplain ordinance (ND DWR repository)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: LaMoure County floodplain ordinance (ND DWR repository). LaMoure County floodplain ordinance (ND DWR repository) (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: LaMoure County floodplain ordinance (ND DWR repository). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: LaMoure County floodplain ordinance (ND DWR repository). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for LaMoure County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "LaMoure County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis LaMoure County floodplain ordinance (ND DWR repository) (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "LaMoure County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/173324",
+          "kind": "ordinance"
+        },
+        {
+          "label": "LaMoure County website",
+          "url": "http://www.lamourend.com",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/lamoure"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Logan County",
+      "fips": "38047",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Logan County Zoning 2025",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Logan County Zoning 2025. Logan County Zoning 2025 (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Logan County Zoning 2025. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Logan County Zoning 2025. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Logan County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Logan County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Logan County Zoning 2025 (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Logan County Zoning 2025",
+          "url": "https://deq.nd.gov/WQ/2_NDPDES_Permits/1_AFO_CAFO/CountyZoning/Logan/Logan20250409.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Logan County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/173327",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Logan County website",
+          "url": "https://logancountynd.com/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/logan"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "McHenry County",
+      "fips": "38049",
+      "fish_or_perennial_buffer": "50 ft",
+      "nonfish_or_intermittent_buffer": "50 ft",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "McHenry County Zoning Ordinance",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "50 ft",
+          "notes": "Source: McHenry County Zoning Ordinance. McHenry County Zoning Ordinance: 50 feet from any shoreline, with exceptions for boathouses, ramps, docks, or retaining walls; mobile home parks have a separate 100-foot sensitive-area setback."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "50 ft",
+          "notes": "Source: McHenry County Zoning Ordinance. Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "50 ft",
+          "notes": "Source: McHenry County Zoning Ordinance. Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for McHenry County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "McHenry County, North Dakota: stream / riparian buffer 50 ft (fish or perennial), 50 ft (intermittent or other); code basis McHenry County Zoning Ordinance: 50 feet from any shoreline, with exceptions for boathouses, ramps, docks, or retaining walls; mobile home parks have a separate 100-foot sensitive-area setback..",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "McHenry County Zoning Ordinance",
+          "url": "https://mchenrycountynd.com/image/cache/Zoning_ordinance_4.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "McHenry County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/173627",
+          "kind": "ordinance"
+        },
+        {
+          "label": "McHenry County website",
+          "url": "https://www.mchenrycountynd.gov/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/mchenry"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "McIntosh County",
+      "fips": "38051",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "McIntosh County floodplain ordinance (ND DWR repository)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: McIntosh County floodplain ordinance (ND DWR repository). McIntosh County floodplain ordinance (ND DWR repository) (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: McIntosh County floodplain ordinance (ND DWR repository). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: McIntosh County floodplain ordinance (ND DWR repository). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for McIntosh County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "McIntosh County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis McIntosh County floodplain ordinance (ND DWR repository) (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "McIntosh County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/173329",
+          "kind": "ordinance"
+        },
+        {
+          "label": "McIntosh County website",
+          "url": "https://www.mcintoshnd.com/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/mcintosh"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "McKenzie County",
+      "fips": "38053",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "McKenzie County ordinances",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: McKenzie County ordinances. McKenzie County ordinances (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: McKenzie County ordinances. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: McKenzie County ordinances. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for McKenzie County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "McKenzie County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis McKenzie County ordinances (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "McKenzie County website",
+          "url": "https://mckenziecountynd.gov/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/mckenzie"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "McLean County",
+      "fips": "38055",
+      "fish_or_perennial_buffer": "100 ft",
+      "nonfish_or_intermittent_buffer": "100 ft",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "McLean County County Zoning Ordinance",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "100 ft",
+          "notes": "Source: McLean County County Zoning Ordinance. McLean County County Zoning Ordinance: 100 feet from the high-water mark adjacent to lakes, ponds, streams, and rivers; recreational-district fences may not be within 30 feet of the shoreline."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "100 ft",
+          "notes": "Source: McLean County County Zoning Ordinance. Drawn on report maps: 100 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "100 ft",
+          "notes": "Source: McLean County County Zoning Ordinance. Drawn on report maps: 100 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for McLean County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "McLean County, North Dakota: stream / riparian buffer 100 ft (fish or perennial), 100 ft (intermittent or other); code basis McLean County County Zoning Ordinance: 100 feet from the high-water mark adjacent to lakes, ponds, streams, and rivers; recreational-district fences may not be within 30 feet of the shoreline..",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "McLean County County Zoning Ordinance",
+          "url": "https://www.mcleancountynd.gov/image/cache/Zoning_Ordinance_-_Revised_5-24-2022.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "McLean County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/173332",
+          "kind": "ordinance"
+        },
+        {
+          "label": "McLean County website",
+          "url": "https://www.mcleancountynd.gov/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/mclean"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Mercer County",
+      "fips": "38057",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Chapter_7_Flood_2.pdf",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Chapter_7_Flood_2.pdf. Chapter_7_Flood_2.pdf (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Chapter_7_Flood_2.pdf. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Chapter_7_Flood_2.pdf. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Mercer County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Mercer County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Chapter_7_Flood_2.pdf (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Chapter_7_Flood_2.pdf",
+          "url": "https://www.mercercountynd.com/image/cache/Chapter_7_Flood_2.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Mercer County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/173399",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Mercer County website",
+          "url": "https://www.mercercountynd.com/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/mercer"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Morton County",
+      "fips": "38059",
+      "fish_or_perennial_buffer": "100 ft",
+      "nonfish_or_intermittent_buffer": "100 ft",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Morton County Land Use Code Document",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "100 ft",
+          "notes": "Source: Morton County Land Use Code Document. Morton County Land Use Code Document: Missouri River, all zones: 100 feet from the ordinary high-water mark; 75 feet where banks are stabilized by or with approval of the U.S. Army Corps of Engineers."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "100 ft",
+          "notes": "Source: Morton County Land Use Code Document. Drawn on report maps: 100 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "100 ft",
+          "notes": "Source: Morton County Land Use Code Document. Drawn on report maps: 100 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Morton County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Morton County, North Dakota: stream / riparian buffer 100 ft (fish or perennial), 100 ft (intermittent or other); code basis Morton County Land Use Code Document: Missouri River, all zones: 100 feet from the ordinary high-water mark; 75 feet where banks are stabilized by or with approval of the U.S. Army Corps of Engineers..",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Morton County Land Use Code Document",
+          "url": "https://mortonnd.govoffice.com/uploads/dm/94246/MortonCoLandUseCode11242026.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Morton County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/174644",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Morton County website",
+          "url": "https://mortonnd.gov/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/morton"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Mountrail County",
+      "fips": "38061",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Mountrail County ordinances",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Mountrail County ordinances. Mountrail County ordinances (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Mountrail County ordinances. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Mountrail County ordinances. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Mountrail County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Mountrail County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Mountrail County ordinances (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Mountrail County website",
+          "url": "http://www.co.mountrail.nd.us/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/mountrail"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Nelson County",
+      "fips": "38063",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Nelson County floodplain ordinance (ND DWR repository)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Nelson County floodplain ordinance (ND DWR repository). Nelson County floodplain ordinance (ND DWR repository) (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Nelson County floodplain ordinance (ND DWR repository). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Nelson County floodplain ordinance (ND DWR repository). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Nelson County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Nelson County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Nelson County floodplain ordinance (ND DWR repository) (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Nelson County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/173333",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Nelson County website",
+          "url": "https://www.nelsonco.org/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/nelson"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Oliver County",
+      "fips": "38065",
+      "fish_or_perennial_buffer": "100 ft",
+      "nonfish_or_intermittent_buffer": "100 ft",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Oliver County Zoning Ordinance with Table of Contents",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "100 ft",
+          "notes": "Source: Oliver County Zoning Ordinance with Table of Contents. Oliver County Zoning Ordinance with Table of Contents: Minimum 100 feet between all structures and the natural shoreline of streams, rivers, lakes, reservoirs, or other water areas."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "100 ft",
+          "notes": "Source: Oliver County Zoning Ordinance with Table of Contents. Drawn on report maps: 100 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "100 ft",
+          "notes": "Source: Oliver County Zoning Ordinance with Table of Contents. Drawn on report maps: 100 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Oliver County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Oliver County, North Dakota: stream / riparian buffer 100 ft (fish or perennial), 100 ft (intermittent or other); code basis Oliver County Zoning Ordinance with Table of Contents: Minimum 100 feet between all structures and the natural shoreline of streams, rivers, lakes, reservoirs, or other water areas..",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Oliver County Zoning Ordinance with Table of Contents",
+          "url": "https://olivercountynd.org/vertical/sites/%7B6E6CB90D-6F4C-4198-8B57-AAF2D42615E1%7D/uploads/PZ_Ordinance_and_TOC.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Oliver County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/173336",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Oliver County website",
+          "url": "https://olivercountynd.org/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/oliver"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Pembina County",
+      "fips": "38067",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Pembina County Best Available Guidance (no county ordinance verified)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Pembina County Best Available Guidance (no county ordinance verified). Pembina County Best Available Guidance (no county ordinance verified) (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Pembina County Best Available Guidance (no county ordinance verified). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Pembina County Best Available Guidance (no county ordinance verified). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Pembina County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Pembina County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Pembina County Best Available Guidance (no county ordinance verified) (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Pembina County website",
+          "url": "https://www.pembinacountynd.gov/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/pembina"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Pierce County",
+      "fips": "38069",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Pierce County Best Available Guidance (no county ordinance verified)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Pierce County Best Available Guidance (no county ordinance verified). Pierce County Best Available Guidance (no county ordinance verified) (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Pierce County Best Available Guidance (no county ordinance verified). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Pierce County Best Available Guidance (no county ordinance verified). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Pierce County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Pierce County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Pierce County Best Available Guidance (no county ordinance verified) (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Pierce County website",
+          "url": "https://www.piercecountynd.gov/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/pierce"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Ramsey County",
+      "fips": "38071",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Ramsey County Zoning Ordinance",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Ramsey County Zoning Ordinance. Ramsey County Zoning Ordinance (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Ramsey County Zoning Ordinance. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Ramsey County Zoning Ordinance. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Ramsey County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Ramsey County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Ramsey County Zoning Ordinance (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Ramsey County Zoning Ordinance",
+          "url": "https://www.ramseycountynd.gov/DocumentCenter/View/897/RCZoningOrdinance",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Ramsey County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/173896",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Ramsey County website",
+          "url": "https://www.ramseycountynd.gov/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/ramsey"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Ransom County",
+      "fips": "38073",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Ransom County floodplain ordinance (ND DWR repository)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Ransom County floodplain ordinance (ND DWR repository). Ransom County floodplain ordinance (ND DWR repository) (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Ransom County floodplain ordinance (ND DWR repository). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Ransom County floodplain ordinance (ND DWR repository). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Ransom County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Ransom County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Ransom County floodplain ordinance (ND DWR repository) (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Ransom County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/174010",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Ransom County website",
+          "url": "http://www.ransomcountynd.com/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/ransom"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Renville County",
+      "fips": "38075",
+      "fish_or_perennial_buffer": "50 ft",
+      "nonfish_or_intermittent_buffer": "50 ft",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Renville County Planning and Zoning Ordinances",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "50 ft",
+          "notes": "Source: Renville County Planning and Zoning Ordinances. Renville County Planning and Zoning Ordinances: 50 feet from any shoreline, with exceptions for boathouses, ramps, docks, or retaining walls."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "50 ft",
+          "notes": "Source: Renville County Planning and Zoning Ordinances. Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "50 ft",
+          "notes": "Source: Renville County Planning and Zoning Ordinances. Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Renville County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Renville County, North Dakota: stream / riparian buffer 50 ft (fish or perennial), 50 ft (intermittent or other); code basis Renville County Planning and Zoning Ordinances: 50 feet from any shoreline, with exceptions for boathouses, ramps, docks, or retaining walls..",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Renville County Planning and Zoning Ordinances",
+          "url": "http://www.renvillecountynd.org/documents/planning-and-zoning-ordinances.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Renville County website",
+          "url": "http://www.renvillecountynd.org/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/renville"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Richland County",
+      "fips": "38077",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Richland County floodplain ordinance (ND DWR repository)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Richland County floodplain ordinance (ND DWR repository). Richland County floodplain ordinance (ND DWR repository) (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Richland County floodplain ordinance (ND DWR repository). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Richland County floodplain ordinance (ND DWR repository). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Richland County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Richland County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Richland County floodplain ordinance (ND DWR repository) (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Richland County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/173862",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Richland County website",
+          "url": "http://www.co.richland.nd.us",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/richland"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Rolette County",
+      "fips": "38079",
+      "fish_or_perennial_buffer": "50 ft",
+      "nonfish_or_intermittent_buffer": "50 ft",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Rolette County Zoning Resolution (copy certified December 27, 2001, filed in ND PSC case 08-0797)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "50 ft",
+          "notes": "Source: Rolette County Zoning Resolution (copy certified December 27, 2001, filed in ND PSC case 08-0797). Rolette County Zoning Resolution (copy certified December 27, 2001, filed in ND PSC case 08-0797): Lakeshore areas: buildings and structures at least 50 feet from the normal high-water line, subject to listed exceptions and a contour provision. Shoreland areas extend 1,000 feet from lakes and 300 feet from permanent streams."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "50 ft",
+          "notes": "Source: Rolette County Zoning Resolution (copy certified December 27, 2001, filed in ND PSC case 08-0797). Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "50 ft",
+          "notes": "Source: Rolette County Zoning Resolution (copy certified December 27, 2001, filed in ND PSC case 08-0797). Drawn on report maps: 50 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Rolette County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Rolette County, North Dakota: stream / riparian buffer 50 ft (fish or perennial), 50 ft (intermittent or other); code basis Rolette County Zoning Resolution (copy certified December 27, 2001, filed in ND PSC case 08-0797): Lakeshore areas: buildings and structures at least 50 feet from the normal high-water line, subject to listed exceptions and a contour provision. Shoreland areas extend 1,000 feet from lakes and 300 feet from permanent streams..",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Rolette County Zoning Resolution (copy certified December 27, 2001, filed in ND PSC case 08-0797)",
+          "url": "https://www.psc.nd.gov/webdocs/case/08-0797/012-020.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Rolette County website",
+          "url": "http://www.rolettecounty.com/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/rolette"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Sargent County",
+      "fips": "38081",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Sargent County Best Available Guidance (no county ordinance verified)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Sargent County Best Available Guidance (no county ordinance verified). Sargent County Best Available Guidance (no county ordinance verified) (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Sargent County Best Available Guidance (no county ordinance verified). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Sargent County Best Available Guidance (no county ordinance verified). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Sargent County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Sargent County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Sargent County Best Available Guidance (no county ordinance verified) (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Sargent County website",
+          "url": "https://sargentnd.com/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/sargent"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Sheridan County",
+      "fips": "38083",
+      "fish_or_perennial_buffer": "100 ft",
+      "nonfish_or_intermittent_buffer": "100 ft",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Sheridan County zoning (ND DEQ collection)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "100 ft",
+          "notes": "Source: Sheridan County zoning (ND DEQ collection). Sheridan County zoning (ND DEQ collection): 100 feet from the high-water mark adjacent to lakes, ponds, streams, and rivers; recreational-district fences may not be within 30 feet of the shoreline."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "100 ft",
+          "notes": "Source: Sheridan County zoning (ND DEQ collection). Drawn on report maps: 100 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "100 ft",
+          "notes": "Source: Sheridan County zoning (ND DEQ collection). Drawn on report maps: 100 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Sheridan County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Sheridan County, North Dakota: stream / riparian buffer 100 ft (fish or perennial), 100 ft (intermittent or other); code basis Sheridan County zoning (ND DEQ collection): 100 feet from the high-water mark adjacent to lakes, ponds, streams, and rivers; recreational-district fences may not be within 30 feet of the shoreline..",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Sheridan County zoning (ND DEQ collection)",
+          "url": "https://www.deq.nd.gov/WQ/2_NDPDES_Permits/1_AFO_CAFO/CountyZoning/Sheridan/Sheridan20090625.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Sheridan County website",
+          "url": "https://www.co.sheridan.nd.us/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/sheridan"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Sioux County",
+      "fips": "38085",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Sioux County floodplain ordinance (ND DWR repository)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Sioux County floodplain ordinance (ND DWR repository). Sioux County floodplain ordinance (ND DWR repository) (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Sioux County floodplain ordinance (ND DWR repository). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Sioux County floodplain ordinance (ND DWR repository). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Sioux County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Sioux County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Sioux County floodplain ordinance (ND DWR repository) (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Sioux County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/174687",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Sioux County website",
+          "url": "https://www.siouxcountynd.com/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/sioux"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Slope County",
+      "fips": "38087",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Slope County Best Available Guidance (no county ordinance verified)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Slope County Best Available Guidance (no county ordinance verified). Slope County Best Available Guidance (no county ordinance verified) (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Slope County Best Available Guidance (no county ordinance verified). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Slope County Best Available Guidance (no county ordinance verified). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Slope County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Slope County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Slope County Best Available Guidance (no county ordinance verified) (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Slope County website",
+          "url": "https://110readestreet.com/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/slope"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Stark County",
+      "fips": "38089",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Stark County Zoning Ordinance Compilation 2026",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Stark County Zoning Ordinance Compilation 2026. Stark County Zoning Ordinance Compilation 2026 (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Stark County Zoning Ordinance Compilation 2026. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Stark County Zoning Ordinance Compilation 2026. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Stark County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Stark County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Stark County Zoning Ordinance Compilation 2026 (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Stark County Zoning Ordinance Compilation 2026",
+          "url": "https://www.starkcountynd.gov/uploads/dm/1214/2026_Stark_County_Zoning_Ordinance_Compilation_Document_1.29.2026",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Stark County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/173649",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Stark County website",
+          "url": "http://www.starkcountynd.com",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/stark"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Steele County",
+      "fips": "38091",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "County Floodplain Ordinance",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: County Floodplain Ordinance. County Floodplain Ordinance (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: County Floodplain Ordinance. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: County Floodplain Ordinance. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Steele County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Steele County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis County Floodplain Ordinance (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "County Floodplain Ordinance",
+          "url": "https://steelecountynd.govoffice3.com/vertical/Sites/%7B93414A68-3247-45DB-8049-1DF8C9456135%7D/uploads/Steele_County_-_Floodplain_Ordinance_-_Amendment_-_SIGNED_2-3-26.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Steele County Floodplain Ordinance - Amendment Update 2026",
+          "url": "https://steelecountynd.gov/vertical/sites/%7B93414A68-3247-45DB-8049-1DF8C9456135%7D/uploads/Steele_County_-_Floodplain_Ordinance_-_Amendment_Update_2026.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Steele County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/173341",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Steele County website",
+          "url": "https://steelecountynd.gov/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/steele"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Stutsman County",
+      "fips": "38093",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Stutsman County County Zoning Ordinance",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Stutsman County County Zoning Ordinance. Stutsman County County Zoning Ordinance (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Stutsman County County Zoning Ordinance. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Stutsman County County Zoning Ordinance. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Stutsman County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Stutsman County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Stutsman County County Zoning Ordinance (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Stutsman County County Zoning Ordinance",
+          "url": "https://www.stutsmancounty.gov/files/zoning-ordinance.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "View National Flood Insurance Program Ordinance (October, 2011) (PDF)",
+          "url": "https://www.stutsmancounty.gov/files/nfip-ordinance.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Stutsman County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/173344",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Stutsman County website",
+          "url": "https://www.stutsmancounty.gov/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/stutsman"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Towner County",
+      "fips": "38095",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Towner County Zoning 2018",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Towner County Zoning 2018. Towner County Zoning 2018 (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Towner County Zoning 2018. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Towner County Zoning 2018. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Towner County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Towner County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Towner County Zoning 2018 (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Towner County Zoning 2018",
+          "url": "https://deq.nd.gov/WQ/2_NDPDES_Permits/1_AFO_CAFO/CountyZoning/Towner/Towner20180618.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Towner County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/173628",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Towner County website",
+          "url": "http://townercountynd.com/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/towner"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Traill County",
+      "fips": "38097",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Traill County floodplain ordinance (ND DWR repository)",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Traill County floodplain ordinance (ND DWR repository). Traill County floodplain ordinance (ND DWR repository) (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Traill County floodplain ordinance (ND DWR repository). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Traill County floodplain ordinance (ND DWR repository). Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Traill County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Traill County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Traill County floodplain ordinance (ND DWR repository) (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Traill County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/174827",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Traill County website",
+          "url": "https://www.co.traill.nd.us/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/traill"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Walsh County",
+      "fips": "38099",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Walsh County Comprehensive Plan and Zoning Regulations",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Walsh County Comprehensive Plan and Zoning Regulations. Walsh County Comprehensive Plan and Zoning Regulations (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Walsh County Comprehensive Plan and Zoning Regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Walsh County Comprehensive Plan and Zoning Regulations. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Walsh County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Walsh County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Walsh County Comprehensive Plan and Zoning Regulations (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Walsh County Comprehensive Plan and Zoning Regulations",
+          "url": "https://cms2.revize.com/revize/walshcounty/Documents/County%20Government/County%20Auditor/Planning%20And%20Zoning%20Documents/Zoning_Manual.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Walsh County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/174613",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Walsh County website",
+          "url": "https://walshcountynd.com/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/walsh"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Ward County",
+      "fips": "38101",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Ward County Zoning Ordinance",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Ward County Zoning Ordinance. Ward County Zoning Ordinance (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Ward County Zoning Ordinance. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Ward County Zoning Ordinance. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Ward County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Ward County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Ward County Zoning Ordinance (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Ward County Zoning Ordinance",
+          "url": "https://www.co.ward.nd.us/DocumentCenter/View/9003/01-ORDINANCES-for-Website-Version-November-2025",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Ward County Floodplain Zoning Ordinance",
+          "url": "https://www.co.ward.nd.us/DocumentCenter/View/8762/Flood-Ordinance",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Rice Lake Floodplain Ordinance 2016-1",
+          "url": "https://www.co.ward.nd.us/DocumentCenter/View/9813/Rice-Lake-Ordinance-2016-1",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Ward County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/173349",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Ward County website",
+          "url": "https://www.co.ward.nd.us/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/ward"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Wells County",
+      "fips": "38103",
+      "fish_or_perennial_buffer": "No adopted numeric width",
+      "nonfish_or_intermittent_buffer": "No adopted numeric width",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Wells County Zoning Ordinance",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Wells County Zoning Ordinance. Wells County Zoning Ordinance (no countywide adopted numeric stream, riparian or wetland setback verified)"
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Wells County Zoning Ordinance. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "No adopted numeric width",
+          "notes": "Source: Wells County Zoning Ordinance. Drawn on report maps: 0 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Wells County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Wells County, North Dakota: stream / riparian buffer No adopted numeric width (fish or perennial), No adopted numeric width (intermittent or other); code basis Wells County Zoning Ordinance (no countywide adopted numeric stream, riparian or wetland setback verified).",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Wells County Zoning Ordinance",
+          "url": "https://www.wellscountynd.com/image/cache/ordinance_2008.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Wells County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/174181",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Wells County website",
+          "url": "https://www.wellscountynd.com/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/wells"
+    },
+    {
+      "state": "ND",
+      "state_name": "North Dakota",
+      "county": "Williams County",
+      "fips": "38105",
+      "fish_or_perennial_buffer": "100 ft",
+      "nonfish_or_intermittent_buffer": "100 ft",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Williams County Zoning Ordinance",
+      "buffer_details": [
+        {
+          "category": "Streams and rivers",
+          "distanceFt": "100 ft",
+          "notes": "Source: Williams County Zoning Ordinance. Williams County Zoning Ordinance: All structures: 100 feet from the furthest edge of natural shorelines of streams, rivers, lakes, reservoirs, wetlands, or other sensitive water areas, unless a more restrictive rule applies."
+        },
+        {
+          "category": "Perennial streams (USGS NHD)",
+          "distanceFt": "100 ft",
+          "notes": "Source: Williams County Zoning Ordinance. Drawn on report maps: 100 ft"
+        },
+        {
+          "category": "Intermittent / seasonal streams (USGS NHD)",
+          "distanceFt": "100 ft",
+          "notes": "Source: Williams County Zoning Ordinance. Drawn on report maps: 100 ft"
+        },
+        {
+          "category": "Wetlands",
+          "distanceFt": "No countywide numeric wetland width drawn (not drawn)",
+          "notes": "No numeric countywide wetland setback was drawn for Williams County; no wetland band is drawn."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the County code band",
+          "notes": "USGS NHD, USFWS NWI, FEMA NFHL, ND GIS Hub wetlands, North Dakota surface trust lands, ND Game and Fish habitat, and ND GIS Hub landslides. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Williams County, North Dakota: stream / riparian buffer 100 ft (fish or perennial), 100 ft (intermittent or other); code basis Williams County Zoning Ordinance: All structures: 100 feet from the furthest edge of natural shorelines of streams, rivers, lakes, reservoirs, wetlands, or other sensitive water areas, unless a more restrictive rule applies..",
+      "last_reviewed": "2026-12-28",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "North Dakota GIS Hub statewide parcels",
+          "url": "https://services1.arcgis.com/GOcSXpzwBHyk2nog/arcgis/rest/services/NDGISHUB_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Williams County Zoning Ordinance",
+          "url": "https://storage.googleapis.com/proudcity/williamscountynd/2024/08/williams-county-zoning-ord-and-sub-regs-7.21.26-f33b9ded.pdf",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Williams County floodplain ordinance (ND DWR repository)",
+          "url": "https://www.swc.nd.gov/damslink/4dcgi/SendNFIPDocument/174682",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Williams County website",
+          "url": "https://www.williamsnd.com/",
+          "kind": "code"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/nd/williams"
     },
     {
       "state": "NH",
