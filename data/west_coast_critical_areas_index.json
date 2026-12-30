@@ -50,10 +50,11 @@
       "Iowa": 32,
       "Kansas": 12,
       "Tennessee": 86,
-      "Illinois": 29
+      "Illinois": 29,
+      "Kentucky": 9
     },
-    "total_counties": 2421,
-    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 2421 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5, Alaska 30 of 30, New Mexico 33 of 33, Delaware 3 of 3, Rhode Island 5 of 5, Connecticut 9 of 9, New Hampshire 10 of 10, Vermont 14 of 14, Massachusetts 14 of 14, Colorado 64 of 64, North Dakota 53 of 53, Maine 16 of 16, New Jersey 21 of 21, Maryland 24 of 24, South Dakota 66 of 66, New York 62 of 62, Wisconsin 72 of 72, Florida 67 of 67, West Virginia 55 of 55, Pennsylvania 67 of 67, Arkansas 75 of 75, Minnesota 87 of 87, South Carolina 46 of 46, Louisiana 64 of 64, Alabama 67 of 67, Oklahoma 77 of 77, Mississippi 82 of 82, Ohio 88 of 88, Indiana 92 of 92, Nebraska 93 of 93, North Carolina 100 of 100, Virginia 131 of 133, Texas 253 of 254, Iowa 32 of 99, Kansas 12 of 105, Tennessee 86 of 95, Illinois 29 of 102).",
+    "total_counties": 2430,
+    "description": "Open data release of Third Harvest Inc.'s multi-state, county by county critical areas buffer and code dataset for 2430 verified West Coast counties (Washington 39 of 39, Oregon 36 of 36, California 58 of 58, Idaho 44 of 44, Montana 56 of 56, Utah 29 of 29, Wyoming 23 of 23, Arizona 15 of 15, Nevada 17 of 17, Hawaii 5 of 5, Alaska 30 of 30, New Mexico 33 of 33, Delaware 3 of 3, Rhode Island 5 of 5, Connecticut 9 of 9, New Hampshire 10 of 10, Vermont 14 of 14, Massachusetts 14 of 14, Colorado 64 of 64, North Dakota 53 of 53, Maine 16 of 16, New Jersey 21 of 21, Maryland 24 of 24, South Dakota 66 of 66, New York 62 of 62, Wisconsin 72 of 72, Florida 67 of 67, West Virginia 55 of 55, Pennsylvania 67 of 67, Arkansas 75 of 75, Minnesota 87 of 87, South Carolina 46 of 46, Louisiana 64 of 64, Alabama 67 of 67, Oklahoma 77 of 77, Mississippi 82 of 82, Ohio 88 of 88, Indiana 92 of 92, Nebraska 93 of 93, North Carolina 100 of 100, Virginia 131 of 133, Texas 253 of 254, Iowa 32 of 99, Kansas 12 of 105, Tennessee 86 of 95, Illinois 29 of 102, Kentucky 9 of 120).",
     "slogan": "Good land. Real value. Shared future.",
     "license": "CC BY 4.0",
     "note": "Advisory only. Buffer widths summarize each county's adopted code as reviewed on the date shown. Proposed changes are labeled in buffer_details. Not a legal determination."
@@ -45334,6 +45335,735 @@
         }
       ],
       "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ks/wyandotte"
+    },
+    {
+      "state": "KY",
+      "state_name": "Kentucky",
+      "county": "Fayette County",
+      "fips": "21067",
+      "fish_or_perennial_buffer": "No single countywide numeric width is set",
+      "nonfish_or_intermittent_buffer": "No single countywide numeric width is set",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Fayette County floodplain, zoning, subdivision, stormwater and drainage rules where adopted, with Best Available Guidance from Kentucky Division of Water floodplain standards and USACE Section 404 review where a county has no formal process or data",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No single countywide numeric width is set",
+          "notes": "Check Fayette County floodplain, zoning, subdivision, stormwater and drainage provisions for stream, river and wetland setbacks. No single countywide numeric width is set. Apply adopted county rules first in unincorporated areas; inside incorporated cities, city rules may apply. Where the county has no formal process or data, use Best Available Guidance from state and federal records. Wetland and stream impacts are reviewed by USACE under Section 404 of the Clean Water Act, with Section 401 water quality certification through the Kentucky Environmental Protection Agency. Best available science is the data; best available guidance is what we do with that data."
+        },
+        {
+          "category": "Floodplain",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Apply the Fayette County floodplain regulations first in unincorporated areas. Kentucky communities that join the National Flood Insurance Program adopt floodplain regulations, and the Kentucky Division of Water is the state NFIP coordinator. Many Kentucky counties also regulate floodplain development under county stormwater ordinances. Contact the local floodplain administrator before construction, fill, grading or subdivision in a mapped flood hazard area (44 CFR Part 60). No numeric county freeboard was verified; use the current adopted local ordinance. Flood zones are screened from the FEMA National Flood Hazard Layer."
+        },
+        {
+          "category": "Zoning, subdivision and land use",
+          "distanceFt": "Local rules checked first",
+          "notes": "Confirm adopted Fayette County zoning and subdivision regulations with the county planning or zoning office. Kentucky planning units may adopt zoning regulations under KRS Chapter 100. Individual county ordinance text was not verified in this prep pass. Individual county ordinance text and numeric buffers were not verified in this prep pass. Confirm the responsible jurisdiction for parcels inside or near incorporated city limits."
+        },
+        {
+          "category": "Drainage, stormwater and water quality",
+          "distanceFt": "Permit review, not a fixed width",
+          "notes": "The Kentucky Division of Water administers construction stormwater permits (NPDES) and Section 401 water quality certification. County drainage, stormwater and erosion and sediment control rules apply where adopted. No statewide numeric riparian buffer is set by these programs."
+        },
+        {
+          "category": "Habitat, public lands and local context",
+          "distanceFt": "Screened on every parcel",
+          "notes": "National wetlands are screened from the USFWS National Wetlands Inventory, and streams and rivers from the USGS National Hydrography Dataset. On-site wastewater systems are permitted through the county health department or the Kentucky Department of Public Health. Parcel source: verified county parcel polygon service, Fayette County parcel service. Lexington-Fayette Urban County Government parcel service. Terms of use are a disclaimer and indemnity; no commercial or public-display restriction stated. Test parcel is small (about 0.19 acre)."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the county code band",
+          "notes": "Fayette County parcel service parcel polygons, FEMA National Flood Hazard Layer, USFWS National Wetlands Inventory, and USGS National Hydrography Dataset flowlines and waterbodies. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Fayette County, Kentucky: no countywide numeric buffer width verified; code basis Fayette County floodplain, zoning, subdivision, stormwater and drainage rules where adopted, with Best Available Guidance from Kentucky Division of Water floodplain standards and USACE Section 404 review where a county has no formal process or data. Parcel source: verified county parcel polygon service, Fayette County parcel service. Lexington-Fayette Urban County Government parcel service. Terms of use are a disclaimer and indemnity; no commercial or public-display restriction stated. Test parcel is small (about 0.19 acre).",
+      "last_reviewed": "2026-12-29",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Fayette County parcel service",
+          "url": "https://services1.arcgis.com/Mg7DLdfYcSWIaDnu/arcgis/rest/services/Parcel/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Kentucky Energy and Environment Cabinet, Division of Water, floodplain management (state NFIP coordinator)",
+          "url": "https://eec.ky.gov/Environmental-Protection/Water/FloodDrought/Pages/default.aspx",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Kentucky Revised Statutes Chapter 100, planning and zoning",
+          "url": "https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37760",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Federal floodplain management criteria, 44 CFR Part 60",
+          "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-60",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Kentucky Division of Water, Section 401 water quality certification",
+          "url": "https://eec.ky.gov/Environmental-Protection/Water/PermitCert/WQ401Cert/Pages/default.aspx",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Kentucky Division of Geographic Information services directory",
+          "url": "https://kygisserver.ky.gov/arcgis/rest/services?f=json",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ky/fayette"
+    },
+    {
+      "state": "KY",
+      "state_name": "Kentucky",
+      "county": "Franklin County",
+      "fips": "21073",
+      "fish_or_perennial_buffer": "No single countywide numeric width is set",
+      "nonfish_or_intermittent_buffer": "No single countywide numeric width is set",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Franklin County floodplain, zoning, subdivision, stormwater and drainage rules where adopted, with Best Available Guidance from Kentucky Division of Water floodplain standards and USACE Section 404 review where a county has no formal process or data",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No single countywide numeric width is set",
+          "notes": "Check Franklin County floodplain, zoning, subdivision, stormwater and drainage provisions for stream, river and wetland setbacks. No single countywide numeric width is set. Apply adopted county rules first in unincorporated areas; inside incorporated cities, city rules may apply. Where the county has no formal process or data, use Best Available Guidance from state and federal records. Wetland and stream impacts are reviewed by USACE under Section 404 of the Clean Water Act, with Section 401 water quality certification through the Kentucky Environmental Protection Agency. Best available science is the data; best available guidance is what we do with that data."
+        },
+        {
+          "category": "Floodplain",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Apply the Franklin County floodplain regulations first in unincorporated areas. Kentucky communities that join the National Flood Insurance Program adopt floodplain regulations, and the Kentucky Division of Water is the state NFIP coordinator. Many Kentucky counties also regulate floodplain development under county stormwater ordinances. Contact the local floodplain administrator before construction, fill, grading or subdivision in a mapped flood hazard area (44 CFR Part 60). No numeric county freeboard was verified; use the current adopted local ordinance. Flood zones are screened from the FEMA National Flood Hazard Layer."
+        },
+        {
+          "category": "Zoning, subdivision and land use",
+          "distanceFt": "Local rules checked first",
+          "notes": "Confirm adopted Franklin County zoning and subdivision regulations with the county planning or zoning office. Kentucky planning units may adopt zoning regulations under KRS Chapter 100. Individual county ordinance text was not verified in this prep pass. Individual county ordinance text and numeric buffers were not verified in this prep pass. Confirm the responsible jurisdiction for parcels inside or near incorporated city limits."
+        },
+        {
+          "category": "Drainage, stormwater and water quality",
+          "distanceFt": "Permit review, not a fixed width",
+          "notes": "The Kentucky Division of Water administers construction stormwater permits (NPDES) and Section 401 water quality certification. County drainage, stormwater and erosion and sediment control rules apply where adopted. No statewide numeric riparian buffer is set by these programs."
+        },
+        {
+          "category": "Habitat, public lands and local context",
+          "distanceFt": "Screened on every parcel",
+          "notes": "National wetlands are screened from the USFWS National Wetlands Inventory, and streams and rivers from the USGS National Hydrography Dataset. On-site wastewater systems are permitted through the county health department or the Kentucky Department of Public Health. Parcel source: verified county parcel polygon service, Franklin County parcel service. Public ArcGIS Online parcel copy listed by the GDIT Kentucky parcel directory. No license or use restriction stated."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the county code band",
+          "notes": "Franklin County parcel service parcel polygons, FEMA National Flood Hazard Layer, USFWS National Wetlands Inventory, and USGS National Hydrography Dataset flowlines and waterbodies. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Franklin County, Kentucky: no countywide numeric buffer width verified; code basis Franklin County floodplain, zoning, subdivision, stormwater and drainage rules where adopted, with Best Available Guidance from Kentucky Division of Water floodplain standards and USACE Section 404 review where a county has no formal process or data. Parcel source: verified county parcel polygon service, Franklin County parcel service. Public ArcGIS Online parcel copy listed by the GDIT Kentucky parcel directory. No license or use restriction stated.",
+      "last_reviewed": "2026-12-29",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Franklin County parcel service",
+          "url": "https://services2.arcgis.com/1Mn98EWnWi3Ezwj3/arcgis/rest/services/1319Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Kentucky Energy and Environment Cabinet, Division of Water, floodplain management (state NFIP coordinator)",
+          "url": "https://eec.ky.gov/Environmental-Protection/Water/FloodDrought/Pages/default.aspx",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Kentucky Revised Statutes Chapter 100, planning and zoning",
+          "url": "https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37760",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Federal floodplain management criteria, 44 CFR Part 60",
+          "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-60",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Kentucky Division of Water, Section 401 water quality certification",
+          "url": "https://eec.ky.gov/Environmental-Protection/Water/PermitCert/WQ401Cert/Pages/default.aspx",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Kentucky Division of Geographic Information services directory",
+          "url": "https://kygisserver.ky.gov/arcgis/rest/services?f=json",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ky/franklin"
+    },
+    {
+      "state": "KY",
+      "state_name": "Kentucky",
+      "county": "Henderson County",
+      "fips": "21101",
+      "fish_or_perennial_buffer": "No single countywide numeric width is set",
+      "nonfish_or_intermittent_buffer": "No single countywide numeric width is set",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Henderson County floodplain, zoning, subdivision, stormwater and drainage rules where adopted, with Best Available Guidance from Kentucky Division of Water floodplain standards and USACE Section 404 review where a county has no formal process or data",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No single countywide numeric width is set",
+          "notes": "Check Henderson County floodplain, zoning, subdivision, stormwater and drainage provisions for stream, river and wetland setbacks. No single countywide numeric width is set. Apply adopted county rules first in unincorporated areas; inside incorporated cities, city rules may apply. Where the county has no formal process or data, use Best Available Guidance from state and federal records. Wetland and stream impacts are reviewed by USACE under Section 404 of the Clean Water Act, with Section 401 water quality certification through the Kentucky Environmental Protection Agency. Best available science is the data; best available guidance is what we do with that data."
+        },
+        {
+          "category": "Floodplain",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Apply the Henderson County floodplain regulations first in unincorporated areas. Kentucky communities that join the National Flood Insurance Program adopt floodplain regulations, and the Kentucky Division of Water is the state NFIP coordinator. Many Kentucky counties also regulate floodplain development under county stormwater ordinances. Contact the local floodplain administrator before construction, fill, grading or subdivision in a mapped flood hazard area (44 CFR Part 60). No numeric county freeboard was verified; use the current adopted local ordinance. Flood zones are screened from the FEMA National Flood Hazard Layer."
+        },
+        {
+          "category": "Zoning, subdivision and land use",
+          "distanceFt": "Local rules checked first",
+          "notes": "Confirm adopted Henderson County zoning and subdivision regulations with the county planning or zoning office. Kentucky planning units may adopt zoning regulations under KRS Chapter 100. Individual county ordinance text was not verified in this prep pass. Individual county ordinance text and numeric buffers were not verified in this prep pass. Confirm the responsible jurisdiction for parcels inside or near incorporated city limits."
+        },
+        {
+          "category": "Drainage, stormwater and water quality",
+          "distanceFt": "Permit review, not a fixed width",
+          "notes": "The Kentucky Division of Water administers construction stormwater permits (NPDES) and Section 401 water quality certification. County drainage, stormwater and erosion and sediment control rules apply where adopted. No statewide numeric riparian buffer is set by these programs."
+        },
+        {
+          "category": "Habitat, public lands and local context",
+          "distanceFt": "Screened on every parcel",
+          "notes": "National wetlands are screened from the USFWS National Wetlands Inventory, and streams and rivers from the USGS National Hydrography Dataset. On-site wastewater systems are permitted through the county health department or the Kentucky Department of Public Health. Parcel source: verified county parcel polygon service, Henderson County parcel service. Henderson County public parcel service (HendersonKY). No license or use restriction stated."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the county code band",
+          "notes": "Henderson County parcel service parcel polygons, FEMA National Flood Hazard Layer, USFWS National Wetlands Inventory, and USGS National Hydrography Dataset flowlines and waterbodies. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Henderson County, Kentucky: no countywide numeric buffer width verified; code basis Henderson County floodplain, zoning, subdivision, stormwater and drainage rules where adopted, with Best Available Guidance from Kentucky Division of Water floodplain standards and USACE Section 404 review where a county has no formal process or data. Parcel source: verified county parcel polygon service, Henderson County parcel service. Henderson County public parcel service (HendersonKY). No license or use restriction stated.",
+      "last_reviewed": "2026-12-29",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Henderson County parcel service",
+          "url": "https://services.arcgis.com/Iwwqwcdc5CWG2jt9/arcgis/rest/services/Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Kentucky Energy and Environment Cabinet, Division of Water, floodplain management (state NFIP coordinator)",
+          "url": "https://eec.ky.gov/Environmental-Protection/Water/FloodDrought/Pages/default.aspx",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Kentucky Revised Statutes Chapter 100, planning and zoning",
+          "url": "https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37760",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Federal floodplain management criteria, 44 CFR Part 60",
+          "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-60",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Kentucky Division of Water, Section 401 water quality certification",
+          "url": "https://eec.ky.gov/Environmental-Protection/Water/PermitCert/WQ401Cert/Pages/default.aspx",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Kentucky Division of Geographic Information services directory",
+          "url": "https://kygisserver.ky.gov/arcgis/rest/services?f=json",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ky/henderson"
+    },
+    {
+      "state": "KY",
+      "state_name": "Kentucky",
+      "county": "Henry County",
+      "fips": "21103",
+      "fish_or_perennial_buffer": "No single countywide numeric width is set",
+      "nonfish_or_intermittent_buffer": "No single countywide numeric width is set",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Henry County floodplain, zoning, subdivision, stormwater and drainage rules where adopted, with Best Available Guidance from Kentucky Division of Water floodplain standards and USACE Section 404 review where a county has no formal process or data",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No single countywide numeric width is set",
+          "notes": "Check Henry County floodplain, zoning, subdivision, stormwater and drainage provisions for stream, river and wetland setbacks. No single countywide numeric width is set. Apply adopted county rules first in unincorporated areas; inside incorporated cities, city rules may apply. Where the county has no formal process or data, use Best Available Guidance from state and federal records. Wetland and stream impacts are reviewed by USACE under Section 404 of the Clean Water Act, with Section 401 water quality certification through the Kentucky Environmental Protection Agency. Best available science is the data; best available guidance is what we do with that data."
+        },
+        {
+          "category": "Floodplain",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Apply the Henry County floodplain regulations first in unincorporated areas. Kentucky communities that join the National Flood Insurance Program adopt floodplain regulations, and the Kentucky Division of Water is the state NFIP coordinator. Many Kentucky counties also regulate floodplain development under county stormwater ordinances. Contact the local floodplain administrator before construction, fill, grading or subdivision in a mapped flood hazard area (44 CFR Part 60). No numeric county freeboard was verified; use the current adopted local ordinance. Flood zones are screened from the FEMA National Flood Hazard Layer."
+        },
+        {
+          "category": "Zoning, subdivision and land use",
+          "distanceFt": "Local rules checked first",
+          "notes": "Confirm adopted Henry County zoning and subdivision regulations with the county planning or zoning office. Kentucky planning units may adopt zoning regulations under KRS Chapter 100. Individual county ordinance text was not verified in this prep pass. Individual county ordinance text and numeric buffers were not verified in this prep pass. Confirm the responsible jurisdiction for parcels inside or near incorporated city limits."
+        },
+        {
+          "category": "Drainage, stormwater and water quality",
+          "distanceFt": "Permit review, not a fixed width",
+          "notes": "The Kentucky Division of Water administers construction stormwater permits (NPDES) and Section 401 water quality certification. County drainage, stormwater and erosion and sediment control rules apply where adopted. No statewide numeric riparian buffer is set by these programs."
+        },
+        {
+          "category": "Habitat, public lands and local context",
+          "distanceFt": "Screened on every parcel",
+          "notes": "National wetlands are screened from the USFWS National Wetlands Inventory, and streams and rivers from the USGS National Hydrography Dataset. On-site wastewater systems are permitted through the county health department or the Kentucky Department of Public Health. Parcel source: verified county parcel polygon service, Henry County parcel service. Public ArcGIS Online copy, publisher account zher not identified as the county. No license or use restriction stated."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the county code band",
+          "notes": "Henry County parcel service parcel polygons, FEMA National Flood Hazard Layer, USFWS National Wetlands Inventory, and USGS National Hydrography Dataset flowlines and waterbodies. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Henry County, Kentucky: no countywide numeric buffer width verified; code basis Henry County floodplain, zoning, subdivision, stormwater and drainage rules where adopted, with Best Available Guidance from Kentucky Division of Water floodplain standards and USACE Section 404 review where a county has no formal process or data. Parcel source: verified county parcel polygon service, Henry County parcel service. Public ArcGIS Online copy, publisher account zher not identified as the county. No license or use restriction stated.",
+      "last_reviewed": "2026-12-29",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Henry County parcel service",
+          "url": "https://services5.arcgis.com/SRuaqVyoD8TEQJga/arcgis/rest/services/HenryCoParcels/FeatureServer/13",
+          "kind": "gis"
+        },
+        {
+          "label": "Kentucky Energy and Environment Cabinet, Division of Water, floodplain management (state NFIP coordinator)",
+          "url": "https://eec.ky.gov/Environmental-Protection/Water/FloodDrought/Pages/default.aspx",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Kentucky Revised Statutes Chapter 100, planning and zoning",
+          "url": "https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37760",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Federal floodplain management criteria, 44 CFR Part 60",
+          "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-60",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Kentucky Division of Water, Section 401 water quality certification",
+          "url": "https://eec.ky.gov/Environmental-Protection/Water/PermitCert/WQ401Cert/Pages/default.aspx",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Kentucky Division of Geographic Information services directory",
+          "url": "https://kygisserver.ky.gov/arcgis/rest/services?f=json",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ky/henry"
+    },
+    {
+      "state": "KY",
+      "state_name": "Kentucky",
+      "county": "Madison County",
+      "fips": "21151",
+      "fish_or_perennial_buffer": "No single countywide numeric width is set",
+      "nonfish_or_intermittent_buffer": "No single countywide numeric width is set",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Madison County floodplain, zoning, subdivision, stormwater and drainage rules where adopted, with Best Available Guidance from Kentucky Division of Water floodplain standards and USACE Section 404 review where a county has no formal process or data",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No single countywide numeric width is set",
+          "notes": "Check Madison County floodplain, zoning, subdivision, stormwater and drainage provisions for stream, river and wetland setbacks. No single countywide numeric width is set. Apply adopted county rules first in unincorporated areas; inside incorporated cities, city rules may apply. Where the county has no formal process or data, use Best Available Guidance from state and federal records. Wetland and stream impacts are reviewed by USACE under Section 404 of the Clean Water Act, with Section 401 water quality certification through the Kentucky Environmental Protection Agency. Best available science is the data; best available guidance is what we do with that data."
+        },
+        {
+          "category": "Floodplain",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Apply the Madison County floodplain regulations first in unincorporated areas. Kentucky communities that join the National Flood Insurance Program adopt floodplain regulations, and the Kentucky Division of Water is the state NFIP coordinator. Many Kentucky counties also regulate floodplain development under county stormwater ordinances. Contact the local floodplain administrator before construction, fill, grading or subdivision in a mapped flood hazard area (44 CFR Part 60). No numeric county freeboard was verified; use the current adopted local ordinance. Flood zones are screened from the FEMA National Flood Hazard Layer."
+        },
+        {
+          "category": "Zoning, subdivision and land use",
+          "distanceFt": "Local rules checked first",
+          "notes": "Confirm adopted Madison County zoning and subdivision regulations with the county planning or zoning office. Kentucky planning units may adopt zoning regulations under KRS Chapter 100. Individual county ordinance text was not verified in this prep pass. Individual county ordinance text and numeric buffers were not verified in this prep pass. Confirm the responsible jurisdiction for parcels inside or near incorporated city limits."
+        },
+        {
+          "category": "Drainage, stormwater and water quality",
+          "distanceFt": "Permit review, not a fixed width",
+          "notes": "The Kentucky Division of Water administers construction stormwater permits (NPDES) and Section 401 water quality certification. County drainage, stormwater and erosion and sediment control rules apply where adopted. No statewide numeric riparian buffer is set by these programs."
+        },
+        {
+          "category": "Habitat, public lands and local context",
+          "distanceFt": "Screened on every parcel",
+          "notes": "National wetlands are screened from the USFWS National Wetlands Inventory, and streams and rivers from the USGS National Hydrography Dataset. On-site wastewater systems are permitted through the county health department or the Kentucky Department of Public Health. Parcel source: verified county parcel polygon service, Madison County parcel service. Madison County official parcel service. No license or use restriction stated."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the county code band",
+          "notes": "Madison County parcel service parcel polygons, FEMA National Flood Hazard Layer, USFWS National Wetlands Inventory, and USGS National Hydrography Dataset flowlines and waterbodies. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Madison County, Kentucky: no countywide numeric buffer width verified; code basis Madison County floodplain, zoning, subdivision, stormwater and drainage rules where adopted, with Best Available Guidance from Kentucky Division of Water floodplain standards and USACE Section 404 review where a county has no formal process or data. Parcel source: verified county parcel polygon service, Madison County parcel service. Madison County official parcel service. No license or use restriction stated.",
+      "last_reviewed": "2026-12-29",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Madison County parcel service",
+          "url": "https://arcserver.madisoncountyky.us/arcgis/rest/services/County_Web_Maps/County_Parcels/MapServer/1",
+          "kind": "gis"
+        },
+        {
+          "label": "Kentucky Energy and Environment Cabinet, Division of Water, floodplain management (state NFIP coordinator)",
+          "url": "https://eec.ky.gov/Environmental-Protection/Water/FloodDrought/Pages/default.aspx",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Kentucky Revised Statutes Chapter 100, planning and zoning",
+          "url": "https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37760",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Federal floodplain management criteria, 44 CFR Part 60",
+          "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-60",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Kentucky Division of Water, Section 401 water quality certification",
+          "url": "https://eec.ky.gov/Environmental-Protection/Water/PermitCert/WQ401Cert/Pages/default.aspx",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Kentucky Division of Geographic Information services directory",
+          "url": "https://kygisserver.ky.gov/arcgis/rest/services?f=json",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ky/madison"
+    },
+    {
+      "state": "KY",
+      "state_name": "Kentucky",
+      "county": "McCracken County",
+      "fips": "21145",
+      "fish_or_perennial_buffer": "No single countywide numeric width is set",
+      "nonfish_or_intermittent_buffer": "No single countywide numeric width is set",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "McCracken County floodplain, zoning, subdivision, stormwater and drainage rules where adopted, with Best Available Guidance from Kentucky Division of Water floodplain standards and USACE Section 404 review where a county has no formal process or data",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No single countywide numeric width is set",
+          "notes": "Check McCracken County floodplain, zoning, subdivision, stormwater and drainage provisions for stream, river and wetland setbacks. No single countywide numeric width is set. Apply adopted county rules first in unincorporated areas; inside incorporated cities, city rules may apply. Where the county has no formal process or data, use Best Available Guidance from state and federal records. Wetland and stream impacts are reviewed by USACE under Section 404 of the Clean Water Act, with Section 401 water quality certification through the Kentucky Environmental Protection Agency. Best available science is the data; best available guidance is what we do with that data."
+        },
+        {
+          "category": "Floodplain",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Apply the McCracken County floodplain regulations first in unincorporated areas. Kentucky communities that join the National Flood Insurance Program adopt floodplain regulations, and the Kentucky Division of Water is the state NFIP coordinator. Many Kentucky counties also regulate floodplain development under county stormwater ordinances. Contact the local floodplain administrator before construction, fill, grading or subdivision in a mapped flood hazard area (44 CFR Part 60). No numeric county freeboard was verified; use the current adopted local ordinance. Flood zones are screened from the FEMA National Flood Hazard Layer."
+        },
+        {
+          "category": "Zoning, subdivision and land use",
+          "distanceFt": "Local rules checked first",
+          "notes": "Confirm adopted McCracken County zoning and subdivision regulations with the county planning or zoning office. Kentucky planning units may adopt zoning regulations under KRS Chapter 100. Individual county ordinance text was not verified in this prep pass. Individual county ordinance text and numeric buffers were not verified in this prep pass. Confirm the responsible jurisdiction for parcels inside or near incorporated city limits."
+        },
+        {
+          "category": "Drainage, stormwater and water quality",
+          "distanceFt": "Permit review, not a fixed width",
+          "notes": "The Kentucky Division of Water administers construction stormwater permits (NPDES) and Section 401 water quality certification. County drainage, stormwater and erosion and sediment control rules apply where adopted. No statewide numeric riparian buffer is set by these programs."
+        },
+        {
+          "category": "Habitat, public lands and local context",
+          "distanceFt": "Screened on every parcel",
+          "notes": "National wetlands are screened from the USFWS National Wetlands Inventory, and streams and rivers from the USGS National Hydrography Dataset. On-site wastewater systems are permitted through the county health department or the Kentucky Department of Public Health. Parcel source: verified county parcel polygon service, McCracken County parcel service. Paducah/McCracken PVA parcels, public service. No license or use restriction stated."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the county code band",
+          "notes": "McCracken County parcel service parcel polygons, FEMA National Flood Hazard Layer, USFWS National Wetlands Inventory, and USGS National Hydrography Dataset flowlines and waterbodies. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "McCracken County, Kentucky: no countywide numeric buffer width verified; code basis McCracken County floodplain, zoning, subdivision, stormwater and drainage rules where adopted, with Best Available Guidance from Kentucky Division of Water floodplain standards and USACE Section 404 review where a county has no formal process or data. Parcel source: verified county parcel polygon service, McCracken County parcel service. Paducah/McCracken PVA parcels, public service. No license or use restriction stated.",
+      "last_reviewed": "2026-12-29",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "McCracken County parcel service",
+          "url": "https://services1.arcgis.com/xkOPDyh2DVxtFEGe/arcgis/rest/services/PVAParcels/FeatureServer/1",
+          "kind": "gis"
+        },
+        {
+          "label": "Kentucky Energy and Environment Cabinet, Division of Water, floodplain management (state NFIP coordinator)",
+          "url": "https://eec.ky.gov/Environmental-Protection/Water/FloodDrought/Pages/default.aspx",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Kentucky Revised Statutes Chapter 100, planning and zoning",
+          "url": "https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37760",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Federal floodplain management criteria, 44 CFR Part 60",
+          "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-60",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Kentucky Division of Water, Section 401 water quality certification",
+          "url": "https://eec.ky.gov/Environmental-Protection/Water/PermitCert/WQ401Cert/Pages/default.aspx",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Kentucky Division of Geographic Information services directory",
+          "url": "https://kygisserver.ky.gov/arcgis/rest/services?f=json",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ky/mccracken"
+    },
+    {
+      "state": "KY",
+      "state_name": "Kentucky",
+      "county": "Oldham County",
+      "fips": "21185",
+      "fish_or_perennial_buffer": "No single countywide numeric width is set",
+      "nonfish_or_intermittent_buffer": "No single countywide numeric width is set",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Oldham County floodplain, zoning, subdivision, stormwater and drainage rules where adopted, with Best Available Guidance from Kentucky Division of Water floodplain standards and USACE Section 404 review where a county has no formal process or data",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No single countywide numeric width is set",
+          "notes": "Check Oldham County floodplain, zoning, subdivision, stormwater and drainage provisions for stream, river and wetland setbacks. No single countywide numeric width is set. Apply adopted county rules first in unincorporated areas; inside incorporated cities, city rules may apply. Where the county has no formal process or data, use Best Available Guidance from state and federal records. Wetland and stream impacts are reviewed by USACE under Section 404 of the Clean Water Act, with Section 401 water quality certification through the Kentucky Environmental Protection Agency. Best available science is the data; best available guidance is what we do with that data."
+        },
+        {
+          "category": "Floodplain",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Apply the Oldham County floodplain regulations first in unincorporated areas. Kentucky communities that join the National Flood Insurance Program adopt floodplain regulations, and the Kentucky Division of Water is the state NFIP coordinator. Many Kentucky counties also regulate floodplain development under county stormwater ordinances. Contact the local floodplain administrator before construction, fill, grading or subdivision in a mapped flood hazard area (44 CFR Part 60). No numeric county freeboard was verified; use the current adopted local ordinance. Flood zones are screened from the FEMA National Flood Hazard Layer."
+        },
+        {
+          "category": "Zoning, subdivision and land use",
+          "distanceFt": "Local rules checked first",
+          "notes": "Confirm adopted Oldham County zoning and subdivision regulations with the county planning or zoning office. Kentucky planning units may adopt zoning regulations under KRS Chapter 100. Individual county ordinance text was not verified in this prep pass. Individual county ordinance text and numeric buffers were not verified in this prep pass. Confirm the responsible jurisdiction for parcels inside or near incorporated city limits."
+        },
+        {
+          "category": "Drainage, stormwater and water quality",
+          "distanceFt": "Permit review, not a fixed width",
+          "notes": "The Kentucky Division of Water administers construction stormwater permits (NPDES) and Section 401 water quality certification. County drainage, stormwater and erosion and sediment control rules apply where adopted. No statewide numeric riparian buffer is set by these programs."
+        },
+        {
+          "category": "Habitat, public lands and local context",
+          "distanceFt": "Screened on every parcel",
+          "notes": "National wetlands are screened from the USFWS National Wetlands Inventory, and streams and rivers from the USGS National Hydrography Dataset. On-site wastewater systems are permitted through the county health department or the Kentucky Department of Public Health. Parcel source: verified county parcel polygon service, Oldham County parcel service. Oldham County public parcel service. No license or use restriction stated."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the county code band",
+          "notes": "Oldham County parcel service parcel polygons, FEMA National Flood Hazard Layer, USFWS National Wetlands Inventory, and USGS National Hydrography Dataset flowlines and waterbodies. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Oldham County, Kentucky: no countywide numeric buffer width verified; code basis Oldham County floodplain, zoning, subdivision, stormwater and drainage rules where adopted, with Best Available Guidance from Kentucky Division of Water floodplain standards and USACE Section 404 review where a county has no formal process or data. Parcel source: verified county parcel polygon service, Oldham County parcel service. Oldham County public parcel service. No license or use restriction stated.",
+      "last_reviewed": "2026-12-29",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Oldham County parcel service",
+          "url": "https://services5.arcgis.com/4eBIYcSR3sVL9y0D/arcgis/rest/services/Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Kentucky Energy and Environment Cabinet, Division of Water, floodplain management (state NFIP coordinator)",
+          "url": "https://eec.ky.gov/Environmental-Protection/Water/FloodDrought/Pages/default.aspx",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Kentucky Revised Statutes Chapter 100, planning and zoning",
+          "url": "https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37760",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Federal floodplain management criteria, 44 CFR Part 60",
+          "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-60",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Kentucky Division of Water, Section 401 water quality certification",
+          "url": "https://eec.ky.gov/Environmental-Protection/Water/PermitCert/WQ401Cert/Pages/default.aspx",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Kentucky Division of Geographic Information services directory",
+          "url": "https://kygisserver.ky.gov/arcgis/rest/services?f=json",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ky/oldham"
+    },
+    {
+      "state": "KY",
+      "state_name": "Kentucky",
+      "county": "Simpson County",
+      "fips": "21213",
+      "fish_or_perennial_buffer": "No single countywide numeric width is set",
+      "nonfish_or_intermittent_buffer": "No single countywide numeric width is set",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Simpson County floodplain, zoning, subdivision, stormwater and drainage rules where adopted, with Best Available Guidance from Kentucky Division of Water floodplain standards and USACE Section 404 review where a county has no formal process or data",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No single countywide numeric width is set",
+          "notes": "Check Simpson County floodplain, zoning, subdivision, stormwater and drainage provisions for stream, river and wetland setbacks. No single countywide numeric width is set. Apply adopted county rules first in unincorporated areas; inside incorporated cities, city rules may apply. Where the county has no formal process or data, use Best Available Guidance from state and federal records. Wetland and stream impacts are reviewed by USACE under Section 404 of the Clean Water Act, with Section 401 water quality certification through the Kentucky Environmental Protection Agency. Best available science is the data; best available guidance is what we do with that data."
+        },
+        {
+          "category": "Floodplain",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Apply the Simpson County floodplain regulations first in unincorporated areas. Kentucky communities that join the National Flood Insurance Program adopt floodplain regulations, and the Kentucky Division of Water is the state NFIP coordinator. Many Kentucky counties also regulate floodplain development under county stormwater ordinances. Contact the local floodplain administrator before construction, fill, grading or subdivision in a mapped flood hazard area (44 CFR Part 60). No numeric county freeboard was verified; use the current adopted local ordinance. Flood zones are screened from the FEMA National Flood Hazard Layer."
+        },
+        {
+          "category": "Zoning, subdivision and land use",
+          "distanceFt": "Local rules checked first",
+          "notes": "Confirm adopted Simpson County zoning and subdivision regulations with the county planning or zoning office. Kentucky planning units may adopt zoning regulations under KRS Chapter 100. Individual county ordinance text was not verified in this prep pass. Individual county ordinance text and numeric buffers were not verified in this prep pass. Confirm the responsible jurisdiction for parcels inside or near incorporated city limits."
+        },
+        {
+          "category": "Drainage, stormwater and water quality",
+          "distanceFt": "Permit review, not a fixed width",
+          "notes": "The Kentucky Division of Water administers construction stormwater permits (NPDES) and Section 401 water quality certification. County drainage, stormwater and erosion and sediment control rules apply where adopted. No statewide numeric riparian buffer is set by these programs."
+        },
+        {
+          "category": "Habitat, public lands and local context",
+          "distanceFt": "Screened on every parcel",
+          "notes": "National wetlands are screened from the USFWS National Wetlands Inventory, and streams and rivers from the USGS National Hydrography Dataset. On-site wastewater systems are permitted through the county health department or the Kentucky Department of Public Health. Parcel source: verified county parcel polygon service, Simpson County parcel service. Simpson County PVA public access parcels. License text: general reference only, not for legal purposes. No commercial-use restriction stated."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the county code band",
+          "notes": "Simpson County parcel service parcel polygons, FEMA National Flood Hazard Layer, USFWS National Wetlands Inventory, and USGS National Hydrography Dataset flowlines and waterbodies. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Simpson County, Kentucky: no countywide numeric buffer width verified; code basis Simpson County floodplain, zoning, subdivision, stormwater and drainage rules where adopted, with Best Available Guidance from Kentucky Division of Water floodplain standards and USACE Section 404 review where a county has no formal process or data. Parcel source: verified county parcel polygon service, Simpson County parcel service. Simpson County PVA public access parcels. License text: general reference only, not for legal purposes. No commercial-use restriction stated.",
+      "last_reviewed": "2026-12-29",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Simpson County parcel service",
+          "url": "https://services6.arcgis.com/P3u2F80lQaN3sLkC/arcgis/rest/services/Public_Access_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Kentucky Energy and Environment Cabinet, Division of Water, floodplain management (state NFIP coordinator)",
+          "url": "https://eec.ky.gov/Environmental-Protection/Water/FloodDrought/Pages/default.aspx",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Kentucky Revised Statutes Chapter 100, planning and zoning",
+          "url": "https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37760",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Federal floodplain management criteria, 44 CFR Part 60",
+          "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-60",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Kentucky Division of Water, Section 401 water quality certification",
+          "url": "https://eec.ky.gov/Environmental-Protection/Water/PermitCert/WQ401Cert/Pages/default.aspx",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Kentucky Division of Geographic Information services directory",
+          "url": "https://kygisserver.ky.gov/arcgis/rest/services?f=json",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ky/simpson"
+    },
+    {
+      "state": "KY",
+      "state_name": "Kentucky",
+      "county": "Warren County",
+      "fips": "21227",
+      "fish_or_perennial_buffer": "No single countywide numeric width is set",
+      "nonfish_or_intermittent_buffer": "No single countywide numeric width is set",
+      "buffer_units": "feet unless the value says otherwise",
+      "code_basis": "Warren County floodplain, zoning, subdivision, stormwater and drainage rules where adopted, with Best Available Guidance from Kentucky Division of Water floodplain standards and USACE Section 404 review where a county has no formal process or data",
+      "buffer_details": [
+        {
+          "category": "Streams, rivers and wetlands",
+          "distanceFt": "No single countywide numeric width is set",
+          "notes": "Check Warren County floodplain, zoning, subdivision, stormwater and drainage provisions for stream, river and wetland setbacks. No single countywide numeric width is set. Apply adopted county rules first in unincorporated areas; inside incorporated cities, city rules may apply. Where the county has no formal process or data, use Best Available Guidance from state and federal records. Wetland and stream impacts are reviewed by USACE under Section 404 of the Clean Water Act, with Section 401 water quality certification through the Kentucky Environmental Protection Agency. Best available science is the data; best available guidance is what we do with that data."
+        },
+        {
+          "category": "Floodplain",
+          "distanceFt": "Screened on every parcel",
+          "notes": "Apply the Warren County floodplain regulations first in unincorporated areas. Kentucky communities that join the National Flood Insurance Program adopt floodplain regulations, and the Kentucky Division of Water is the state NFIP coordinator. Many Kentucky counties also regulate floodplain development under county stormwater ordinances. Contact the local floodplain administrator before construction, fill, grading or subdivision in a mapped flood hazard area (44 CFR Part 60). No numeric county freeboard was verified; use the current adopted local ordinance. Flood zones are screened from the FEMA National Flood Hazard Layer."
+        },
+        {
+          "category": "Zoning, subdivision and land use",
+          "distanceFt": "Local rules checked first",
+          "notes": "Confirm adopted Warren County zoning and subdivision regulations with the county planning or zoning office. Kentucky planning units may adopt zoning regulations under KRS Chapter 100. Individual county ordinance text was not verified in this prep pass. Individual county ordinance text and numeric buffers were not verified in this prep pass. Confirm the responsible jurisdiction for parcels inside or near incorporated city limits."
+        },
+        {
+          "category": "Drainage, stormwater and water quality",
+          "distanceFt": "Permit review, not a fixed width",
+          "notes": "The Kentucky Division of Water administers construction stormwater permits (NPDES) and Section 401 water quality certification. County drainage, stormwater and erosion and sediment control rules apply where adopted. No statewide numeric riparian buffer is set by these programs."
+        },
+        {
+          "category": "Habitat, public lands and local context",
+          "distanceFt": "Screened on every parcel",
+          "notes": "National wetlands are screened from the USFWS National Wetlands Inventory, and streams and rivers from the USGS National Hydrography Dataset. On-site wastewater systems are permitted through the county health department or the Kentucky Department of Public Health. Parcel source: verified county parcel polygon service, Warren County parcel service. Bowling Green Warren County City County Planning Commission parcels. No commercial-use restriction stated."
+        },
+        {
+          "category": "Statewide and federal layers",
+          "distanceFt": "Disclosed, not drawn as the county code band",
+          "notes": "Warren County parcel service parcel polygons, FEMA National Flood Hazard Layer, USFWS National Wetlands Inventory, and USGS National Hydrography Dataset flowlines and waterbodies. Best available science is the data; best available guidance is what we do with that data."
+        }
+      ],
+      "update_in_progress": false,
+      "periodic_update_deadline": null,
+      "cao_last_updated": null,
+      "summary": "Warren County, Kentucky: no countywide numeric buffer width verified; code basis Warren County floodplain, zoning, subdivision, stormwater and drainage rules where adopted, with Best Available Guidance from Kentucky Division of Water floodplain standards and USACE Section 404 review where a county has no formal process or data. Parcel source: verified county parcel polygon service, Warren County parcel service. Bowling Green Warren County City County Planning Commission parcels. No commercial-use restriction stated.",
+      "last_reviewed": "2026-12-29",
+      "code_read": null,
+      "sources": [
+        {
+          "label": "Warren County parcel service",
+          "url": "https://webgis.bgky.org/server/rest/services/CCPC/CCPC_Parcels/FeatureServer/0",
+          "kind": "gis"
+        },
+        {
+          "label": "Kentucky Energy and Environment Cabinet, Division of Water, floodplain management (state NFIP coordinator)",
+          "url": "https://eec.ky.gov/Environmental-Protection/Water/FloodDrought/Pages/default.aspx",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Kentucky Revised Statutes Chapter 100, planning and zoning",
+          "url": "https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37760",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Federal floodplain management criteria, 44 CFR Part 60",
+          "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-60",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Kentucky Division of Water, Section 401 water quality certification",
+          "url": "https://eec.ky.gov/Environmental-Protection/Water/PermitCert/WQ401Cert/Pages/default.aspx",
+          "kind": "ordinance"
+        },
+        {
+          "label": "Kentucky Division of Geographic Information services directory",
+          "url": "https://kygisserver.ky.gov/arcgis/rest/services?f=json",
+          "kind": "ordinance"
+        }
+      ],
+      "third_harvest_county_page": "https://thirdharvest.farm/criticalareas/explorer/ky/warren"
     },
     {
       "state": "LA",
